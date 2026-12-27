@@ -1,0 +1,64 @@
+{
+ "semilla": 20290045,
+ "grupos_carta1": 324,
+ "grupos_en_tabla": 106,
+ "positivo": [
+  {
+   "cobertura": 0.985,
+   "nota": -2.151,
+   "barajadas_max": -2.852,
+   "barajadas_mediana": -3.205
+  },
+  {
+   "cobertura": 0.969,
+   "nota": -2.179,
+   "barajadas_max": -2.681,
+   "barajadas_mediana": -3.133
+  },
+  {
+   "cobertura": 0.944,
+   "nota": -2.203,
+   "barajadas_max": -2.711,
+   "barajadas_mediana": -3.106
+  },
+  {
+   "cobertura": 0.954,
+   "nota": -2.03,
+   "barajadas_max": -2.688,
+   "barajadas_mediana": -3.053
+  },
+  {
+   "cobertura": 0.981,
+   "nota": -2.073,
+   "barajadas_max": -2.706,
+   "barajadas_mediana": -3.145
+  }
+ ],
+ "negativo": [
+  {
+   "nota": -2.716,
+   "barajadas_max": -2.615,
+   "barajadas_mediana": -2.797
+  },
+  {
+   "nota": -2.781,
+   "barajadas_max": -2.616,
+   "barajadas_mediana": -2.793
+  },
+  {
+   "nota": -2.807,
+   "barajadas_max": -2.651,
+   "barajadas_mediana": -2.809
+  },
+  {
+   "nota": -2.855,
+   "barajadas_max": -2.616,
+   "barajadas_mediana": -2.833
+  },
+  {
+   "nota": -2.797,
+   "barajadas_max": -2.6,
+   "barajadas_mediana": -2.809
+  }
+ ]
+}

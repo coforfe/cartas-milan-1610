@@ -1,0 +1,5 @@
+prueba	archivo	sha256	fecha	sellado
+1	resultados/prueba1_prediccion.json	d19fbd3ad03723cc78732a18c20a4e138b64979287bfe67d3f126b3f796058e7	2026-12-27T14:15:55+01:00	commit local antes de «comprobar»
+1	resultados/tabla_1610_v1.tsv	b340409d45a166876fc683862f67edb6ea9c2d0fa5a93555dd15464bc610bbe5	2026-12-27T14:15:55+01:00	commit local antes de «comprobar»
+1	analisis/prueba_tabla1610_carta1.py	15e5f49e4043eb2e759e45ab1c2298ef82c8ec67b1cb487113f6f5cabe391cee	2026-12-27T14:15:55+01:00	commit local antes de «comprobar»
+1	resultados/prueba1_calibracion.json	135ae0e92d1916798fc849fb9aa3bc1ac06fadb6f6b0daf7de68a548c53e27d5	2026-12-27T14:15:55+01:00	commit local antes de «comprobar»

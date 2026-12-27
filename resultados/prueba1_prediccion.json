@@ -1,0 +1,13 @@
+{
+ "prueba": 1,
+ "pregunta": "¿Lee la tabla v1 (sacada solo de la carta de las imágenes 42-43 del Mss/8695 y su texto en claro) la carta 1 del Mss/775, que no se usó para sacarla?",
+ "M1_minimo": 0.60,
+ "M1_refuta": 0.40,
+ "superada_si": "M1 >= 0.60 y M2 mayor que la mejor de las 200 tablas barajadas",
+ "refutada_si": "M1 < 0.40 o M2 <= mediana de las barajadas",
+ "en_medio": "sin decidir: la tabla es de la misma familia, pero no se puede afirmar que sea la misma",
+ "calibracion": "resultados/prueba1_calibracion.json: positivo M2 -2.03 a -2.20 frente a barajadas_max -2.68 a -2.85; negativo M2 por debajo de barajadas_max",
+ "lo_que_la_refutaria": "que la carta 1 dé, con la tabla, un texto no más castellano que con la tabla barajada (otra clave, aunque de la misma familia de signos)",
+ "archivos_sellados": ["resultados/tabla_1610_v1.tsv", "analisis/prueba_tabla1610_carta1.py", "resultados/prueba1_calibracion.json"],
+ "fecha": "2026-12-27"
+}
