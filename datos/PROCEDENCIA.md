@@ -66,3 +66,7 @@ Extraídas sin recomprimir en `derivados/mss8695_imgN.jpeg`.
 | 44 | Izq.: final del texto en claro de la carta de las imágenes 42-43; dcha.: hoja de avisos casi borrada por la tinta del otro lado | 2045 × 1562 | `45f08f47ae5fc208aa46d2b297a418613d0b42a553e480c8deb8c3007c4ec10c` |
 
 **Comprobado:** una página, la pedida, distinta de las anteriores.
+
+## Texto de referencia
+
+- `datos/referencia/pg2000_es_quijote.txt`: Proyecto Gutenberg, libro 2000, dominio público; SHA-256 `8a3738c61aa507f2319fad526a886c2de74c17c7ba1d64726c53d3591fa62321` (copiado de CartaLondres1687 el 2026-12-27; no es una descarga nueva). Solo para el modelo de trigramas de letras.

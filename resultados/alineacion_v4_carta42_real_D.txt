@@ -1,0 +1,125 @@
+modelo D, modo real, semilla 20290044; grupos 373; nulos 4
+consistencia: 175/328 = 0.53 (grupos con 2+ apariciones: 69)
+
+## tramo a
+34=d  16=e  x=#las  fal=#preuenciones  33=que  lo=#el  n=re  R=i  35=d  26=e  pun=#francia  21=haz  15=i  38=a  40=par  20=a  hin=que  fol=lo  fi=s  per=#rebeldes  bo=po  12=b  fal=la  Je=se  28=n  39=i  18=fo  mel=r  cli=ti  18=f  45=i  47=ca  Je=se  28=n  15=a  O=is  fal=la  x=de  72=ra  33=s  39=i  fol=#los  fi=#inconuinientes  19=q  43=u  33=e  S=de  54=l  26=l  55=o  bo=po  13=d  74=r  30=i  15=a  28=n  73=re  Ju=su  26=l  cla=ta  32=r  S=que  35=e  33=s  51=co  Ja=sa  R=que  55=o  14=bli  fil=ga  Ja=a  xal=#ponerla  15=cu  60=i  67=da  32=do  fla=#en  dar=e  30=l  28=r  35=e  26=me  pla=d  13=i  15=o
+
+## tramo b
+15=d  x=e  156=#francia  34=∅  13=∅
+
+## tramo c
+q~?=al  13=sec  30=ret  20=a  26=rio  216=#de  x=mi  C=#embaxada  ca44?=re  32=s  S=i  88:=de  73=n  Ji=te  V=a  34=lli
+
+## tramo d
+15=∅  39=i  39=i  70=u  28=n  cla=ta  fle=me  21=n  30=t  33=e  12=h  74=e  clo=#escrito  15=a  155=#flandes  R=que  cle=te  68=ni  35=e  28=n  56=do  cel=#efecto  fal=la  ye=#paz  51=co  28=n  fol=lo  33=s  60=d  54=e  fal=la  fi=s  39=i  33=s  fal=la  33=s  Je=se  29=p  76=ro  52=cu  73=r  bo=e  44=c  32=a  x=pi  41=tu  36=la  55=r  V=de  12=b  fal=a  70=xo  Ju=d  fal=e  172=#clausula  R=que  69=no  bo=po  12=b  fal=la  22=ra  28=n  68=ni  22=fo  mol=r  cli'=ti  18=f  45=i  47=ca  72=ra  ci'=n  35=e  28=n  glis=#ninguna  ba=pa  32=r  cle=te  x=de  S=que  15=a  C=mi  68=ni  20=a  C=mi  33=s  188=#hermanos  fi=p  bu=u  35=e  53=da  75=u  30=e  68=ni  32=r  be=pe  32=r  39=i  75=u  45=i  49=zi  55=o  37=i  Zo=#daño  51=co  28=n  S=que  Je=se  bo=po  13=d  73=ri  15=a  51=co  28=n  fe=i  g=us  clo=to  cli=ti  34=t  80=u  fol=lo  20=i  62=m  be=pe  56=di  32=r  pi=#qualquiera  51=co  Ja=sa  V=de  33=s  cla=ta  47=ca  fil=l  51=i  53=da  13=d  S=que  Zin=#despuesquisiesen  t=#intentarentretanto  Ji=#ireis  35=p  Je=r  28=o  45=cu  28=r  cle=a  28=n  34=∅  13=d  32=o  35=s  28=a  34=be  73=r  237=#loque  37=s  73=e  O=fu  29=e  76=r  52=e  72=h  28=a  57=zi  Ja=e  42=n  32=do  fol=i  S=po  Je=r  18=pa  70=r  mel=t  35=e  24=del  15=d  38=i  40=ch  35=o  28=r  56=e  57=i  99=co  b?=mo  ba=de  32=lo  cle=s  x=r  26=e  56=bel  g=de  pan=s  bu=#aguardandolo  54=co  fol=n  33=p  per=ar  30=t  15=i  bu=cu  72=l  28=a  57=r  f?=cu  51=i  28=d  ya=a  dar=do  37=i  B=me  fol=lo  102=#auisareis  hin=que  51=co  28=n  18=fo  mol=r  B=me  15=a  fol=lo  R=que  V=de  clo=t  33=o  ba=d  32=a  cle=s  33=p  30=a  28=r  cle=te  28=s  56=s  mel=e  35=e  Je=n  29=t  73=e  70=n  35=d  28=i  fal=e  xal=re  35=s  26=e  pla=#preuenga  gla=#el  bu=r  35=e  33=me  69=dio  35=n  33=e  51=c  Ja=e  ba=sa  72=r  29=i  15=o  Ja=#pues  32=no  fal=e  35=s  2?=co  Zul=s  15=a  16=que
+
+## tabla (valor: veces)
+B	me:2
+C	mi:2, #embaxada:1
+Ja	sa:2, e:2, a:1, #pues:1
+Je	se:4, r:2, n:1
+Ji	te:1, #ireis:1
+Ju	su:1, d:1
+O	is:1, fu:1
+R	que:4, i:1
+S	que:4, de:1, i:1, po:1
+V	de:3, a:1
+Zin	#despuesquisiesen:1
+Zo	#daño:1
+Zul	s:1
+ba	pa:1, de:1, d:1, sa:1
+be	pe:2
+bo	po:4, e:1
+bu	u:1, #aguardandolo:1, cu:1, r:1
+cel	#efecto:1
+ci'	n:1
+cla	ta:3
+cle	te:3, s:2, a:1
+cli	ti:2
+cli'	ti:1
+clo	#escrito:1, to:1, t:1
+dar	e:1, do:1
+fal	la:6, e:3, #preuenciones:1, a:1
+fe	i:1
+fi	s:2, #inconuinientes:1, p:1
+fil	ga:1, l:1
+fla	#en:1
+fle	me:1
+fol	lo:5, #los:1, i:1, n:1
+g	us:1, de:1
+gla	#el:1
+glis	#ninguna:1
+hin	que:2
+lo	#el:1
+mel	r:1, t:1, e:1
+mol	r:2
+n	re:1
+pan	s:1
+per	#rebeldes:1, ar:1
+pi	#qualquiera:1
+pla	d:1, #preuenga:1
+pun	#francia:1
+t	#intentarentretanto:1
+x	de:2, #las:1, e:1, mi:1, pi:1, r:1
+xal	#ponerla:1, re:1
+ya	a:1
+ye	#paz:1
+102	#auisareis:1
+155	#flandes:1
+156	#francia:1
+172	#clausula:1
+188	#hermanos:1
+216	#de:1
+237	#loque:1
+88:	de:1
+12	b:3, h:1
+13	d:4, i:1, ∅:1, sec:1
+14	bli:1
+15	a:7, i:2, o:2, d:2, cu:1, ∅:1
+16	e:1, que:1
+18	fo:2, f:2, pa:1
+19	q:1
+20	a:3, i:1
+21	haz:1, n:1
+22	ra:1, fo:1
+24	del:1
+26	e:3, l:2, me:1, rio:1
+28	n:12, r:4, a:3, o:1, d:1, s:1, i:1
+29	p:1, e:1, t:1, i:1
+30	t:2, i:1, l:1, ret:1, e:1, a:1
+32	r:5, do:2, a:2, s:1, o:1, lo:1, no:1
+33	s:7, e:3, p:2, que:1, o:1, me:1
+34	∅:2, d:1, lli:1, t:1, be:1
+35	e:8, s:3, d:2, p:1, o:1, n:1
+36	la:1
+37	i:2, s:1
+38	a:1, i:1
+39	i:6
+40	par:1, ch:1
+41	tu:1
+42	n:1
+43	u:1
+44	c:1
+45	i:3, cu:1
+47	ca:3
+49	zi:1
+51	co:6, i:2, c:1
+52	cu:1, e:1
+53	da:2
+54	l:1, e:1, co:1
+55	o:3, r:1
+56	do:1, di:1, e:1, bel:1, s:1
+57	zi:1, i:1, r:1
+60	i:1, d:1
+62	m:1
+67	da:1
+68	ni:4
+69	no:1, dio:1
+70	u:1, xo:1, r:1, n:1
+72	ra:2, h:1, l:1, r:1
+73	r:2, e:2, re:1, n:1, ri:1
+74	r:1, e:1
+75	u:2
+76	ro:1, r:1
+80	u:1
+99	co:1

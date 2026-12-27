@@ -1,0 +1,122 @@
+## tramo a
+34=de  16=las  x=pre  fal=u  33=en  lo=cio  n=nes  R=que  35=el  26=rei  pun=de  21=f  15=ran  38=cia  40=ha  20=zi  hin=a  fol=pa  fi=ra  per=que  bo=los  12=re  fal=bel  Je=de  28=s  39=pob  18=las  mel=en  cli=i  18=for  45=ti  47=fi  Je=ca  28=sen  15=a  O=is  fal=la  x=de  72=ras  33=i  39=los  fol=in  fi=co  19=  43=nui  33=ni  S=en  54=tes  26=que  55=de  bo=llo  13=po  74=dri  30=an  15=  28=re  73=sul  Ju=tar  26=que  cla=e  32=  S=s  35=co  33=sa  51=que  Ja=ob  R=li  55=ga  14=a  fil=po  Ja=  xal=ne  15=r  60=la  67=cu  32=  fla=i  dar=  30=da  28=do  35=en  26=el  pla=rem  13=e  15=dio
+
+## tramo b
+15=  x=de  156=francia  34=  13=
+
+## tramo c
+q~?=al  13=sec  30=re  20=ta  26=rio  216=demiembaxada  x=re  C=si  ca44?=den  32=te  S=a  88:=lli  73=  Ji=  V=  34=
+
+## tramo d
+15=  39=  39=  70=i  28=  cla=  fle=i  21=  30=un  33=ta  12=me  74=n  clo=te  15=he  155=escritoaflandes  R=que  cle=te  68=  35=  28=ni  56=en  cel=  fal=do  ye=  51=e  28=fe  fol=  33=c  60=  54=to  fal=la  fi=  39=paz  33=con  fal=lo  33=s  Je=de  29=  76=las  52=is  73=las  bo=se  44=p  32=ro  x=  41=  36=  55=cu  V=re  12=ca  fal=pi  70=tu  Ju=la  fal=r  172=debaxodeclausula  R=que  69=no  bo=pob  12=la  fal=ran  22=ni  28=for  68=ti  22=fi  mol=ca  cli'=ran  18=en  45=nin  47=gu  72=na  ci'=par  35=te  28=  glis=  ba=de  32=  cle=que  x=a  S=mi  15=ni  C=a  68=mis  20=her  C=ma  33=nos  188=puedauenirperiuizio  fi=  bu=  35=  53=i  75=  30=da  68=  32=  be=  32=  39=  75=  45=  49=ño  55=con  37=que  Zo=se  51=pod  28=ri  S=a  Je=  bo=  13=  73=co  15=n  51=  28=i  fe=us  g=to  clo=ti  cli=tu  34=  80=lo  fol=im  20=pe  62=di  be=  56=r  32=qua  pi=l  51=qui  Ja=e  V=ra  33=co  cla=sa  47=des  fil=ta  51=ca  53=li  13=dad  S=  Zin=  t=  Ji=que  35=  Je=de  28=s  45=pu  28=es  cle=qui  28=  34=  13=  32=sie  35=  28=sen  34=  73=  237=intentarentretantoireis  37=  73=p  O=ro  29=cu  76=ran  52=do  72=sa  28=ber  57=  Ja=lo  42=que  32=se  fol=  S=  Je=  18=fue  70=re  mel=ha  35=zi  24=  15=  38=  40=  35=en  28=do  56=  57=  99=i  b?=  ba=por  32=par  cle=te  x=de  26=l  56=di  g=cho  pan=  bu=  54=re  fol=  33=i  per=co  30=  15=  bu=mo  72=de  28=  57=los  f?=re  51=  28=  ya=bel  dar=de  37=  B=  fol=s  102=aguardandoloconparticular  hin=cui  51=da  28=do  18=i  mol=me  B=lo  15=a  fol=u  R=i  V=  clo=sa  33=re  ba=is  32=  cle=que  33=con  30=for  28=me  cle=a  28=lo  56=que  mel=de  35=to  Je=  29=  73=das  70=par  35=tes  28=se  fal=en  xal=ten  35=die  26=re  pla=se  gla=p  bu=reu  35=en  33=ga  69=el  35=re  33=me  51=dio  Ja=  ba=ne  72=ce  29=sa  15=ri  Ja=o  32=pu  fal=es  35=no  2?=es  Zul=co  15=sa  16=que
+
+## tabla (valor: veces)
+12	re:1, me:1, ca:1, la:1
+13	∅:3, po:1, e:1, sec:1, dad:1
+14	a:1
+15	∅:5, a:2, ran:1, r:1, dio:1, he:1, ni:1, n:1, ri:1, sa:1
+16	las:1, que:1
+18	las:1, for:1, en:1, fue:1, i:1
+19	∅:1
+20	zi:1, ta:1, her:1, pe:1
+21	f:1, ∅:1
+22	ni:1, fi:1
+24	∅:1
+26	que:2, rei:1, el:1, rio:1, l:1, re:1
+28	∅:5, do:3, s:2, sen:2, re:1, ni:1, fe:1, for:1, ri:1, i:1, es:1, ber:1, me:1, lo:1, se:1
+29	∅:2, cu:1, sa:1
+30	da:2, an:1, re:1, un:1, ∅:1, for:1
+32	∅:6, te:1, ro:1, qua:1, sie:1, se:1, par:1, pu:1
+33	i:2, con:2, en:1, ni:1, sa:1, ta:1, c:1, s:1, nos:1, co:1, re:1, ga:1, me:1
+34	∅:5, de:1
+35	∅:4, en:3, el:1, co:1, te:1, zi:1, to:1, tes:1, die:1, re:1, no:1
+36	∅:1
+37	∅:2, que:1
+38	cia:1, ∅:1
+39	∅:3, pob:1, los:1, paz:1
+40	ha:1, ∅:1
+41	∅:1
+42	que:1
+43	nui:1
+44	p:1
+45	ti:1, nin:1, ∅:1, pu:1
+47	fi:1, gu:1, des:1
+49	ño:1
+51	∅:2, que:1, e:1, pod:1, qui:1, ca:1, da:1, dio:1
+52	is:1, do:1
+53	i:1, li:1
+54	tes:1, to:1, re:1
+55	de:1, ga:1, cu:1, con:1
+56	en:1, r:1, ∅:1, di:1, que:1
+57	∅:2, los:1
+60	la:1, ∅:1
+62	di:1
+67	cu:1
+68	∅:2, ti:1, mis:1
+69	no:1, el:1
+70	i:1, tu:1, re:1, par:1
+72	ras:1, na:1, sa:1, de:1, ce:1
+73	∅:2, sul:1, las:1, co:1, p:1, das:1
+74	dri:1, n:1
+75	∅:2
+76	las:1, ran:1
+80	lo:1
+99	i:1
+102	aguardandoloconparticular:1
+155	escritoaflandes:1
+156	francia:1
+172	debaxodeclausula:1
+188	puedauenirperiuizio:1
+216	demiembaxada:1
+237	intentarentretantoireis:1
+88:	lli:1
+B	∅:1, lo:1
+C	si:1, a:1, ma:1
+Ja	∅:2, ob:1, e:1, lo:1, o:1
+Je	de:3, ∅:3, ca:1
+Ji	∅:1, que:1
+Ju	tar:1, la:1
+O	is:1, ro:1
+R	que:3, li:1, i:1
+S	a:2, ∅:2, en:1, s:1, mi:1
+V	∅:2, re:1, ra:1
+Zin	∅:1
+Zo	se:1
+Zul	co:1
+ba	de:1, por:1, is:1, ne:1
+be	∅:2
+bo	los:1, llo:1, se:1, pob:1, ∅:1
+bu	∅:2, mo:1, reu:1
+cel	∅:1
+ci'	par:1
+cla	e:1, ∅:1, sa:1
+cle	te:2, que:2, qui:1, a:1
+cli	i:1, tu:1
+cli'	ran:1
+clo	te:1, ti:1, sa:1
+dar	∅:1, de:1
+fal	la:2, u:1, bel:1, do:1, lo:1, pi:1, r:1, ran:1, en:1, es:1
+fe	us:1
+fi	∅:2, ra:1, co:1
+fil	po:1, ta:1
+fla	i:1
+fle	i:1
+fol	∅:3, pa:1, in:1, im:1, s:1, u:1
+g	to:1, cho:1
+gla	p:1
+glis	∅:1
+hin	a:1, cui:1
+lo	cio:1
+mel	en:1, ha:1, de:1
+mol	ca:1, me:1
+n	nes:1
+pan	∅:1
+per	que:1, co:1
+pi	l:1
+pla	rem:1, se:1
+pun	de:1
+t	∅:1
+x	de:3, pre:1, re:1, ∅:1, a:1
+xal	ne:1, ten:1
+ya	bel:1
+ye	∅:1

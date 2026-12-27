@@ -1,0 +1,9 @@
+arranque  0: coste   503.58
+arranque  1: coste   506.77
+arranque  2: coste   484.93
+arranque  3: coste   502.31
+arranque  4: coste   504.62
+arranque  5: coste   495.52
+mejor coste: 484.93
+grupos repetidos: 69; apariciones que coinciden con su valor mayoritario: 160/328 = 0.49
+escrito alineacion_v1_carta42.txt/.json

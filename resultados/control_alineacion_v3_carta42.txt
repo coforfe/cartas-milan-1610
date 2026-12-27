@@ -1,0 +1,3 @@
+control positivo, semilla 20290043: 350 grupos sintéticos (la carta real tiene 373)
+consistencia (como en la carta real): 104/272 = 0.38
+grupos cuyo valor recuperado es el verdadero: 33/112 = 0.29

@@ -1,0 +1,122 @@
+## tramo a
+34=del  16=aspre  x=  fal=ue  33=  lo=ncion  n=esq  R=uee  35=lr  26=  pun=ei  21=  15=def  38=  40=ran  20=ciah  hin=azi  fol=apar  fi=aq  per=uel  bo=osr  12=  fal=ebe  Je=ld  28=  39=  18=espo  mel=bla  cli=  18=  45=seni  47=fort  Je=if  28=ica  15=sen  O=ai  fal=sla  x=  72=  33=de  39=ras  fol=  fi=ilo  19=sinc  43=onu  33=in  S=ient  54=  26=esq  55=  bo=ue  13=del  74=lo  30=  15=podr  28=ian  73=re  Ju=  26=sult  cla=  32=arqu  S=eesc  35=os  33=aq  51=ue  Ja=ob  R=lig  55=  14=  fil=aap  Ja=  xal=on  15=er  60=  67=  32=lac  fla=  dar=  30=uida  28=  35=do  26=  pla=en  13=elre  15=medio
+
+## tramo b
+15=  x=  156=defrancia  34=  13=
+
+## tramo c
+q~?=als  13=  30=  20=  26=  216=ecretariodemie  x=  C=  ca44?=mbaxa  32=  S=dar  88:=  73=esid  Ji=en  V=tea  34=lli
+
+## tramo d
+15=iiu  39=ntam  39=ente  70=hees  28=cr  cla=ito  fle=afl  21=an  30=  33=de  12=  74=squet  clo=  15=eni  155=endoefectolapa  R=zc  cle=onlo  68=  35=  28=  56=sde  cel=  fal=la  ye=sis  51=la  28=  fol=  33=sse  60=pro  54=cur  fal=eca  fi=pit  39=  33=  fal=ula  33=rd  Je=ebax  29=  76=ode  52=cl  73=aus  bo=  44=ul  32=  x=aqu  41=  36=  55=en  V=  12=op  fal=  70=obl  Ju=  fal=  172=arannifortific  R=  69=  bo=  12=ar  fal=  22=ane  28=  68=nnin  22=guna  mol=par  cli'=  18=ted  45=eque  47=am  72=inia  ci'=mish  35=erma  28=no  glis=  ba=spu  32=  cle=edau  x=eni  S=rp  15=er  C=  68=iu  20=iz  C=  33=ioi  188=dañoconquesepo  fi=dri  bu=ac  35=on  53=  75=  30=  68=iu  32=  be=  32=  39=  75=stot  45=it  49=uloi  55=mpe  37=  Zo=dir  51=qu  28=al  S=qui  Je=  bo=  13=  73=erac  15=  51=  28=  fe=  g=osa  clo=dest  cli=  34=  80=  fol=aca  20=lid  62=adq  be=uedes  56=  32=  pi=pu  51=esqu  Ja=isie  V=  33=seni  cla=  47=nten  fil=tar  51=  53=  13=ent  S=ret  Zin=anto  t=ir  Ji=eis  35=pr  Je=ocur  28=  45=  28=and  cle=osab  28=  34=erlo  13=  32=  35=  28=qu  34=  73=  237=esefuerehazien  37=doi  73=  O=por  29=part  76=  52=ed  72=el  28=  57=  Ja=  42=dich  32=  fol=or  S=  Je=ei  18=com  70=ode  mel=  35=  24=lo  15=sre  38=  40=bel  35=de  28=  56=sag  57=  99=uar  b?=da  ba=ndol  32=oco  cle=  x=  26=  56=npa  g=rt  pan=  bu=  54=icula  fol=rc  33=uid  per=ad  30=oime  15=loa  bu=  72=  28=  57=uis  f?=are  51=  28=  ya=isq  dar=  37=ueco  B=  fol=  102=nformealoquede  hin=  51=  28=to  18=da  mol=spar  B=  15=  fol=te  R=ss  V=ee  clo=nte  33=  ba=  32=nd  cle=ie  33=rese  30=  28=  cle=pre  28=  56=  mel=  35=ueng  Je=  29=  73=ae  70=lre  35=me  28=  fal=dio  xal=nec  35=  26=esa  pla=  gla=ri  bu=  35=  33=opu  69=es  35=  33=  51=  Ja=  ba=  72=  29=  15=  Ja=  32=  fal=  35=noe  2?=scosa  Zul=  15=  16=que
+
+## tabla (valor: veces)
+12	∅:2, op:1, ar:1
+13	∅:4, del:1, elre:1, ent:1
+14	∅:1
+15	∅:5, er:2, def:1, sen:1, podr:1, medio:1, iiu:1, eni:1, sre:1, loa:1
+16	aspre:1, que:1
+18	espo:1, ∅:1, ted:1, com:1, da:1
+19	sinc:1
+20	ciah:1, ∅:1, iz:1, lid:1
+21	∅:1, an:1
+22	ane:1, guna:1
+24	lo:1
+26	∅:4, esq:1, sult:1, esa:1
+28	∅:15, ica:1, ian:1, cr:1, no:1, al:1, and:1, qu:1, to:1
+29	∅:3, part:1
+30	∅:5, uida:1, oime:1
+32	∅:9, arqu:1, lac:1, oco:1, nd:1
+33	∅:4, de:2, in:1, aq:1, sse:1, rd:1, ioi:1, seni:1, uid:1, rese:1, opu:1
+34	∅:3, del:1, lli:1, erlo:1
+35	∅:6, lr:1, os:1, do:1, erma:1, on:1, pr:1, de:1, ueng:1, me:1, noe:1
+36	∅:1
+37	∅:1, doi:1, ueco:1
+38	∅:2
+39	∅:3, ras:1, ntam:1, ente:1
+40	ran:1, bel:1
+41	∅:1
+42	dich:1
+43	onu:1
+44	ul:1
+45	seni:1, eque:1, it:1, ∅:1
+47	fort:1, am:1, nten:1
+49	uloi:1
+51	∅:5, ue:1, la:1, qu:1, esqu:1
+52	cl:1, ed:1
+53	∅:2
+54	∅:1, cur:1, icula:1
+55	∅:2, en:1, mpe:1
+56	∅:2, sde:1, sag:1, npa:1
+57	∅:2, uis:1
+60	∅:1, pro:1
+62	adq:1
+67	∅:1
+68	iu:2, ∅:1, nnin:1
+69	∅:1, es:1
+70	hees:1, obl:1, ode:1, lre:1
+72	∅:3, inia:1, el:1
+73	∅:2, re:1, esid:1, aus:1, erac:1, ae:1
+74	lo:1, squet:1
+75	∅:1, stot:1
+76	ode:1, ∅:1
+80	∅:1
+99	uar:1
+102	nformealoquede:1
+155	endoefectolapa:1
+156	defrancia:1
+172	arannifortific:1
+188	dañoconquesepo:1
+216	ecretariodemie:1
+237	esefuerehazien:1
+88:	∅:1
+B	∅:2
+C	∅:3
+Ja	∅:4, ob:1, isie:1
+Je	∅:2, ld:1, if:1, ebax:1, ocur:1, ei:1
+Ji	en:1, eis:1
+Ju	∅:2
+O	ai:1, por:1
+R	uee:1, lig:1, zc:1, ∅:1, ss:1
+S	ient:1, eesc:1, dar:1, rp:1, qui:1, ret:1, ∅:1
+V	∅:2, tea:1, ee:1
+Zin	anto:1
+Zo	dir:1
+Zul	∅:1
+ba	∅:2, spu:1, ndol:1
+be	∅:1, uedes:1
+bo	∅:3, osr:1, ue:1
+bu	∅:3, ac:1
+cel	∅:1
+ci'	mish:1
+cla	∅:2, ito:1
+cle	onlo:1, edau:1, osab:1, ∅:1, ie:1, pre:1
+cli	∅:2
+cli'	∅:1
+clo	∅:1, dest:1, nte:1
+dar	∅:2
+fal	∅:4, ue:1, ebe:1, sla:1, la:1, eca:1, ula:1, dio:1
+fe	∅:1
+fi	aq:1, ilo:1, pit:1, dri:1
+fil	aap:1, tar:1
+fla	∅:1
+fle	afl:1
+fol	∅:3, apar:1, aca:1, or:1, rc:1, te:1
+g	osa:1, rt:1
+gla	ri:1
+glis	∅:1
+hin	azi:1, ∅:1
+lo	ncion:1
+mel	∅:2, bla:1
+mol	par:1, spar:1
+n	esq:1
+pan	∅:1
+per	uel:1, ad:1
+pi	pu:1
+pla	en:1, ∅:1
+pun	ei:1
+t	ir:1
+x	∅:5, aqu:1, eni:1
+xal	on:1, nec:1
+ya	isq:1
+ye	sis:1
