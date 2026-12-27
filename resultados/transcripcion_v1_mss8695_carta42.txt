@@ -1,0 +1,32 @@
+# Felipe III al conde de Fuentes, Madrid, 5-III-160? (último dígito ilegible; inferido 1610). BNE Mss/8695, imágenes 42 (dcha.) y 43 (izq.).
+# Transcripción v1 de la cifra (2026-12-27). Un solo lector (Claude), sobre franjas a 1,6x (datos/derivados/franjas8695/c42_*, c43_*). No se corrige: las decisiones van en versiones nuevas.
+# Mismas convenciones que resultados/transcripcion_v1_carta1.txt. [texto] = en claro en el original. ? = dudoso.
+# Marcas encima de un número: 34^s = 34 con una «s» pequeña encima; 34^tt, 15^r, 13^l, 56^l, 30^o (círculo). No se sabe si cambian el valor.
+# R = R con cola; S = s larga suelta; x = aspa; O = círculo; ci' cli' = con tilde o apóstrofo; = = guion de fin de línea.
+# [Don Phelippe ... Duque de Milan. Ill.e Conde de Fuentes ... He visto por vuestra carta de los 22 de Enero lo que ultimamente aveys entendido,]
+a01 34^s 16 x fal 33 lo n R
+a02 35 26 pun 21 15 38 40 20 hin fol fi per bo 12 fal Je 28 39 18 mel cli
+a03 18 45 47 Je 28 15 O fal x 72 33 39 fol fi 19 43 33 S 54 26 55 bo 13 74=
+a04 30_ 15 28 73 Ju 26 cla 32 S 35 33 51 Ja R 55 14 fil Ja_ xal 15 60 67 32
+a05 fla dar 30 28 35 26 pla 13 15
+# [y el que a vos os da es muy propio del amor y zelo que teneys a mi servicio pero porque]
+b01 15^r x 156 34^tt 13^l
+# [No se me ha avisado nunca cosa que a esto toque y es bien que por todas partes se procure saber lo cierto he mandado escrivir]
+c01 q~? 13^l 30_ 20 26 216 x C ca44? 32 S 88: 73 Ji V 34^tt
+# [que diestra y dissimuladamente se procure informar de lo que passa y me lo avise para que con mas acertamiento se pueda tomar resolucion en lo que se huviere de hazer]
+d01 15^tt 39 39 70 28 cla fle 21 30^o 33 12 74 clo
+d02 15 155 R cle 68 35 28 56 cel fal ye 51 28 fol 33 60_ 54 fal fi 39 33 fal
+d03 33 Je 29 76 52 73 bo 44 32 x 41 36 55 V 12 fal 70 Ju fal 172 R 69
+d04 bo 12 fal 22 28 68 22 mol cli' 18 45 47 72 ci' 35 28 glis ba 32 cle
+d05 x S 15 C 68 20 C 33 188 fi bu 35 53 75 30 68 32 be 32 39 75 45 49 55
+d06 37 Zo 51 28 S Je bo 13 73 15 51 28 fe g clo cli 34 80 fol 20_ 62 be
+d07 56 32 pi 51 Ja V 33 cla 47 fil 51_ 53 13 S Zin t Ji 35 Je 28 45 28
+d08 cle 28 34 13 32 ; 35 28 34 73 237 37 73 O 29 76 52 72 28 57
+# imagen 43, izquierda (los finales de línea entran en el lomo: b? f? = signo cortado)
+d09 Ja 42 32 fol S Je 18 70 mel 35 24 15 38 40 35 28 56^l 57 99 b?
+d10 ba 32 cle x 26 56 g pan bu 54 fol 33 per 30^l 15 bu 72 28 57 f?
+d11 51 28 ya dar 37 B fol 102 hin 51 28 18 mol B 15 fol R V clo
+d12 33 ba 32 cle 33 30^o 28 cle 28 56 mel 35 Je 29 73 70 35 28 fal xal
+d13 35 26 pla gla bu 35 33 69 35 33 51 Ja ba 72 29 15 Ja 32 fal 35 2?
+d14 Zul 15 16
+# [Tambien he mandado escrivir a los Virreyes de Napoles y Sicilia que tengan muy apercevidas y en orden las galeras de aquellos Reynos y proveydas de todo lo necessario para acudir quando y adonde se les mandare, con fin de acudir a esto si fuere menester. De Madrid a 5 de Março 160?] Yo el Rey. Andres de Prada.
