@@ -3,10 +3,10 @@
 Biblioteca Nacional de España, Mss/775, ff. 294r-v and 298r-v (cipher) and f. 296r-v (clear copy). Used with them: the letter on
 images 42-43 of Mss/8695, from the same year and in the same cipher. Images: BNE, public domain, CC BY 4.0.
 
-Version 2, 27 December 2026 (v1 read 17 lines of letter 1; v2, with table v4, reads 18). The transcription, table and reading were made by an AI model (Claude, by Anthropic) under the
+Version 3, 27 December 2026 (v1 read 17 lines of letter 1; v2, with table v4, reads 18; v3 uses table v5, which adds the published key). The transcription, table and reading were made by an AI model (Claude, by Anthropic) under the
 direction of the project's author. **No expert has reviewed them yet.**
 
-> **Correction (27 December 2026).** The cipher had already been published: Alberto Garvía García rebuilt it (Zenodo, 2026, doi 10.5281/zenodo.24174363) and Cyphersolver holds it (`anover1610`), with additions by Damien Bauchau and Brice Dudout. Our table was made without knowing it. The letters of Mss/8695 on images 16 and 42-43 had already been transcribed by Brice Dudout, with their period clear leaves. Table v5 joins the two keys (`resultados/edicion_v5_cartas.txt`); this reading still uses v4.
+> **Correction (27 December 2026).** The cipher had already been published: Alberto Garvía García rebuilt it (Zenodo, 2026, doi 10.5281/zenodo.24174363) and Cyphersolver holds it (`anover1610`), with additions by Damien Bauchau and Brice Dudout. Our table was made without knowing it. The letters of Mss/8695 on images 16 and 42-43 had already been transcribed by Brice Dudout, with their period clear leaves. Table v5 joins the two keys (`resultados/edicion_v5_cartas.txt`), and from version 3 this reading uses it.
 
 ## In brief
 
@@ -32,7 +32,9 @@ direction of the project's author. **No expert has reviewed them yet.**
 | External check | Letter 2 with table v2 against the clear copy on f. 296 (used for no table) | 0.673 of the letters; best shuffled 0.253 | checked |
 | Table v3 | Match of both letters that have a clear text (42-43 and letter 2) | 145 groups | editing |
 | Table v4 | v3 + two values given by both clear copies: 60 = po ("poner", "podrá") and yi = persona ("vuestra persona") | likeness to the copy on f. 296: 0.818 (v3: 0.810) | editing |
-| Reading of letter 1 | Line-by-line reading with v4, checked letter by letter against its literal output | 89% of the letters read match | editing |
+| Reading of letter 1 (v2) | Line-by-line reading with v4, checked letter by letter against its literal output | 89% of the letters read match | editing |
+| Table v5 | v4 + the published key (Garvía García 2026; Cyphersolver `anover1610`): 131 new groups and 24 values that improve the match with both copies | copy on f. 296: 0.844; clear of images 43-44: 0.899 | editing |
+| Reading of letter 1 (v3) | The same reading, revised on the literal output of v5 | 92% of the letters read match | editing |
 
 Table v3 was built with letter 2 and its copy, so no held-out text is left to test it. The reading of letter 1 is therefore editing.
 It rests on tests 1 and 2, made with the earlier tables.
@@ -47,13 +49,13 @@ It rests on tests 1 and 2, made with the earlier tables.
   - `cl·` = t· (cla ta, cle te, clo to);
   - `f·l` = l· (fal la, fel le, fol lo, fil li);
   - `x·l` = g· (xal ga, xil gi, xol go);
-  - `g·l` = d· (gol do, gul du);
+  - `g·l` = d· (gol do; in v5, `gul` = muy);
   - `m·l` = the vowel alone (mel e, mol o).
 - **Three-digit numbers and some letter groups**: whole words. Among them: 230 = Su Magestad, 221 = servicio, 255 = vuestra,
-  259 = agora, 156 = Francia, 155 = Flandes, `bus` = carta, `pan` = rey, `par` = razón, `pla` = remedio, `per` = rebeldes,
+  156 = Francia, 155 = Flandes, `bus` = carta, `pan` = rey, `par` = razón, `pla` = remedio, `per` = rebeldes,
   `dar` = cuidado, `ya` = particular.
 - **Single signs**: R and S = que, V = de, B = me, C = mi, A = ma.
-- The full table, with the source of each value, is in `resultados/tabla_1610_v3.tsv`. A few groups that occur only once have two
+- The full table, with the source of each value, is in `resultados/tabla_1610_v5.tsv` (v3 and v4 stay in their files). A few groups that occur only once have two
   words run together there (`220`, `xul`, `lo`, `glis`). These are leftovers of the automatic match and should not be taken as
   readings.
 
@@ -97,33 +99,37 @@ It has no clear copy. It carries three phrases in clear, which give the subject:
 - "His Majesty will have the service he does rewarded according to his greatness…"
 - "to deal with what concerns the reward…"
 
-The cipher read with table v4. Brackets mark what cannot be read, and ¿? marks doubt. Lines r12, r18 and v01 give no connected
+The cipher read with table v5. Brackets mark what cannot be read, and ¿? marks doubt. Lines r12, r18 and v01 give no connected
 text and are left unread. The Spanish reading is given first, then a translation.
 
 | Line | Reading | Translation |
 |:---:|:---|:---|
 | r01 | […] Su Majestad […] responderá a la persona que aquí ha | […] His Majesty […] will answer the person who has |
 | r02 | […] venido […] con que […] de Carles Roca, a que | […] come […] with which […] of Carles Roca, to which |
-| r03 | se acuda al Conde y le avise […] y | he should go to the Count and inform him […] and |
-| r04 | comunique con él todo […] que ha | tell him everything […] that he has |
+| r03 | […] que acuda al Conde y le ¿advierta? y | […] that he go to the Count and ¿warn? him and |
+| r04 | comunique con él todos […] aviso que ha | tell him all […] notice that he has |
 | r05 | dado, y lo demás que tuviere que decir, que | given, and whatever else he has to say, for |
 | r06 | Su Majestad le ha ordenado que le oiga muy grata- | His Majesty has ordered him to hear him very kind- |
 | r07 | mente y […] a las ¿otras? cosas que pide, que | ly and […] to the ¿other? things he asks, that |
 | r08 | que le asegurará Su Majestad la protección de [su] | that His Majesty will assure him the protection of [his] |
 | r09 | persona y de los que con él vinieren, y que | person and of those who come with him, and that |
-| r10 | por ¿ningún? caso ni […] que se haga a Su Majestad por | in ¿no? case nor […] that is done to His Majesty by |
-| r11 | los de Francia y no será entregado el | those of France, and he will not be handed over |
+| r10 | por ¿ningún? caso ni instancia que se haga a Su Majestad por | in ¿no? case nor request made to His Majesty by |
+| r11 | los de Francia y […] no será entregado el | those of France and […] he will not be handed over |
 | r13 | compañía que | company that |
 | r14 | a él, dicho Carles Roca, y [a] los que con | to him, the said Carles Roca, and to those who with |
 | r15 | él vinieren a estos reinos, que | him come to these kingdoms, that |
-| r16 | el […] que estuvieren en […] y le que di- | the […] who are in […] and him that the said |
+| r16 | el tiempo que estuvieren en […] y le que di- | the time they are in […] and him that the said |
 | r17 | -chos reinos que podrán estar seguros el | kingdoms that they may be safe the |
 | v02 | al Conde, que es de tan principal | to the Count, who is of such importance |
 | v03 | que en Su Majestad hace tantas prevenciones que | that in His Majesty makes so many preparations that |
 
-- **Letter-by-letter check** (checked, `resultados/cotejo_lectura_carta1_v2.txt`): of the letters this reading claims to read, 484 of
-  542 (89%) are in the table's literal output. The rest are vowels or single letters supplied from the sense: "avise", "muy",
-  "ningún", "reinos", "estuvieren".
+- **Letter-by-letter check** (checked, `resultados/cotejo_lectura_carta1_v3.txt`): of the letters this reading claims to read, 523 of
+  567 (92%) are in the literal output of table v5. The rest are vowels or single letters supplied from the sense, mainly in "ningún",
+  "asegurará" and "dichos". With v4, 484 of 542 matched (89%).
+- **What v5 changes** (checked in the literal output): "muy", "vinieren", "reinos", "estuvieren" and "decir", which were supplied from
+  the sense, now come out of the table. Three groups that had no value are read with values from the published key: `101` = aviso
+  (r04), `205` = instancia (r10) and `238` = tiempo (r16). In r03 v5 gives "a o u i er ta", which fits "advierta" better than
+  "avise"; it stays doubtful, because letter 2 says "le aviséis" at the same point.
 - **What it says (inferred):** these are the instructions for receiving Carlos Roca. He is to go to the Count of Fuentes and tell him
   everything. The king has ordered that he be heard and assures him of his protection. Neither he nor those who come with him to
   these kingdoms will be handed over, and they will be safe; the clear phrases add that the Inquisition does not inquire into what
@@ -138,24 +144,23 @@ for the rebels to settle and fortify ("a Isladeras", the copy says), and with th
 on images 43-44 of the same volume (`resultados/claro_mss8695_43-44.txt`). It is not a new reading: the period clear text is in the
 volume.
 
-## A third letter: Valladolid, 21 February 1610 (Mss/8695, image 16)
+## A third letter: San Lorenzo, 21 February 1610 (Mss/8695, image 16), on the Prince of Condé
 
 An original from Philip III to the Count of Fuentes, signed "Yo el Rey" and "Andrés de Prada". It opens in clear, *"Después que os escriví la carta cuyo duplicado va con esta"* ("Since I wrote you the letter whose duplicate goes with this one"), and goes on in cipher, some 19 lines and 425 groups. **It was not used to build any table.** It was copied on 27 December 2026, with table v4 already published, and read with it unchanged.
 
-**Checked** (`analisis/comprobar_v4_carta16.py`, no sealed prediction):
+> **It is not a new reading.** The volume holds the letter's period clear text: it starts on image 15 and ends on the left half of image 16, beside the cipher. We did not notice it when copying the cipher. Brice Dudout transcribed the cipher and that clear text in Cyphersolver (`anover1610`, folder `contributor_dudout_bne8695`, 23 December 2026). The place in the date is "S.t Lor.ço", San Lorenzo (checked in the image); earlier versions said Valladolid in error.
+
+**Checked with table v4** (`analisis/comprobar_v4_carta16.py`, no sealed prediction):
 - Table v4 gives a value to 376 of the 425 groups (0.885).
 - The text is closer to the Spanish of the *Quijote* than with any of 200 shuffled tables: score −2.217; the best shuffled, −2.331.
 
-**Inferred:** group `25`, not in the table and found 26 times, is **e** ("se fue ofreciendo", "se entiende", "los bien"). It is not used in the measure.
+**The period clear text:**
+- **Checked** in our image 16: the end, "…y porque se entiende que en Fran[cia] dessean que el Pr[íncip]e vaya a Roma, estaréis advertido para no consentirlo de ninguna manera sin tener orden mía para ello" ("and since it is understood that in France they wish the Prince to go to Rome, you shall be warned not to allow it in any way without my order").
+- **According to Dudout's transcription** (NOT VERIFIED by us: we do not have image 15), it begins "A tocante al P(rincipe) de Conde he resuelto que salga de Fland(e)s y passe a esse estado" ("As to the Prince of Condé, I have resolved that he leave Flanders and pass to that state"). The king orders Fuentes to receive the prince under his protection. He also asks Fuentes to show in public a wish that the prince come to terms with the King of France (inferred) while working in secret for the contrary.
 
-**Editorial reading** (literal output in `resultados/edicion_v4_carta16.txt`; ‹…› = unread; brackets = supplied):
+**With table v5** (literal output in `resultados/edicion_v5_cartas.txt`). Table v5 includes the published key, so this is not a test. Group `yal`, which that key reads "Príncipe", occurs three times. The literal output gives, among others, "al Principe", "que salga de flandes i pase a el estado", "por la poca seguridad que", "con la prudencia que de uos me prometo" and "que el Principe uaia a Roma" (checked). Group `25` we had inferred to be **e**; the published key gives the same value. The match with the clear text has not been measured letter by letter (NOT VERIFIED).
 
-> ‹…› that he leave Flanders and pass ‹…› to ‹…›; and I charge you ‹…› to receive him, honour him and [ca]ress him, and look after his person ‹…› I have received ‹…› of my protection and [shel]ter ‹…› for the little ‹…› that ‹…› of his promises ‹…› On the one hand, ‹…› wish that he come to terms with him; on the other, you are to procure ‹…› the contrary, with the ‹…› I expect of you; and referring me ‹…› what concerns ‹…› was being offered; and because it is understood that in France ‹…› to ‹…› allow it in no way without having my order for it.
-
-**Commentary** (inferred):
-- The king tells Fuentes that someone is leaving Flanders for his government. Fuentes is to receive him, honour and caress him, and look after his person under the king's protection.
-- He is to allow nothing, "in no way", without the king's order, because France wants something else.
-- **Hypothesis, NOT VERIFIED:** it fits the flight of the Prince of Condé, who in February 1610 left Brussels for Milan to escape Henry IV. If so, the "Carlos Roca" of the April letters might be the same affair. No group read says "Condé". `133`, after "pase el…", has no value.
+**What changes from the earlier version.** The Prince of Condé hypothesis, given as NOT VERIFIED, is confirmed by the period clear text. Whether the "Carlos Roca" of the April letters is connected with Condé is still a hypothesis (NOT VERIFIED).
 
 ## Limits
 
@@ -175,5 +180,6 @@ An original from Philip III to the Count of Fuentes, signed "Yo el Rey" and "And
 | `resultados/tabla_1610_v3.tsv`, `resultados/edicion_v3_cartas.txt` | Table v3 and literal line-by-line output |
 | `resultados/edicion_v3_medidas.json` | Check against the copy on f. 296 |
 | `resultados/tabla_1610_v4.tsv`, `resultados/edicion_v4_cartas.txt`, `resultados/edicion_v4_medidas.json` | Table v4, literal output and measure |
-| `resultados/lectura_carta1_v2.tsv`, `resultados/cotejo_lectura_carta1_v2.txt` | Reading of letter 1 and its check (v1 in `..._v1.tsv` and `cotejo_lectura_carta1.txt`) |
-| `resultados/transcripcion_v1_mss8695_carta16.txt`, `resultados/edicion_v4_carta16.txt`, `resultados/comprobar_v4_carta16.json` | Letter of 21-II-1610: transcription, literal output and measure |
+| `resultados/tabla_1610_v5.tsv`, `resultados/edicion_v5_cartas.txt`, `resultados/edicion_v5_medidas.json` | Table v5, literal output of the four letters and measures |
+| `resultados/lectura_carta1_v3.tsv`, `resultados/cotejo_lectura_carta1_v3.txt` | Reading v3 of letter 1 and its check (earlier ones in `..._v1.tsv`, `..._v2.tsv` and their checks) |
+| `resultados/transcripcion_v1_mss8695_carta16.txt`, `resultados/edicion_v4_carta16.txt`, `resultados/comprobar_v4_carta16.json` | Letter of 21-II-1610: transcription, literal output with v4 and measure |

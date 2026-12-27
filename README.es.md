@@ -111,10 +111,10 @@ Lectura comentada completa: [en español](lectura_carta_milan_1610.md) · [in En
 | cl· | t· | cla ta, cle te, clo to |
 | f·l | l· | fal la, fel le, fol lo, fil li |
 | x·l | g· | xal ga, xil gi, xol go |
-| g·l | d· | gol do, gul du |
+| g·l | d· | gol do |
 | m·l | la vocal | mel e, mol o |
 
-- **Números de tres cifras y algunos grupos de letras** para palabras: 230 = Su Magestad, 221 = servicio, 255 = vuestra, 259 = agora, 156 = Francia, 155 = Flandes; bus = carta, pan = rey, par = razón, pla = remedio, per = rebeldes, dar = cuidado.
+- **Números de tres cifras y algunos grupos de letras** para palabras: 230 = Su Magestad, 221 = servicio, 255 = vuestra, 156 = Francia, 155 = Flandes; bus = carta, pan = rey, par = razón, pla = remedio, per = rebeldes, dar = cuidado.
 - **Signos sueltos:** R y S = que, V = de, B = me, C = mi, A = ma.
 
 **Los grupos más frecuentes en las tres cartas** (tabla v3):
@@ -132,6 +132,16 @@ La tabla completa, con el origen de cada valor, está en [`resultados/tabla_1610
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
+
+### La carta de la imagen 16 trata del príncipe de Condé; la lectura pasa a la tabla v5 · 27 de diciembre de 2026
+
+![Final del texto en claro de la carta del 21 de febrero de 1610: «avisareisme de lo que se fuere ofreciendo y porque se entiende que en Francia dessean que el Pr. vaya a Roma, estareis advertido para no consentirlo de ninguna manera sin tener orden mía para ello»](docs/img/carta_21feb1610_claro.jpg)
+
+*Final del texto en claro de la época de la carta del 21 de febrero de 1610, en la página izquierda de la imagen 16: «…que el Pr[íncip]e vaya a Roma». Foto: Biblioteca Nacional de España, Mss/8695, imagen 16, CC BY 4.0; recortada.*
+
+- **La carta de la imagen 16 trata del príncipe de Condé.** Tiene en el mismo tomo su texto en claro de la época, en las imágenes 15 y 16, y no lo vimos al copiar la cifra. Su final se lee en nuestra foto (comprobado): «en Francia dessean que el Pr[íncip]e vaya a Roma, estaréis advertido para no consentirlo de ninguna manera sin tener orden mía para ello». El principio, según la transcripción de Brice Dudout en Cyphersolver, dice «tocante al Príncipe de Condé» (NO VERIFICADO por nosotros: no tenemos la imagen 15). La hipótesis que dábamos queda confirmada por el claro.
+- **Fecha corregida.** La carta se escribió en San Lorenzo («S.t Lor.ço», comprobado en la foto), no en Valladolid como dijimos.
+- **Carta 1 con la tabla v5** (edición). La lectura comentada pasa a la versión 3 y sigue leyendo 18 de 21 renglones. Ahora el 92 % de las letras leídas está en la salida literal de la tabla; antes, el 89 %. «Muy», «vinieren», «reinos» y «estuvieren» ya salen de la tabla, y tres grupos sin valor se leen con valores de la clave publicada: «aviso», «instancia» y «tiempo».
 
 ### La clave ya estaba publicada: corrección y tabla v5 · 27 de diciembre de 2026
 
@@ -190,7 +200,7 @@ Detalle, predicciones selladas y límites en [`resultados/prueba1_resultado.md`]
 ## Límites
 
 - **Un solo lector.** La transcripción de las tres cartas y de la copia la hizo un modelo de Claude. La carta 2 se copió después del sellado, pero quien la copió ya conocía la tabla.
-- **La carta 1 es edición.** Las tablas v3 y v4 se sacaron con la carta 2 y su copia, y ya no queda texto apartado. Lo leído casa letra a letra con la salida de la tabla en el 89 %.
+- **La carta 1 es edición.** Las tablas v3 y v4 se sacaron con la carta 2 y su copia, y ya no queda texto apartado. Lo leído casa letra a letra con la salida de la tabla v5 en el 92 % (con la v4, el 89 %).
 - **La copia en claro** tiene palabras cortadas en el borde, que no se han adivinado.
 - **Búsqueda de lecturas anteriores.** La clave ya estaba publicada (Garvía García 2026; Cyphersolver `anover1610`), y las cartas del Mss/8695 de las imágenes 16 y 42-43 ya estaban transcritas por Brice Dudout. No hemos encontrado ninguna lectura anterior de las dos cartas del Mss/775. Al principio se pasó por alto porque buscamos por la signatura de Milán y no por la cifra.
 
@@ -210,6 +220,7 @@ python3 -I analisis/edicion_1610_v4.py .
 python3 -I analisis/cotejo_lectura_1610_v2.py .
 python3 -I analisis/comprobar_v4_carta16.py .
 python3 -I analisis/edicion_1610_v5.py .
+python3 -I analisis/cotejo_lectura_1610_v3.py .
 ```
 
 ## Licencia y créditos

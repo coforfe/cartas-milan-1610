@@ -47,7 +47,7 @@ Extraídas sin recomprimir en `derivados/mss8695_imgN.jpeg`.
 
 | Imagen | Contenido | Dimensiones (px) | SHA-256 |
 |:---:|:---|:---:|:---|
-| 16 | Felipe III a Fuentes, Madrid, 21-II-1610, casi toda en cifra; refrenda Andrés de Prada | 1990 × 1539 | `a6b9cd1fb6466fe221b5afc24962866d8163bd8ae90eaac40e9ae1c9acb3d67f` |
+| 16 | Felipe III a Fuentes, San Lorenzo, 21-II-1610 (corregido el 27-XII; antes decía Madrid), casi toda en cifra; refrenda Andrés de Prada; a la izquierda, final de su texto en claro de la época | 1990 × 1539 | `a6b9cd1fb6466fe221b5afc24962866d8163bd8ae90eaac40e9ae1c9acb3d67f` |
 | 42 | Felipe III a Fuentes, responde a la carta de 22 de enero; cifra con frases en claro | 2022 × 1562 | `b0eef7b136e0fee4bfb2bff348f7fd753313360bf9ff6f3d7ef7d6dff39d9ae9` |
 | 43 | Izq.: final de la anterior, Madrid, 5-III-160? (último dígito ilegible); dcha.: el mismo texto en claro, sin cifra | 2022 × 1562 | `5ad2baf098206791dd4bd334589b8ae5c6b296383818f9a90c15cc1fe3d07732` |
 

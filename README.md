@@ -111,10 +111,10 @@ Full annotated reading: [in English](lectura_carta_milan_1610.en.md) · [en espa
 | cl· | t· | cla ta, cle te, clo to |
 | f·l | l· | fal la, fel le, fol lo, fil li |
 | x·l | g· | xal ga, xil gi, xol go |
-| g·l | d· | gol do, gul du |
+| g·l | d· | gol do |
 | m·l | the vowel | mel e, mol o |
 
-- **Three-digit numbers and some letter groups** for words: 230 = Su Magestad, 221 = servicio, 255 = vuestra, 259 = agora, 156 = Francia, 155 = Flandes; bus = carta, pan = rey, par = razón, pla = remedio, per = rebeldes, dar = cuidado.
+- **Three-digit numbers and some letter groups** for words: 230 = Su Magestad, 221 = servicio, 255 = vuestra, 156 = Francia, 155 = Flandes; bus = carta, pan = rey, par = razón, pla = remedio, per = rebeldes, dar = cuidado.
 - **Single signs:** R and S = que, V = de, B = me, C = mi, A = ma.
 
 **The most frequent groups in the three letters** (table v3):
@@ -132,6 +132,16 @@ The full table, with the source of each value, is in [`resultados/tabla_1610_v5.
 <!-- /clave -->
 
 ## Recent changes and conclusions
+
+### The letter on image 16 is about the Prince of Condé; the reading moves to table v5 · 27 December 2026
+
+![End of the clear text of the letter of 21 February 1610: "avisareisme de lo que se fuere ofreciendo y porque se entiende que en Francia dessean que el Pr. vaya a Roma, estareis advertido para no consentirlo de ninguna manera sin tener orden mía para ello"](docs/img/carta_21feb1610_claro.jpg)
+
+*End of the period clear text of the letter of 21 February 1610, on the left page of image 16: "…que el Pr[íncip]e vaya a Roma". Image: Biblioteca Nacional de España, Mss/8695, image 16, CC BY 4.0; cropped.*
+
+- **The letter on image 16 is about the Prince of Condé.** The volume holds its period clear text, on images 15 and 16, which we missed when copying the cipher. Its end can be read in our image (checked): "in France they wish the Prince to go to Rome; you shall be warned not to allow it in any way without my order". According to Brice Dudout's transcription in Cyphersolver, the beginning says "tocante al Príncipe de Condé" (NOT VERIFIED by us: we do not have image 15). The clear text confirms the hypothesis we gave.
+- **Date corrected.** The letter was written at San Lorenzo ("S.t Lor.ço", checked in the image), not at Valladolid as we said.
+- **Letter 1 with table v5** (editing). The annotated reading moves to version 3 and still reads 18 of 21 lines. Now 92% of the letters read are in the table's literal output, up from 89%. "Muy", "vinieren", "reinos" and "estuvieren" now come out of the table, and three groups without a value are read with values from the published key: "aviso", "instancia" and "tiempo".
 
 ### The key had already been published: correction and table v5 · 27 December 2026
 
@@ -190,7 +200,7 @@ Details, sealed predictions and limits in [`resultados/prueba1_resultado.md`](re
 ## Limits
 
 - **A single reader.** A Claude model transcribed the three letters and the copy. Letter 2 was copied after sealing, but the copyist already knew the table.
-- **Letter 1 is editing.** Tables v3 and v4 were built with letter 2 and its copy, so no held-out text is left. The reading matches the table's output letter by letter for 89%.
+- **Letter 1 is editing.** Tables v3 and v4 were built with letter 2 and its copy, so no held-out text is left. The reading matches the output of table v5 letter by letter for 92% (with v4, 89%).
 - **The clear copy** has words cut at the edge, which have not been guessed.
 - **Search for earlier readings.** The key had already been published (Garvía García 2026; Cyphersolver `anover1610`), and the letters of Mss/8695 on images 16 and 42-43 had been transcribed by Brice Dudout. We have found no earlier reading of the two letters of Mss/775. It was missed at first because we searched by the Milan shelfmark, not by the cipher.
 
@@ -210,6 +220,7 @@ python3 -I analisis/edicion_1610_v4.py .
 python3 -I analisis/cotejo_lectura_1610_v2.py .
 python3 -I analisis/comprobar_v4_carta16.py .
 python3 -I analisis/edicion_1610_v5.py .
+python3 -I analisis/cotejo_lectura_1610_v3.py .
 ```
 
 ## Licence and credits
