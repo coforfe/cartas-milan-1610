@@ -134,12 +134,31 @@ Es la carta de Felipe III al conde de Fuentes con la que se sacó la tabla. Trat
 rebeldes poblaran y fortificaran («a Isladeras», dice la copia), y de la paz con los de las islas. Su texto en claro está en las imágenes 43-44 del mismo
 tomo (`resultados/claro_mss8695_43-44.txt`). No es una lectura nueva: el claro de la época está en el tomo.
 
+## Una tercera carta: Valladolid, 21 de febrero de 1610 (Mss/8695, imagen 16)
+
+Original de Felipe III al conde de Fuentes, firmado «Yo el Rey» y «Andrés de Prada». Empieza en claro, *«Después que os escriví la carta cuyo duplicado va con esta»*, y sigue en cifra, unos 19 renglones y 425 grupos. **No se usó para hacer ninguna tabla.** Se copió el 27 de diciembre de 2026, con la tabla v4 ya publicada, y se leyó con ella sin cambiarla.
+
+**Comprobado** (`analisis/comprobar_v4_carta16.py`, sin predicción sellada):
+- La tabla v4 da valor a 376 de los 425 grupos (0,885).
+- El texto se parece más al castellano del *Quijote* que con cualquiera de las 200 tablas barajadas: nota −2,217; la mejor barajada, −2,331.
+
+**Inferido:** el grupo `25`, que no está en la tabla y sale 26 veces, vale **e** («se fue ofreciendo», «se entiende», «los bien»). No entra en la medida.
+
+**Lectura de edición** (literal en `resultados/edicion_v4_carta16.txt`; ‹…› = sin leer; entre corchetes, lo que se suple):
+
+> ‹…› que salga de Flandes y pase ‹…› para ‹…›; y os encargo ‹…› le recib[á]is, honréis y [a]cariciéis, y miréis por su persona ‹…› he recibido ‹…› de mi protección y [am]paro ‹…› por la poca ‹…› que ‹…› de sus promesas ‹…› Por una parte, ‹…› deseo de que se componga con él; por otra, procuréis ‹…› lo contrario, con la ‹…› que de vos me prometo; y remitiéndome ‹…› lo que toca ‹…› se fue ofreciendo; y porque se entiende que en Francia ‹…› para ‹…› consentirlo en ninguna manera sin tener orden mía para ello.
+
+**Comentario** (inferido):
+- El rey anuncia a Fuentes que alguien sale de Flandes y pasa a su gobierno. Le pide que lo reciba, lo honre y lo acaricie, y que mire por su persona bajo su protección y amparo.
+- No debe consentir nada, «en ninguna manera», sin una orden del rey, porque en Francia se busca otra cosa.
+- **Hipótesis, NO VERIFICADA:** encaja con la huida del príncipe de Condé, que en febrero de 1610 dejó Bruselas por Milán para escapar de Enrique IV. Si fuera así, el «Carlos Roca» de las cartas de abril podría ser el mismo asunto. Ningún grupo leído dice «Condé». El `133`, tras «pase el…», queda sin valor.
+
 ## Límites
 
 - Un solo lector, un modelo de IA, para las tres cartas y la copia. Las dudas de la transcripción van marcadas con «?». La carta 2 se
   copió después del sellado, pero quien la copió ya conocía la tabla.
 - La copia en claro del f. 296 tiene palabras cortadas en el borde derecho del vuelto, que no se han adivinado.
-- La lectura de la carta 1 es edición, sin texto apartado. Cuatro de sus renglones en cifra no se leen.
+- La lectura de la carta 1 es edición, sin texto apartado. Tres de sus renglones en cifra no se leen.
 - No se ha buscado en otros archivos quién era Carlos Roca, ni ninguna lectura anterior fuera de Cyphersolver.
 
 ## Archivos
@@ -153,3 +172,4 @@ tomo (`resultados/claro_mss8695_43-44.txt`). No es una lectura nueva: el claro d
 | `resultados/edicion_v3_medidas.json` | Cotejo con la copia del f. 296 |
 | `resultados/tabla_1610_v4.tsv`, `resultados/edicion_v4_cartas.txt`, `resultados/edicion_v4_medidas.json` | Tabla v4, salida literal y medida |
 | `resultados/lectura_carta1_v2.tsv`, `resultados/cotejo_lectura_carta1_v2.txt` | Lectura de la carta 1 y su cotejo (la v1, en `..._v1.tsv` y `cotejo_lectura_carta1.txt`) |
+| `resultados/transcripcion_v1_mss8695_carta16.txt`, `resultados/edicion_v4_carta16.txt`, `resultados/comprobar_v4_carta16.json` | Carta del 21-II-1610: transcripción, salida literal y medida |

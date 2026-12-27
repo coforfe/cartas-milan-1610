@@ -136,12 +136,31 @@ for the rebels to settle and fortify ("a Isladeras", the copy says), and with th
 on images 43-44 of the same volume (`resultados/claro_mss8695_43-44.txt`). It is not a new reading: the period clear text is in the
 volume.
 
+## A third letter: Valladolid, 21 February 1610 (Mss/8695, image 16)
+
+An original from Philip III to the Count of Fuentes, signed "Yo el Rey" and "Andrés de Prada". It opens in clear, *"Después que os escriví la carta cuyo duplicado va con esta"* ("Since I wrote you the letter whose duplicate goes with this one"), and goes on in cipher, some 19 lines and 425 groups. **It was not used to build any table.** It was copied on 27 December 2026, with table v4 already published, and read with it unchanged.
+
+**Checked** (`analisis/comprobar_v4_carta16.py`, no sealed prediction):
+- Table v4 gives a value to 376 of the 425 groups (0.885).
+- The text is closer to the Spanish of the *Quijote* than with any of 200 shuffled tables: score −2.217; the best shuffled, −2.331.
+
+**Inferred:** group `25`, not in the table and found 26 times, is **e** ("se fue ofreciendo", "se entiende", "los bien"). It is not used in the measure.
+
+**Editorial reading** (literal output in `resultados/edicion_v4_carta16.txt`; ‹…› = unread; brackets = supplied):
+
+> ‹…› that he leave Flanders and pass ‹…› to ‹…›; and I charge you ‹…› to receive him, honour him and [ca]ress him, and look after his person ‹…› I have received ‹…› of my protection and [shel]ter ‹…› for the little ‹…› that ‹…› of his promises ‹…› On the one hand, ‹…› wish that he come to terms with him; on the other, you are to procure ‹…› the contrary, with the ‹…› I expect of you; and referring me ‹…› what concerns ‹…› was being offered; and because it is understood that in France ‹…› to ‹…› allow it in no way without having my order for it.
+
+**Commentary** (inferred):
+- The king tells Fuentes that someone is leaving Flanders for his government. Fuentes is to receive him, honour and caress him, and look after his person under the king's protection.
+- He is to allow nothing, "in no way", without the king's order, because France wants something else.
+- **Hypothesis, NOT VERIFIED:** it fits the flight of the Prince of Condé, who in February 1610 left Brussels for Milan to escape Henry IV. If so, the "Carlos Roca" of the April letters might be the same affair. No group read says "Condé". `133`, after "pase el…", has no value.
+
 ## Limits
 
 - A single reader, an AI model, for all three letters and the copy. Doubts in the transcription are marked "?". Letter 2 was copied
   after sealing, but the copyist already knew the table.
 - The clear copy on f. 296 has words cut at the right edge of the verso, which have not been guessed.
-- The reading of letter 1 is editing, with no held-out text. Four of its cipher lines cannot be read.
+- The reading of letter 1 is editing, with no held-out text. Three of its cipher lines cannot be read.
 - No search has been made in other archives for who Carlos Roca was, nor for any earlier reading outside Cyphersolver.
 
 ## Files
@@ -155,3 +174,4 @@ volume.
 | `resultados/edicion_v3_medidas.json` | Check against the copy on f. 296 |
 | `resultados/tabla_1610_v4.tsv`, `resultados/edicion_v4_cartas.txt`, `resultados/edicion_v4_medidas.json` | Table v4, literal output and measure |
 | `resultados/lectura_carta1_v2.tsv`, `resultados/cotejo_lectura_carta1_v2.txt` | Reading of letter 1 and its check (v1 in `..._v1.tsv` and `cotejo_lectura_carta1.txt`) |
+| `resultados/transcripcion_v1_mss8695_carta16.txt`, `resultados/edicion_v4_carta16.txt`, `resultados/comprobar_v4_carta16.json` | Letter of 21-II-1610: transcription, literal output and measure |

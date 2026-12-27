@@ -1,0 +1,27 @@
+# Felipe III al conde de Fuentes, Valladolid, 21 de febrero de 1610. BNE Mss/8695, imagen 16 (pág. dcha.), original firmado «Yo el Rey» y «Andrés de Prada».
+# Transcripción v1 de la cifra (2026-12-27). Un solo lector (Claude), sobre medias líneas a 3x (datos/derivados/franjas16/l*a,b,c.png). No se corrige: las decisiones van en versiones nuevas.
+# Mismas convenciones que transcripcion_v1_mss8695_carta42.txt. ? = dudoso. [texto] = en claro.
+# Los números van pegados en el original («2059clo4728cle»). Se parten aquí en parejas; un grupo de tres cifras solo cuando la tirada es impar
+#   y el trío está en la tabla (155, 156) o no hay otra partición (133, 217, 219: dudosos). El 7 se escribe a veces como «>».
+# p = signo como una beta (ꞵ); se toma por p porque «ꞵan» repite el «pan» de la tabla. B = signo como ß. d = signo como ∂.
+# [Ill.e Conde de Fuentes ... Después que os escriví la carta cuyo duplicado va con esta,]
+l01 20 59 clo 47 28 cle 10 26 yal 54 d? u 24 25 73 Ju 28
+l02 26 clo S Ja 26 xal 54 155 37 ba Je 10 n 25 133? hin n cle A 33 Je xul 76
+l03 37 55 33 25 28 47 32 xol 37 gel? b? fel 73 49 70 10 O 24 55 28 73 25 O 37 10 47
+l04 74 49 25 O 37 C 73 O fla 60 32 Ju yi bu n bu Je p 24 10 10 16 57 26 25
+l05 24 25 73 49 70 40 57 54 11 10 36 55 54 C 29 76 cle 49 55 28 37 59 ba 76
+l06 54 A xe 54 fol pe 24 25 R 40 74 57 10 13 70 mel cli 76 33 S fi 14? 40 25 28
+l07 25 26 Zin? yal n cla 32 n 70 25 26 clo 54 33 mel 70 mil B 37 69 11 55 26
+l08 70 mel 10 56 25 28 70 40 53 54 33 cle pan 60 32 fal 60 47 219? S
+l09 bu 25 54 cle 67 32 54 Ju 33 29 76 B Ja 33 dir? R d? 33 34 72 28 57
+l10 60 32 70 66 ba 32 cle 25 28 fol bu 11 26 40 51 54 Je 55 54 S Je 51 27
+l11 60 28 xal 51 28 25 26 60 32 55 34 72 29 76 52 73 O 54 Je 217? fol 51 28
+l12 34 72 74 55 51 28 fal len? S 54 70 p B 29 76 B clo 37 73 C cli 25 28 57 B
+l13 10 fol pe le? 28 xol n 12 74 clo 69 S 53 R 10 66 20 56 32 Ji 69 n be
+l14 72 32 S 51 28 10 70 mel bu n clo 25 28 25 55 33 A 69 33 fol S clo 47
+l15 10 n cle fir? Je Ja 47 72 54 26 25 26 18 77 clo S dir? 37 10 28 B 54 fol R?
+l16 Je 18 70 mel 25 55 18 73 49 25 28 57 37 60 32 S Je 25 28 cli 25 28 54 S
+l17 25 28 156 54 Je xo? 10 28 R 25 26 yal 70 10 37 20? plo? n cla 73 O 10 23
+l18 70 mel cli 57 ba 72 69 51 28 Je 28 cli 32 fol 54 glis? A 67 72 Ji 28
+l19 cle 67 32 hil C 10 ba 72 25 16 55
+# [de Valladolid a 21 de hebrero 1610. Yo el Rey. Andrés de Prada.]

@@ -132,6 +132,16 @@ The full table, with the source of each value, is in [`resultados/tabla_1610_v4.
 
 ## Recent changes and conclusions
 
+### A third letter, read with the table unchanged · 27 December 2026
+
+![Start of the letter of 21 February 1610: the greeting and first sentence in clear, then seven lines of numbers and syllables](docs/img/carta_21feb1610.jpg)
+
+*Letter from Philip III to the Count of Fuentes, Valladolid, 21 February 1610. Image: Biblioteca Nacional de España, Mss/8695, image 16, CC BY 4.0; cropped.*
+
+- **Table v4 reads a letter that was not used to build it.** It gives a value to 376 of its 425 groups and beats 200 shuffled tables (no sealed prediction).
+- **What it says** (inferred): someone leaves Flanders for Milan. The king asks Fuentes to receive him, honour him and look after his person, and to allow nothing without his order, because France wants something else.
+- **Hypothesis, NOT VERIFIED:** the flight of the Prince of Condé to Milan in February 1610. No group read gives his name. Details in the [reading](lectura_carta_milan_1610.en.md).
+
 ### One more line of letter 1 · 27 December 2026
 
 ![Left, the clear copy of letter 2; right, the same letter in cipher](docs/img/carta2_copia_y_cifra.jpg)
@@ -159,6 +169,7 @@ The full table, with the source of each value, is in [`resultados/tabla_1610_v4.
 | 1 | Does table v1, built from the Mss/8695 letter, read letter 1? | Passed | coverage 0.83; score −2.338 against −2.432 for the best shuffled table | coverage ≥ 0.60 and score > best shuffled |
 | 2 | Does table v2 read letter 2, held out? | Passed | coverage 0.89; score −2.416 against −2.626 | coverage ≥ 0.60 and score > best shuffled |
 | — | Check against the copy on f. 296 (not sealed) | Matches | 0.673 of the letters; best shuffled 0.253 | — |
+| — | Does table v4, unchanged, read the letter of 21-II-1610 (Mss/8695, img. 16)? Not sealed | Yes | coverage 0.885; score −2.217 against −2.331 for the best shuffled | — |
 
 Details, sealed predictions and limits in [`resultados/prueba1_resultado.md`](resultados/prueba1_resultado.md) and [`resultados/prueba2_resultado.md`](resultados/prueba2_resultado.md) (in Spanish). The hashes of the predictions are in [`resultados/PREDICCIONES_SELLADAS.tsv`](resultados/PREDICCIONES_SELLADAS.tsv).
 
@@ -183,6 +194,7 @@ python3 -I analisis/edicion_1610_v3.py .
 python3 -I analisis/cotejo_lectura_1610.py .
 python3 -I analisis/edicion_1610_v4.py .
 python3 -I analisis/cotejo_lectura_1610_v2.py .
+python3 -I analisis/comprobar_v4_carta16.py .
 ```
 
 ## Licence and credits

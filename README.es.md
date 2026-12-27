@@ -132,6 +132,16 @@ La tabla completa, con el origen de cada valor, está en [`resultados/tabla_1610
 
 ## Cambios recientes y conclusiones
 
+### Una tercera carta, leída con la tabla sin tocarla · 27 de diciembre de 2026
+
+![Principio de la carta del 21 de febrero de 1610: el saludo y la primera frase en claro, y siete renglones de números y sílabas](docs/img/carta_21feb1610.jpg)
+
+*Carta de Felipe III al conde de Fuentes, Valladolid, 21 de febrero de 1610. Foto: Biblioteca Nacional de España, Mss/8695, imagen 16, CC BY 4.0; recortada.*
+
+- **La tabla v4 lee una carta que no se usó para hacerla.** Da valor a 376 de sus 425 grupos y gana a las 200 tablas barajadas (sin predicción sellada).
+- **Qué dice** (inferido): alguien sale de Flandes hacia Milán. El rey pide a Fuentes que lo reciba, lo honre y mire por su persona, y que no consienta nada sin orden suya, porque en Francia se busca otra cosa.
+- **Hipótesis, NO VERIFICADA:** la huida del príncipe de Condé a Milán en febrero de 1610. Ningún grupo leído dice su nombre. Detalle en la [lectura](lectura_carta_milan_1610.md).
+
 ### Un renglón más de la carta 1 · 27 de diciembre de 2026
 
 ![A la izquierda, la copia en claro de la carta 2; a la derecha, la misma carta en cifra](docs/img/carta2_copia_y_cifra.jpg)
@@ -159,6 +169,7 @@ La tabla completa, con el origen de cada valor, está en [`resultados/tabla_1610
 | 1 | ¿Lee la tabla v1, sacada de la carta del Mss/8695, la carta 1? | Superada | cobertura 0,83; nota −2,338 frente a −2,432 de la mejor barajada | cobertura ≥ 0,60 y nota > mejor barajada |
 | 2 | ¿Lee la tabla v2 la carta 2, apartada? | Superada | cobertura 0,89; nota −2,416 frente a −2,626 | cobertura ≥ 0,60 y nota > mejor barajada |
 | — | Cotejo con la copia del f. 296 (sin sellar) | Coincide | 0,673 de las letras; mejor barajada 0,253 | — |
+| — | ¿Lee la tabla v4, sin cambios, la carta del 21-II-1610 (Mss/8695, img. 16)? Sin sellar | Sí | cobertura 0,885; nota −2,217 frente a −2,331 de la mejor barajada | — |
 
 Detalle, predicciones selladas y límites en [`resultados/prueba1_resultado.md`](resultados/prueba1_resultado.md) y [`resultados/prueba2_resultado.md`](resultados/prueba2_resultado.md). Huellas de las predicciones, en [`resultados/PREDICCIONES_SELLADAS.tsv`](resultados/PREDICCIONES_SELLADAS.tsv).
 
@@ -183,6 +194,7 @@ python3 -I analisis/edicion_1610_v3.py .
 python3 -I analisis/cotejo_lectura_1610.py .
 python3 -I analisis/edicion_1610_v4.py .
 python3 -I analisis/cotejo_lectura_1610_v2.py .
+python3 -I analisis/comprobar_v4_carta16.py .
 ```
 
 ## Licencia y créditos
