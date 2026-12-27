@@ -40,9 +40,9 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 <!-- contexto -->
 ## Contexto histórico y personajes
 
-**Por qué se escribió.** Era la primavera de 1610. Enrique IV de Francia preparaba la guerra, y en abril firmó con el duque de Saboya el [tratado de Bruzolo](https://en.wikipedia.org/wiki/Treaty_of_Brussol) (en inglés), contra el Milanesado español. Enrique IV fue asesinado el 14 de mayo, y el tratado quedó en nada. El conde de Fuentes, gobernador de Milán, murió allí en julio.
+**Por qué se escribió.** En la primavera de 1610 Enrique IV de Francia preparaba la guerra, y en abril firmó con el duque de Saboya el tratado de Bruzolo, contra el Milanesado español. Enrique IV fue asesinado el 14 de mayo, y el tratado quedó en nada.
 
-**Qué preocupaba.** Las cartas no dicen qué ofrecía Carlos Roca. Dicen que el rey le agradece su celo y le manda acudir a Fuentes para contarle todo. También le asegura su protección y una recompensa. En la carta 1, ni él ni los que vengan con él a estos reinos serán entregados, y la Inquisición no preguntará por lo sucedido fuera de ellos (inferido).
+**Qué preocupaba.** Las cartas no dicen qué ofrecía Carlos Roca. Por lo que se le promete, temía que lo entregaran, quizá a Francia, y que la Inquisición le pidiera cuentas (inferido). El original firmado se quedó en la Corte, por miedo a que lo interceptaran.
 
 **Quién es quién**
 
@@ -53,15 +53,15 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 </table>
 
 - *Escribe:* **[Felipe III](https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a)**, rey de España.
-- *Recibe:* **Carlos Roca** («Carles Roca» en la carta 1), de quien no hemos encontrado una biografía.
-- *Se menciona a:* el **[conde de Fuentes](https://es.wikipedia.org/wiki/Pedro_Enr%C3%ADquez_de_Acevedo)**, Pedro Enríquez de Acevedo, gobernador de Milán de 1600 a 1610; y el Emperador, «mi señor, que haya gloria», con quien sirvieron los antepasados de Roca.
-- *Firma la nota:* **[Andrés de Prada](https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada)**, secretario de Estado, que en 1610 pasó a la Secretaría de Italia.
+- *Recibe:* **Carlos Roca** («Carles Roca» en la otra carta), de quien no hemos encontrado una biografía.
+- *Se menciona a:* el **[conde de Fuentes](https://es.wikipedia.org/wiki/Pedro_Enr%C3%ADquez_de_Acevedo)**, Pedro Enríquez de Acevedo, gobernador de Milán, que murió en julio de 1610; y el Emperador, «mi señor, que haya gloria», a quien sirvieron los antepasados de Roca.
+- *Firma la nota:* **[Andrés de Prada](https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada)**, secretario de Estado.
 
-*Cada nombre lleva a su biografía en Wikipedia, y el retrato, a su original. Carlos Roca va sin enlace: no hemos encontrado una biografía segura.*
+*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
 
-<details><summary><b>Retrato: autor, fecha y licencia</b></summary>
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
 
-El retrato viene de [Wikimedia Commons](https://commons.wikimedia.org/), recortado y reducido.
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
 
 - **Felipe III:** Pedro Antonio Vidal, 1617. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg)
 

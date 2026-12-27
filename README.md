@@ -10,7 +10,7 @@
 > - **Letter 1:** read in part, 17 of its 21 cipher lines. It has no clear copy, and we have found no earlier reading.
 > - **Still needed:** a review by an expert.
 
-**Go to:** [Background and people](#historical-background-and-people) · [What the letters say](#what-the-letters-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-tests-in-order) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
+**Go to:** [Context and people](#historical-context-and-people) · [What the letters say](#what-the-letters-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-tests-in-order) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Summary
 
@@ -38,30 +38,30 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 - **How many errors the transcription has.** A single reader, a Claude model, made it.
 
 <!-- contexto -->
-## Historical background and people
+## Historical context and people
 
-**Why it was written.** It was the spring of 1610. Henry IV of France was preparing for war, and in April he signed the [Treaty of Brussol](https://en.wikipedia.org/wiki/Treaty_of_Brussol) with the Duke of Savoy, aimed at Spanish Milan. Henry IV was murdered on 14 May, and the treaty came to nothing. The Count of Fuentes, governor of Milan, died there in July.
+**Why it was written.** In the spring of 1610 Henry IV of France was preparing for war, and in April he signed the Treaty of Brussol with the Duke of Savoy, aimed at Spanish Milan. Henry IV was murdered on 14 May, and the treaty came to nothing.
 
-**What was at stake.** The letters do not say what Carlos Roca was offering. They say that the king thanks him for his zeal and sends him to Fuentes to tell him everything. The king also assures him of his protection and a reward. In letter 1, neither he nor those who come with him to these kingdoms will be handed over, and the Inquisition will not inquire into what happened outside them (inferred).
+**What was worrying them.** The letters do not say what Carlos Roca was offering. Judging by what he is promised, he feared being handed over, perhaps to France, and being called to account by the Inquisition (inferred). The signed original stayed at court, for fear that it might be seized.
 
 **Who is who**
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg"><img src="docs/img/retratos/1605_felipe_iii.jpg" width="110" alt="Portrait of Philip III"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_III_of_Spain">Philip III</a></b><br>writes</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg"><img src="docs/img/retratos/1605_felipe_iii.jpg" width="110" alt="Portrait of Philip III"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_III_of_Spain">Philip III</a></b><br>writer</sub></td>
 </tr>
 </table>
 
-- *Writes:* **[Philip III](https://en.wikipedia.org/wiki/Philip_III_of_Spain)**, King of Spain.
-- *Receives:* **Carlos Roca** ("Carles Roca" in letter 1), for whom we have found no biography.
-- *Mentioned:* the **[Count of Fuentes](https://en.wikipedia.org/wiki/Pedro_Henriquez_de_Acevedo,_Count_of_Fuentes)**, Pedro Enríquez de Acevedo, governor of Milan from 1600 to 1610; and the Emperor, "my lord, may he be in glory", whom Roca's forebears served.
-- *Signs the note:* **[Andrés de Prada](https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada)** (in Spanish), secretary of state, who in 1610 moved to the secretariat for Italy.
+- *Writer:* **[Philip III](https://en.wikipedia.org/wiki/Philip_III_of_Spain)**, King of Spain.
+- *Recipient:* **Carlos Roca** (“Carles Roca” in the other letter), for whom we have found no biography.
+- *Mentioned:* the **[Count of Fuentes](https://en.wikipedia.org/wiki/Pedro_Henriquez_de_Acevedo,_Count_of_Fuentes)**, Pedro Enríquez de Acevedo, governor of Milan, who died in July 1610; and the Emperor, “my lord, may he be in glory”, whom Roca's forebears served.
+- *Signs the note:* **[Andrés de Prada](https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada)** (in Spanish), secretary of state.
 
-*Each name links to its biography on Wikipedia, and the portrait to its original. Carlos Roca has no link: we have found no reliable biography.*
+*Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
 
-<details><summary><b>Portrait: artist, date and licence</b></summary>
+<details><summary><b>Portraits: artists, dates and licences</b></summary>
 
-The portrait comes from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced.
+The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
 
 - **Philip III:** Pedro Antonio Vidal, 1617. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg)
 
@@ -177,5 +177,5 @@ python3 -I analisis/cotejo_lectura_1610.py .
 
 - **Images:** Biblioteca Nacional de España, Mss/775 and Mss/8695, CC BY 4.0.
 - **This work:** code under the MIT licence ([LICENSE](LICENSE)); texts, figures and results under CC BY 4.0 ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
-- **Portrait:** Wikimedia Commons, public domain; see [its section](#historical-background-and-people).
+- **Portrait:** Wikimedia Commons, public domain; see [its section](#historical-context-and-people).
 - Transcription, table and reading made with Claude Code (Claude, by Anthropic), under the author's direction.
