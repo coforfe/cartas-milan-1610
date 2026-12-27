@@ -7,7 +7,7 @@
 > **Estado:**
 > - **La tabla de la cifra se ha reconstruido aquí**, a partir de una carta del mismo año que tiene su texto en claro, y ha superado dos pruebas con predicción sellada.
 > - **Carta 2:** leída. Es la carta del rey a Carlos Roca, y su copia en claro de la época confirma la lectura.
-> - **Carta 1:** leída en parte, 17 de sus 21 renglones en cifra. No tiene copia en claro, y no hemos encontrado ninguna lectura anterior.
+> - **Carta 1:** leída en parte, 18 de sus 21 renglones en cifra. No tiene copia en claro, y no hemos encontrado ninguna lectura anterior.
 > - **Falta** que lo revise una persona experta.
 
 **Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dicen](#qué-dicen-las-cartas-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
@@ -34,7 +34,7 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 ### Lo que no sabemos
 
 - **Quién era Carlos Roca**, y por qué podía temer a la Inquisición o que lo entregaran a Francia.
-- **Cuatro renglones de la carta 1** y algunos grupos que salen una sola vez.
+- **Tres renglones de la carta 1** y algunos grupos que salen una sola vez.
 - **Cuánto falla la transcripción.** La hizo un solo lector, un modelo de Claude.
 
 <!-- contexto -->
@@ -127,10 +127,20 @@ Lectura comentada completa: [en español](lectura_carta_milan_1610.md) · [in En
 | fel | le | Je | se | cle | te |
 | 230 | Su Magestad | 221 | servicio | 255 | vuestra |
 
-La tabla completa, con el origen de cada valor, está en [`resultados/tabla_1610_v3.tsv`](resultados/tabla_1610_v3.tsv). Algunos grupos que salen una sola vez tienen allí dos palabras pegadas (`220`, `xul`, `lo`, `glis`). Son restos del cotejo automático, no lecturas.
+La tabla completa, con el origen de cada valor, está en [`resultados/tabla_1610_v4.tsv`](resultados/tabla_1610_v4.tsv). La v4 corrige dos valores de la v3 con las dos copias en claro: 60 = po («poner», «podrá») y yi = persona («vuestra persona»). Algunos grupos que salen una sola vez tienen allí dos palabras pegadas (`220`, `xul`, `lo`, `glis`). Son restos del cotejo automático, no lecturas.
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
+
+### Un renglón más de la carta 1 · 27 de diciembre de 2026
+
+![A la izquierda, la copia en claro de la carta 2; a la derecha, la misma carta en cifra](docs/img/carta2_copia_y_cifra.jpg)
+
+*Carta 2: copia en claro (f. 296r) y cifra (f. 298r). Foto: Biblioteca Nacional de España, Mss/775, CC BY 4.0; recortada y montada.*
+
+- **Dos valores corregidos con las copias en claro** (tabla v4, edición): el grupo `60` es «po» («obliga a poner», «le podrá») y `yi` es «persona» («vuestra persona»).
+- **La carta 1 se lee ahora en 18 de sus 21 renglones.** Empieza «… Su Majestad … responderá a la persona que aquí ha venido», y el rey asegura «la protección de su persona y de los que con él vinieren»; «podrán estar seguros» en estos reinos.
+- El parecido de la carta 2 con su copia sube de 0,810 a 0,818: el cambio no empeora nada.
 
 ### Las dos cartas de Milán, leídas con una tabla reconstruida · 27 de diciembre de 2026
 
@@ -155,7 +165,7 @@ Detalle, predicciones selladas y límites en [`resultados/prueba1_resultado.md`]
 ## Límites
 
 - **Un solo lector.** La transcripción de las tres cartas y de la copia la hizo un modelo de Claude. La carta 2 se copió después del sellado, pero quien la copió ya conocía la tabla.
-- **La carta 1 es edición.** La tabla v3 se sacó con la carta 2 y su copia, y ya no queda texto apartado. Lo leído casa letra a letra con la salida de la tabla en el 89 %.
+- **La carta 1 es edición.** Las tablas v3 y v4 se sacaron con la carta 2 y su copia, y ya no queda texto apartado. Lo leído casa letra a letra con la salida de la tabla en el 89 %.
 - **La copia en claro** tiene palabras cortadas en el borde, que no se han adivinado.
 - **Búsqueda de lecturas anteriores.** No hemos encontrado ninguna, sin agotar la búsqueda: solo se ha mirado Cyphersolver.
 
@@ -171,6 +181,8 @@ python3 -I analisis/prueba_tabla1610_carta2.py . comprobar
 python3 -I analisis/alinear_carta2_v5.py .
 python3 -I analisis/edicion_1610_v3.py .
 python3 -I analisis/cotejo_lectura_1610.py .
+python3 -I analisis/edicion_1610_v4.py .
+python3 -I analisis/cotejo_lectura_1610_v2.py .
 ```
 
 ## Licencia y créditos

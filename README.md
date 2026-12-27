@@ -7,7 +7,7 @@
 > **Status:**
 > - **The cipher table was rebuilt here**, from a letter of the same year that has its clear text, and it passed two tests with sealed predictions.
 > - **Letter 2:** read. It is the king's letter to Carlos Roca, and its period clear copy confirms the reading.
-> - **Letter 1:** read in part, 17 of its 21 cipher lines. It has no clear copy, and we have found no earlier reading.
+> - **Letter 1:** read in part, 18 of its 21 cipher lines. It has no clear copy, and we have found no earlier reading.
 > - **Still needed:** a review by an expert.
 
 **Go to:** [Context and people](#historical-context-and-people) · [What the letters say](#what-the-letters-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-tests-in-order) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
@@ -34,7 +34,7 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 ### What we do not know
 
 - **Who Carlos Roca was**, and why he might fear the Inquisition or being handed over to France.
-- **Four lines of letter 1** and a few groups that occur only once.
+- **Three lines of letter 1** and a few groups that occur only once.
 - **How many errors the transcription has.** A single reader, a Claude model, made it.
 
 <!-- contexto -->
@@ -127,10 +127,20 @@ Full annotated reading: [in English](lectura_carta_milan_1610.en.md) · [en espa
 | fel | le | Je | se | cle | te |
 | 230 | Su Magestad | 221 | servicio | 255 | vuestra |
 
-The full table, with the source of each value, is in [`resultados/tabla_1610_v3.tsv`](resultados/tabla_1610_v3.tsv). A few groups that occur only once have two words run together there (`220`, `xul`, `lo`, `glis`). These are leftovers of the automatic match, not readings.
+The full table, with the source of each value, is in [`resultados/tabla_1610_v4.tsv`](resultados/tabla_1610_v4.tsv). v4 corrects two values of v3 using both clear copies: 60 = po ("poner", "podrá") and yi = persona ("vuestra persona"). A few groups that occur only once have two words run together there (`220`, `xul`, `lo`, `glis`). These are leftovers of the automatic match, not readings.
 <!-- /clave -->
 
 ## Recent changes and conclusions
+
+### One more line of letter 1 · 27 December 2026
+
+![Left, the clear copy of letter 2; right, the same letter in cipher](docs/img/carta2_copia_y_cifra.jpg)
+
+*Letter 2: clear copy (f. 296r) and cipher (f. 298r). Images: Biblioteca Nacional de España, Mss/775, CC BY 4.0; cropped and combined.*
+
+- **Two values corrected with the clear copies** (table v4, editing): group `60` is "po" ("obliga a poner", "le podrá") and `yi` is "persona" ("vuestra persona").
+- **Letter 1 now reads in 18 of its 21 lines.** It begins "… His Majesty … will answer the person who has come here", and the king promises "the protection of his person and of those who come with him"; they "may be safe" in these kingdoms.
+- The likeness of letter 2 to its copy rises from 0.810 to 0.818: the change makes nothing worse.
 
 ### The two Milan letters, read with a rebuilt table · 27 December 2026
 
@@ -155,7 +165,7 @@ Details, sealed predictions and limits in [`resultados/prueba1_resultado.md`](re
 ## Limits
 
 - **A single reader.** A Claude model transcribed the three letters and the copy. Letter 2 was copied after sealing, but the copyist already knew the table.
-- **Letter 1 is editing.** Table v3 was built with letter 2 and its copy, so no held-out text is left. The reading matches the table's output letter by letter for 89%.
+- **Letter 1 is editing.** Tables v3 and v4 were built with letter 2 and its copy, so no held-out text is left. The reading matches the table's output letter by letter for 89%.
 - **The clear copy** has words cut at the edge, which have not been guessed.
 - **Search for earlier readings.** We have found none, without exhausting the search: only Cyphersolver was checked.
 
@@ -171,6 +181,8 @@ python3 -I analisis/prueba_tabla1610_carta2.py . comprobar
 python3 -I analisis/alinear_carta2_v5.py .
 python3 -I analisis/edicion_1610_v3.py .
 python3 -I analisis/cotejo_lectura_1610.py .
+python3 -I analisis/edicion_1610_v4.py .
+python3 -I analisis/cotejo_lectura_1610_v2.py .
 ```
 
 ## Licence and credits

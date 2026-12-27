@@ -3,7 +3,7 @@
 Biblioteca Nacional de España, Mss/775, ff. 294r-v y 298r-v (cifra) y f. 296r-v (copia en claro). Con ellas se ha usado la carta
 de las imágenes 42-43 del Mss/8695, del mismo año y con la misma cifra. Fotos: BNE, dominio público, CC BY 4.0.
 
-Versión 1, 27 de diciembre de 2026. La transcripción, la tabla y la lectura las ha hecho un modelo de IA (Claude, de Anthropic),
+Versión 2, 27 de diciembre de 2026 (la v1 leía 17 renglones de la carta 1; la v2, con la tabla v4, 18). La transcripción, la tabla y la lectura las ha hecho un modelo de IA (Claude, de Anthropic),
 dirigido por el autor del proyecto. **Ninguna persona experta las ha revisado todavía.**
 
 ## En pocas palabras
@@ -12,7 +12,7 @@ dirigido por el autor del proyecto. **Ninguna persona experta las ha revisado to
   cifra. La sigue una nota de **Andrés de Prada**, también en cifra. El f. 296r-v guarda una copia en claro de las dos. **Leída
   (comprobado):** la tabla v2, sellada antes de copiar esa hoja, reproduce el 67 % de sus letras. La mejor de 200 tablas barajadas
   llega al 25 %.
-- **La carta 1** (f. 294r-v) trata del mismo asunto y no tiene copia en claro. **Leída en parte:** 17 de sus 21 renglones en cifra
+- **La carta 1** (f. 294r-v) trata del mismo asunto y no tiene copia en claro. **Leída en parte:** 18 de sus 21 renglones en cifra
   dan texto seguido. Lo que se lee: Carlos Roca debe acudir al conde de Fuentes y comunicarle todo; el rey le asegura su protección;
   él y los que vengan con él estarán seguros en estos reinos; no será entregado.
 - **La tabla** sale de casar con su texto en claro la carta de las imágenes 42-43 del Mss/8695. Superó dos pruebas, con predicción
@@ -30,7 +30,8 @@ dirigido por el autor del proyecto. **Ninguna persona experta las ha revisado to
 | Prueba 2 | Tabla v2 aplicada a la carta 2, apartada desde el principio y copiada después del sellado | superada: cobertura 0,89; margen 0,21 | comprobado |
 | Cotejo externo | Carta 2 con la tabla v2 frente a la copia en claro del f. 296 (no usada para ninguna tabla) | 0,673 de las letras; mejor barajada 0,253 | comprobado |
 | Tabla v3 | Cotejo de las dos cartas con texto en claro (42-43 y carta 2) | 145 grupos | edición |
-| Lectura de la carta 1 | Lectura línea a línea con la v3, cotejada letra a letra con su salida literal | 89 % de las letras leídas casan | edición |
+| Tabla v4 | v3 + dos valores que dan las dos copias en claro: 60 = po («poner», «podrá») y yi = persona («vuestra persona») | parecido con la copia del f. 296: 0,818 (v3: 0,810) | edición |
+| Lectura de la carta 1 | Lectura línea a línea con la v4, cotejada letra a letra con su salida literal | 89 % de las letras leídas casan | edición |
 
 La tabla v3 se sacó con la carta 2 y su copia: ya no hay texto apartado con el que comprobarla. La lectura de la carta 1 es, por tanto,
 edición. Su respaldo son las pruebas 1 y 2, hechas con las tablas anteriores.
@@ -93,31 +94,32 @@ No tiene copia en claro. Trae tres frases en claro, que dan el tema:
 - «Su Magestad le mandara recompensar el servicio que le hiziere conforme a su grandeza…»
 - «tratar de lo que toca a la recompensa…»
 
-Lectura de la cifra con la tabla v3. Entre corchetes va lo que no se lee, y entre ¿? lo dudoso. Las líneas r01, r12, r18 y v01 no
+Lectura de la cifra con la tabla v4. Entre corchetes va lo que no se lee, y entre ¿? lo dudoso. Las líneas r12, r18 y v01 no
 dan texto seguido y quedan sin leer.
 
 | Línea | Lectura |
 |:---:|:---|
+| r01 | […] Su Majestad […] responderá a la persona que aquí ha |
 | r02 | […] venido […] con que […] de Carles Roca, a que |
 | r03 | se acuda al Conde y le avise […] y |
 | r04 | comunique con él todo […] que ha |
 | r05 | dado, y lo demás que tuviere que decir, que |
 | r06 | Su Majestad le ha ordenado que le oiga muy grata- |
 | r07 | mente y […] a las ¿otras? cosas que pide, que |
-| r08 | que le asegurará Su Majestad la protección de que |
-| r09 | […] de las que con él vinieren y que |
-| r10 | en ¿ningún? caso ni […] que se haga a Su Majestad |
-| r11 | […] les de Francia y no será entregado el |
+| r08 | que le asegurará Su Majestad la protección de [su] |
+| r09 | persona y de los que con él vinieren, y que |
+| r10 | por ¿ningún? caso ni […] que se haga a Su Majestad por |
+| r11 | los de Francia y no será entregado el |
 | r13 | compañía que |
 | r14 | a él, dicho Carles Roca, y [a] los que con |
 | r15 | él vinieren a estos reinos, que |
 | r16 | el […] que estuvieren en […] y le que di- |
-| r17 | -chos reinos que […] estar seguros el |
+| r17 | -chos reinos que podrán estar seguros el |
 | v02 | al Conde, que es de tan principal |
 | v03 | que en Su Majestad hace tantas prevenciones que |
 
-- **Cotejo letra a letra** (comprobado, `resultados/cotejo_lectura_carta1.txt`): de las letras que esta lectura da por leídas,
-  434 de 488 (89 %) están en la salida literal de la tabla. El resto son vocales o letras sueltas puestas por el sentido: «avise»,
+- **Cotejo letra a letra** (comprobado, `resultados/cotejo_lectura_carta1_v2.txt`): de las letras que esta lectura da por leídas,
+  484 de 542 (89 %) están en la salida literal de la tabla. El resto son vocales o letras sueltas puestas por el sentido: «avise»,
   «muy», «ningún», «reinos», «estuvieren».
 - **Lo que dice (inferido):** son las instrucciones para recibir a Carlos Roca. Ha de acudir al conde de Fuentes y comunicarle todo.
   El rey ha ordenado que se le oiga y le asegura su protección. Ni él ni los que vengan con él a estos reinos serán entregados, y
@@ -149,4 +151,5 @@ tomo (`resultados/claro_mss8695_43-44.txt`). No es una lectura nueva: el claro d
 | `resultados/prueba1_resultado.md`, `resultados/prueba2_resultado.md` | Las dos pruebas selladas |
 | `resultados/tabla_1610_v3.tsv`, `resultados/edicion_v3_cartas.txt` | Tabla v3 y salida literal línea a línea |
 | `resultados/edicion_v3_medidas.json` | Cotejo con la copia del f. 296 |
-| `resultados/lectura_carta1_v1.tsv`, `resultados/cotejo_lectura_carta1.txt` | Lectura de la carta 1 y su cotejo |
+| `resultados/tabla_1610_v4.tsv`, `resultados/edicion_v4_cartas.txt`, `resultados/edicion_v4_medidas.json` | Tabla v4, salida literal y medida |
+| `resultados/lectura_carta1_v2.tsv`, `resultados/cotejo_lectura_carta1_v2.txt` | Lectura de la carta 1 y su cotejo (la v1, en `..._v1.tsv` y `cotejo_lectura_carta1.txt`) |

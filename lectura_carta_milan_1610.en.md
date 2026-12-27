@@ -3,7 +3,7 @@
 Biblioteca Nacional de España, Mss/775, ff. 294r-v and 298r-v (cipher) and f. 296r-v (clear copy). Used with them: the letter on
 images 42-43 of Mss/8695, from the same year and in the same cipher. Images: BNE, public domain, CC BY 4.0.
 
-Version 1, 27 December 2026. The transcription, table and reading were made by an AI model (Claude, by Anthropic) under the
+Version 2, 27 December 2026 (v1 read 17 lines of letter 1; v2, with table v4, reads 18). The transcription, table and reading were made by an AI model (Claude, by Anthropic) under the
 direction of the project's author. **No expert has reviewed them yet.**
 
 ## In brief
@@ -11,7 +11,7 @@ direction of the project's author. **No expert has reviewed them yet.**
 - **Letter 2** (f. 298r-v) is Philip III's letter to **Carlos Roca**, written at Valladolid on 10 April 1610 and put into cipher. It
   is followed by a note from **Andrés de Prada**, also in cipher. Folio 296r-v holds a clear copy of both. **Read (checked):** table
   v2, sealed before that leaf was copied, reproduces 67% of its letters. The best of 200 shuffled tables reaches 25%.
-- **Letter 1** (f. 294r-v) deals with the same matter and has no clear copy. **Read in part:** 17 of its 21 cipher lines give
+- **Letter 1** (f. 294r-v) deals with the same matter and has no clear copy. **Read in part:** 18 of its 21 cipher lines give
   connected text. What can be read: Carlos Roca must go to the Count of Fuentes and tell him everything; the king assures him of his
   protection; he and those who come with him will be safe in these kingdoms; he will not be handed over.
 - **The table** comes from matching the letter on images 42-43 of Mss/8695 with its clear text. It passed two tests, each with a
@@ -29,7 +29,8 @@ direction of the project's author. **No expert has reviewed them yet.**
 | Test 2 | Table v2 applied to letter 2, held out from the start and copied after sealing | passed: coverage 0.89; margin 0.21 | checked |
 | External check | Letter 2 with table v2 against the clear copy on f. 296 (used for no table) | 0.673 of the letters; best shuffled 0.253 | checked |
 | Table v3 | Match of both letters that have a clear text (42-43 and letter 2) | 145 groups | editing |
-| Reading of letter 1 | Line-by-line reading with v3, checked letter by letter against its literal output | 89% of the letters read match | editing |
+| Table v4 | v3 + two values given by both clear copies: 60 = po ("poner", "podrá") and yi = persona ("vuestra persona") | likeness to the copy on f. 296: 0.818 (v3: 0.810) | editing |
+| Reading of letter 1 | Line-by-line reading with v4, checked letter by letter against its literal output | 89% of the letters read match | editing |
 
 Table v3 was built with letter 2 and its copy, so no held-out text is left to test it. The reading of letter 1 is therefore editing.
 It rests on tests 1 and 2, made with the earlier tables.
@@ -94,31 +95,32 @@ It has no clear copy. It carries three phrases in clear, which give the subject:
 - "His Majesty will have the service he does rewarded according to his greatness…"
 - "to deal with what concerns the reward…"
 
-The cipher read with table v3. Brackets mark what cannot be read, and ¿? marks doubt. Lines r01, r12, r18 and v01 give no connected
+The cipher read with table v4. Brackets mark what cannot be read, and ¿? marks doubt. Lines r12, r18 and v01 give no connected
 text and are left unread. The Spanish reading is given first, then a translation.
 
 | Line | Reading | Translation |
 |:---:|:---|:---|
+| r01 | […] Su Majestad […] responderá a la persona que aquí ha | […] His Majesty […] will answer the person who has |
 | r02 | […] venido […] con que […] de Carles Roca, a que | […] come […] with which […] of Carles Roca, to which |
 | r03 | se acuda al Conde y le avise […] y | he should go to the Count and inform him […] and |
 | r04 | comunique con él todo […] que ha | tell him everything […] that he has |
 | r05 | dado, y lo demás que tuviere que decir, que | given, and whatever else he has to say, for |
 | r06 | Su Majestad le ha ordenado que le oiga muy grata- | His Majesty has ordered him to hear him very kind- |
 | r07 | mente y […] a las ¿otras? cosas que pide, que | ly and […] to the ¿other? things he asks, that |
-| r08 | que le asegurará Su Majestad la protección de que | that His Majesty will assure him the protection of which |
-| r09 | […] de las que con él vinieren y que | […] of those who come with him, and that |
-| r10 | en ¿ningún? caso ni […] que se haga a Su Majestad | in ¿no? case nor […] that is done to His Majesty |
-| r11 | […] les de Francia y no será entregado el | […] them of France, and he will not be handed over |
+| r08 | que le asegurará Su Majestad la protección de [su] | that His Majesty will assure him the protection of [his] |
+| r09 | persona y de los que con él vinieren, y que | person and of those who come with him, and that |
+| r10 | por ¿ningún? caso ni […] que se haga a Su Majestad por | in ¿no? case nor […] that is done to His Majesty by |
+| r11 | los de Francia y no será entregado el | those of France, and he will not be handed over |
 | r13 | compañía que | company that |
 | r14 | a él, dicho Carles Roca, y [a] los que con | to him, the said Carles Roca, and to those who with |
 | r15 | él vinieren a estos reinos, que | him come to these kingdoms, that |
 | r16 | el […] que estuvieren en […] y le que di- | the […] who are in […] and him that the said |
-| r17 | -chos reinos que […] estar seguros el | kingdoms that […] be safe the |
+| r17 | -chos reinos que podrán estar seguros el | kingdoms that they may be safe the |
 | v02 | al Conde, que es de tan principal | to the Count, who is of such importance |
 | v03 | que en Su Majestad hace tantas prevenciones que | that in His Majesty makes so many preparations that |
 
-- **Letter-by-letter check** (checked, `resultados/cotejo_lectura_carta1.txt`): of the letters this reading claims to read, 434 of
-  488 (89%) are in the table's literal output. The rest are vowels or single letters supplied from the sense: "avise", "muy",
+- **Letter-by-letter check** (checked, `resultados/cotejo_lectura_carta1_v2.txt`): of the letters this reading claims to read, 484 of
+  542 (89%) are in the table's literal output. The rest are vowels or single letters supplied from the sense: "avise", "muy",
   "ningún", "reinos", "estuvieren".
 - **What it says (inferred):** these are the instructions for receiving Carlos Roca. He is to go to the Count of Fuentes and tell him
   everything. The king has ordered that he be heard and assures him of his protection. Neither he nor those who come with him to
@@ -151,4 +153,5 @@ volume.
 | `resultados/prueba1_resultado.md`, `resultados/prueba2_resultado.md` | The two sealed tests |
 | `resultados/tabla_1610_v3.tsv`, `resultados/edicion_v3_cartas.txt` | Table v3 and literal line-by-line output |
 | `resultados/edicion_v3_medidas.json` | Check against the copy on f. 296 |
-| `resultados/lectura_carta1_v1.tsv`, `resultados/cotejo_lectura_carta1.txt` | Reading of letter 1 and its check |
+| `resultados/tabla_1610_v4.tsv`, `resultados/edicion_v4_cartas.txt`, `resultados/edicion_v4_medidas.json` | Table v4, literal output and measure |
+| `resultados/lectura_carta1_v2.tsv`, `resultados/cotejo_lectura_carta1_v2.txt` | Reading of letter 1 and its check (v1 in `..._v1.tsv` and `cotejo_lectura_carta1.txt`) |
