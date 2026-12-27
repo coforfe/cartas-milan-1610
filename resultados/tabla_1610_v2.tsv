@@ -1,0 +1,139 @@
+# Tabla v2 (edición) de la cifra de Felipe III a Fuentes, 1610. analisis/tabla_1610_v2.py, semilla 20290046. No usa la carta 2 (reserva).
+# Las filas de tipo «marco» valen para cualquier grupo de letras con ese marco (· = la vocal del grupo, que se conserva).
+grupo	valor	origen	veces_carta1	veces_carta42
+102	auisareis	cotejo (v1)	0	1
+11	que	ajustado con las dos cartas	3	0
+12	b	cotejo (v1)	1	4
+13	d	cotejo (v1)	0	7
+14	b	cotejo (v1)	0	1
+15	a	cotejo (v1)	12	15
+155	flandes	cotejo (v1)	0	1
+156	francia	cotejo (v1)	0	1
+16	e	cotejo (v1)	0	2
+172	que	cotejo (v1)	0	1
+18	f	cotejo (v1)	0	5
+188	hermanos	cotejo (v1)	0	1
+19	q	cotejo (v1)	1	1
+20	a	cotejo (v1)	7	4
+21	h	cotejo (v1)	6	2
+216	de	cotejo (v1)	0	1
+22	ra	cotejo (v1)	0	2
+24	h	cotejo (v1)	0	1
+26	l	cotejo (v1)	11	7
+27	n	ajustado con las dos cartas	2	0
+28	n	cotejo (v1)	18	23
+29	p	cotejo (v1)	2	4
+30	e	cotejo (v1)	6	7
+32	r	cotejo (v1)	6	13
+33	s	cotejo (v1)	17	15
+34	t	cotejo (v1)	2	6
+35	e	cotejo (v1)	21	16
+36	x	cotejo (v1)	0	1
+37	i	cotejo (v1)	11	3
+38	z	cotejo (v1)	2	2
+39	i	cotejo (v1)	0	6
+40	i	cotejo (v1)	1	2
+41	ba	cotejo (v1)	0	1
+42	be	cotejo (v1)	0	1
+43	u	cotejo (v1)	2	1
+44	d	cotejo (v1)	0	1
+45	i	cotejo (v1)	0	4
+47	ca	cotejo (v1)	5	3
+49	zi	cotejo (v1)	1	1
+51	co	cotejo (v1)	8	9
+52	cu	cotejo (v1)	1	2
+53	da	cotejo (v1)	2	2
+54	l	cotejo (v1)	8	3
+55	o	cotejo (v1)	3	4
+56	di	cotejo (v1)	2	5
+57	do	cotejo (v1)	5	3
+60	n	cotejo (v1)	6	2
+62	m	cotejo (v1)	0	1
+67	e	cotejo (v1)	0	1
+68	ni	cotejo (v1)	8	4
+69	o	cotejo (v1)	4	2
+70	u	cotejo (v1)	0	4
+72	ra	cotejo (v1)	4	5
+73	re	cotejo (v1)	5	7
+74	r	cotejo (v1)	1	2
+75	u	cotejo (v1)	5	2
+76	ro	cotejo (v1)	4	2
+80	u	cotejo (v1)	0	1
+88:	xa	cotejo (v1)	0	1
+99	po	cotejo (v1)	0	1
+B	me	cotejo (v1)	0	2
+C	mi	cotejo (v1)	0	3
+G	que	ajustado con las dos cartas	12	0
+Ja	sa	cotejo (v1)	1	6
+Je	se	cotejo (v1)	4	7
+Ji	residente	cotejo (v1)	0	2
+Jo	so	marco del cotejo	1	0
+Ju	su	cotejo (v1)	1	2
+O	is	cotejo (v1)	0	2
+R	que	cotejo (v1)	14	5
+S	que	cotejo (v1)	4	7
+V	de	cotejo (v1)	0	4
+Zin	despues	cotejo (v1)	0	1
+Zo	daño	cotejo (v1)	0	1
+Zul	qu	cotejo (v1)	0	1
+ba	pa	cotejo (v1)	2	4
+be	pe	cotejo (v1)	0	2
+bi	pi	marco del cotejo	1	0
+bo	po	cotejo (v1)	0	5
+bu	pu	cotejo (v1)	0	4
+cel	efecto	cotejo (v1)	0	1
+cla	ta	cotejo (v1)	6	3
+cle	te	cotejo (v1)	1	6
+cli	ti	cotejo (v1)	0	2
+cli'	ti	cotejo (v1)	0	1
+clo	escrito	cotejo (v1)	2	3
+clu	tu	marco del cotejo	2	0
+dar	cuidado	cotejo (v1)	0	2
+del	le	ajustado con las dos cartas	2	0
+fal	la	cotejo (v1)	4	11
+fe	iusto	cotejo (v1)	0	1
+fel	le	marco del cotejo	13	0
+fi	los	cotejo (v1)	0	4
+fil	li	cotejo (v1)	0	2
+fla	la	cotejo (v1)	0	1
+fle	me	cotejo (v1)	1	1
+fol	lo	cotejo (v1)	0	8
+g	cho	cotejo (v1)	0	2
+gla	a	ajustado con las dos cartas	0	1
+gli	i	ajustado con las dos cartas	1	0
+glis	enninguna	cotejo (v1)	0	1
+gol	do	ajustado con las dos cartas	1	0
+gul	du	ajustado con las dos cartas	1	0
+hin	para	cotejo (v1)	0	2
+i	si	ajustado con las dos cartas	2	0
+l	que	ajustado con las dos cartas	3	0
+lo	preuenciones	cotejo (v1)	1	1
+mel	e	cotejo (v1)	5	3
+mi	i	ajustado con las dos cartas	3	0
+mil	i	marco del cotejo	1	0
+mol	o	cotejo (v1)	0	2
+n	queel	cotejo (v1)	0	1
+ni	i	ajustado con las dos cartas	2	0
+pan	rei	cotejo (v1)	2	1
+per	rebeldes	cotejo (v1)	0	2
+pi	qualquiera	cotejo (v1)	0	1
+pla	remedio	cotejo (v1)	0	2
+pun	defrancia	cotejo (v1)	1	1
+t	qui	cotejo (v1)	0	1
+x	de	cotejo (v1)	0	7
+xal	a	cotejo (v1)	5	2
+ya	particular	cotejo (v1)	0	1
+ye	paz	cotejo (v1)	0	1
+yi	si	ajustado con las dos cartas	2	0
+J·	s·	marco (cotejo)		
+b·	p·	marco (cotejo)		
+cl·	t·	marco (cotejo)		
+f·l	l·	marco (cotejo)		
+m·l	·	marco (cotejo)		
+d·l	l·	marco (ajustado)		
+gl·	·	marco (ajustado)		
+g·l	d·	marco (ajustado)		
+m·	·	marco (ajustado)		
+n·	·	marco (ajustado)		
+y·	s·	marco (ajustado)		
+·	s·	marco (ajustado)		

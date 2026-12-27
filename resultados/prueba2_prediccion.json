@@ -1,0 +1,16 @@
+{
+ "prueba": 2,
+ "pregunta": "¿Lee la tabla v2 (tabla v1 del cotejo + marcos + 11 valores ajustados con la carta 1) la carta 2 del Mss/775 (f. 298r-v, imágenes 301-302), la parte apartada?",
+ "M1_minimo": 0.60,
+ "M1_refuta": 0.40,
+ "superada_si": "M1 >= 0.60 y M2 mayor que la mejor de las 200 tablas barajadas",
+ "refutada_si": "M1 < 0.40 o M2 <= mediana de las barajadas",
+ "en_medio": "sin decidir: misma familia de signos, pero no se puede afirmar que sea la misma tabla",
+ "M3": "solo se anota, no decide: la calibración muestra que sale negativa aun cuando la v2 es la tabla verdadera (la v1 deja grupos sin valor y corta el texto), así que no mide si la v2 ayuda",
+ "calibracion": "resultados/prueba2_calibracion.json (con 324 grupos, el largo de la carta 1): positivo M2 -2.02 a -2.17 frente a barajadas_max -2.55 a -2.69; negativo M2 por debajo de barajadas_max en las 5",
+ "prevision": "superada, con margen pequeño como en la prueba 1 (0,05 a 0,15 sobre la mejor barajada); cobertura entre 0,80 y 0,95",
+ "lo_que_la_refutaria": "que la carta 2 dé, con la tabla, un texto no más castellano que con la tabla barajada: sería otra clave",
+ "transcripcion": "la carta 2 se transcribe después de este sellado, con las reglas de la carta 1 (resultados/transcripcion_v1_carta1.txt), sin mirar la tabla mientras se copia; un solo lector (Claude)",
+ "archivos_sellados": ["resultados/tabla_1610_v2.tsv", "resultados/tabla_1610_v2_informe.txt", "analisis/tabla_1610_v2.py", "analisis/prueba_tabla1610_carta2.py", "resultados/prueba2_calibracion.json"],
+ "fecha": "2026-12-27"
+}

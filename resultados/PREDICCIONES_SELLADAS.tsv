@@ -3,3 +3,9 @@ prueba	archivo	sha256	fecha	sellado
 1	resultados/tabla_1610_v1.tsv	b340409d45a166876fc683862f67edb6ea9c2d0fa5a93555dd15464bc610bbe5	2026-12-27T14:15:55+01:00	commit local antes de «comprobar»
 1	analisis/prueba_tabla1610_carta1.py	15e5f49e4043eb2e759e45ab1c2298ef82c8ec67b1cb487113f6f5cabe391cee	2026-12-27T14:15:55+01:00	commit local antes de «comprobar»
 1	resultados/prueba1_calibracion.json	135ae0e92d1916798fc849fb9aa3bc1ac06fadb6f6b0daf7de68a548c53e27d5	2026-12-27T14:15:55+01:00	commit local antes de «comprobar»
+2	resultados/prueba2_prediccion.json	7ba32dc1e6d49a4ce6f26426c9cdec94c4ccc02062240de87434b3b95b3f024e	2026-12-27T16:39:24+01:00	commit local antes de transcribir la carta 2
+2	resultados/tabla_1610_v2.tsv	a62576ea90a699082b5a1c734f239d59d434e4d390247f11191f7de11f62d4e0	2026-12-27T16:39:24+01:00	commit local antes de transcribir la carta 2
+2	resultados/tabla_1610_v2_informe.txt	4c43b1a3e841df779cdc82d92183902c13c1333d385847434364b3397fa88566	2026-12-27T16:39:24+01:00	commit local antes de transcribir la carta 2
+2	analisis/tabla_1610_v2.py	5b446a3e57abac4bb54ad3f8fa5bd1d998e55af5a76ccb466d5fbfb5c5aa6d7b	2026-12-27T16:39:24+01:00	commit local antes de transcribir la carta 2
+2	analisis/prueba_tabla1610_carta2.py	58fac580c005a96c0b3b771ab2039305005f7042991a858356ffdef62c77c3ef	2026-12-27T16:39:24+01:00	commit local antes de transcribir la carta 2
+2	resultados/prueba2_calibracion.json	3120ae2858baee884564e0e374f3e93f32fc998cd51345238de3b11320436b13	2026-12-27T16:39:24+01:00	commit local antes de transcribir la carta 2

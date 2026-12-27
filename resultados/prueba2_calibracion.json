@@ -1,0 +1,70 @@
+{
+ "semilla": 20290047,
+ "grupos_supuestos": 324,
+ "grupos_en_tabla": 124,
+ "marcos": 12,
+ "positivo": [
+  {
+   "cobertura": 0.969,
+   "nota": -2.17,
+   "nota_v1_cotejo": -2.108,
+   "barajadas_max": -2.677,
+   "barajadas_mediana": -2.961
+  },
+  {
+   "cobertura": 0.981,
+   "nota": -2.082,
+   "nota_v1_cotejo": -2.019,
+   "barajadas_max": -2.674,
+   "barajadas_mediana": -2.903
+  },
+  {
+   "cobertura": 0.954,
+   "nota": -2.058,
+   "nota_v1_cotejo": -1.973,
+   "barajadas_max": -2.687,
+   "barajadas_mediana": -3.092
+  },
+  {
+   "cobertura": 0.948,
+   "nota": -2.017,
+   "nota_v1_cotejo": -1.946,
+   "barajadas_max": -2.548,
+   "barajadas_mediana": -2.863
+  },
+  {
+   "cobertura": 0.957,
+   "nota": -2.029,
+   "nota_v1_cotejo": -1.962,
+   "barajadas_max": -2.607,
+   "barajadas_mediana": -3.067
+  }
+ ],
+ "negativo": [
+  {
+   "nota": -2.891,
+   "barajadas_max": -2.606,
+   "barajadas_mediana": -2.751
+  },
+  {
+   "nota": -2.709,
+   "barajadas_max": -2.602,
+   "barajadas_mediana": -2.786
+  },
+  {
+   "nota": -2.72,
+   "barajadas_max": -2.658,
+   "barajadas_mediana": -2.808
+  },
+  {
+   "nota": -2.808,
+   "barajadas_max": -2.667,
+   "barajadas_mediana": -2.822
+  },
+  {
+   "nota": -2.815,
+   "barajadas_max": -2.63,
+   "barajadas_mediana": -2.781
+  }
+ ]
+}

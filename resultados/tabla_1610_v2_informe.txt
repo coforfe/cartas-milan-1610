@@ -1,0 +1,44 @@
+semilla 20290046; H = 2.058; marcos del cotejo: J·=s·, b·=p·, cl·=t·, f·l=l·, m·l=·
+unidades a ajustar (11): 11, 27, G, l, d·l, gl·, g·l, m·, n·, y·, ·
+
+## control positivo
+repetición 0: apariciones recuperadas 53/74 = 0.72
+repetición 1: apariciones recuperadas 54/99 = 0.55
+repetición 2: apariciones recuperadas 50/61 = 0.82
+repetición 3: apariciones recuperadas 67/78 = 0.86
+repetición 4: apariciones recuperadas 38/77 = 0.49
+repetición 5: apariciones recuperadas 57/68 = 0.84
+repetición 6: apariciones recuperadas 124/129 = 0.96
+repetición 7: apariciones recuperadas 58/83 = 0.70
+repetición 8: apariciones recuperadas 60/94 = 0.64
+repetición 9: apariciones recuperadas 54/71 = 0.76
+mediana 0.76 (mínimo exigido 0.5)
+se usa el ajuste
+
+## resultado
+cobertura carta 1: v1+marcos 0.833  v2 0.938
+nota media carta 1: v1+marcos -2.349  v2 -2.297
+valores ajustados: 11=que, 27=n, G=que, l=que, d·l=l·, gl·=·, g·l=d·, m·=·, n·=·, y·=s·, ·=s·
+
+## carta 1 con la v2
+r01  e l a o que [230] [gelt] re s n n l r a la si que a que h a
+r02  u e ni do e n co n que re l ca r le s ro ca a que
+r03  e que a cu da a l le i le a [17] u i e ta i
+r04  co que ni que co n e l escrito do s le [3] [101] que que h a
+r05  da do i le l [A] que que tu u i e e que l z i
+r06  que [230] le h a [hil] do le o i a du q ra ta
+r07  me i [pa] a la s t re que co sa s que pi l que
+r08  que le a se a ra [230] la p ro te b i o n l que
+r09  si i l la s que co n e l u i ni e e n i que
+r10  n r i ca so ni [205] que se h que a a [230] n r
+r11  le s defrancia i [con] o se ra e n t re a do e l
+r12  ni n [xul] o l le s que u ni co re [08] h n que
+r13  co n pa ni a que
+r14  a e l di si ca r le s ro ca i le s que co n
+r15  e l u i ni e e n a e n e s escrito [T] rei o que
+r16  e l [238] que e s tu u e e n e n e s i le que di
+r17  si que rei o que n a ra n e s ta r se a ro s e l
+r18  i le que su i [p]
+v01  e n e s que
+v02  a l le que e s do ta n p r n zi pa l
+v03  que e n [230] h a z e ta n ta preuenciones [50]
