@@ -1,0 +1,163 @@
+modelo E, modo real, semilla 20290048; grupos 866; nulos 40
+consistencia: 555/799 = 0.69 (grupos con 2+ apariciones: 98)
+
+## tramo H
+fal=la  51=co  bi?=pi  15=a  54=de  fal=la  bus=#carta  54=de  230=#sumagestad  ba=pa  72=ra  47=ca  32=r  fol=lo  33=s  76=r  47=o  35=∅  26=c  pan=a
+
+## tramo K
+47=ca  32=r  fol=lo  3?=s  76=ro  47=ca  21=h  35=e  73=re  48=ci  75=u  mi=i  57=do  255=#uuestra  bi?=ca  33=r  30=ta  54=d  35=e  67=lo  76=s  29=t  76=r  36=e  ni=i  d?=n  ba=ta  Ja=#de  57=∅  35=e  28=n  14?=e  73=r  35=∅  28=o  49=p  15?=ro  27?=x  35=i  21=m  17=o  73=p  18=a  35=s  74=a  57=do  fal=#enuuestra  yi=#creenciame  R=h  20=a  S=r  35=e  27=fer  43=i  15=d  33=o  cle=#lapersona  fi?=que  clo=#aquiembiastes  57=to  fol=do  R=#loque  34=t  72=ra  37=i  15=a  47=a  32=car  xol=go  37=i  20=a  19=g  72=ra  54=de  33=z  51=co  p=os  fla=#mucho  35=e  26=l  38=z  35=e  fol=lo  R=que  d?=mo  33=s  34=t  72=ra  O=is  20=a  C=mi  221=#seruicio  51=co  32=r  35=re  33=s  bo=po  28=n  56=di  35=e  28=n  57=do  35=e  28=n  fi=∅  21=e  30=s  45?=t  38=o  mi=#al  mel=que  76=de  28=s  20=i  26=que  pan=#uuestros  C=#predecesores  220=#hizieronal  cax=#emperador  C22?=mi  R=#señorque  15=a  37=i  20=a  19=∅  fel=#gloriai  74=he  10=s  37=i  Je=∅  73=do  Je=se  32=r  75=u  mi=i  57=do  R=que  15=a  52=cu  53=da  O=is  10=a  26=l  del=#conde  37=de  fel=#fuentesi  15=le  17=a  75=u  mi=i  32=se  cla=∅  O=is  37=i  51=co  e?=mu  68=ni  S=que  O=is  51=co  28=n  35=e  26=l  clo=to  57=do  fol=lo  R=que  20=a  S=qui  Je=se  B=me  21=h  20=a  73=re  29=p  73=re  Je=se  28=n  cla=ta  57=do  54=de  255=#uuestra  ba=pa  32=r  cle=te  37=i  fol=lo  54=de  A=mas  33=que  R=tu  clu=u  43=i  mel=e  35=re  54=de  33=s  bo=po  32=r  54=de  38=zir  mil=#que  R=∅  37=i  55=o  fel=le  21=h  35=e  hil=#ordenado  15=q  57=u  R=e  p=os  55=o  37=i  xal=a  gul=#mui  19=g  72=ra  cla?=ta  fle=me  37=n  p=t  21=e  54=i  28=o  73=s  bu=#honrrecomo  fol=lo  B=me  73=re  48=ce  255=#uuestra  yi=#persona  37=i  24=tra  lt?=te  37=i  20=a  Ji=si  35=e  28=n  cle=te  51=co  28=n  71?=u  p=os  clo=to  57=do  fol=lo  R=que  Je=se  21=hu  75=u  mi=i  mel=e  35=re  54=de  21=h  15=a  38=zer  mel=∅  37=i  fol=lo  R=que  clo=to  47=ca  20=a  fal=la  73=re  51=co  27=m  be=pe  28=n  Ja=sa  bu=#como  A=ma  33=s  ya=#particularmente  fle=∅  fol=lo  35=e  28=n  cle=te  28=n  54=de  73=re  O=is  54=de  26=l  37=i  bo=po  54=de  O=is  35=e  33=s  cla=ta  32=r  gul=mu  49=i  mel=∅  clo=#cierto  54=de  R=que  1?=t  cle=e  28=r  17=n  73=e  51=co  28=n  75=u  p=os  fal=la  40=q  52=u  35=e  28=n  cla=ta  R=que  35=e  33=s  par=#razon  37=i  R=∅  51=co  28=n  18=for  mel=∅  B=me  20=e  26=l  221=#seruicio  R=que  B=me  21=h  ni=i  38=z  50=i  mel=e  35=re  54=de  33=s  Je=se  72=ra  fal=la  hin=#merced  R=que  p=os  A=ma  28=n  53?=da  73=re  21=h  20=a  38=zer  mel=∅
+
+## tramo N
+35=e  26=l  55=o  74=ri  xil=gi  66=na  26=l  54=de  33=s  cla=ta  bus=#carta  18=f  mi=i  32=r  A=ma  57=da  54=de  230=#sumagestad  R=que  53=da  15=a  47=ca  37=i  69=no  fel=se  35=l  28?=e  43=em  55=b  85=i  15=o  259=#agora  bo=#por  35=e  26=l  74=ri  35=e  33=s  xol=go  54=de  R=que  fal=la  51=co  36=g  15=a  28=n  37=i  35=∅  fi=#el  Ju=#que  48=se  56=di  35=e  Je=se  51=co  73=n  74=ell  15=a  47=ca  32=r  fol=lo  33=s  76=ro  47=ca  28=a  57=lla  Je=#agoraen  85=i  35=t  28=a  136?=l  37=i  99=a  fel=#iasi  60=le  17=pod  72=ra  259=#uuestra  xul=#señoriaasegurar  72=q  32=u  R=e  35=e  33=s  cla=ta  35=e  33=s  fal=la  47=ca  75=u  Ja=sa  54?=de  35=no  27=em  43=bi  15=a  32=r  fal=la  85=a  21=gor  15=a  33=as  cla=ta  holt?=∅  bo=#otraocasion  p?=que  ba=#sepa  R=que  21=h  15=a  26=ll  35=e  xal=ga  57=do  15=a  37=i
+
+## tramo a
+34=d  16=e  x=∅  fal=la  33=s  lo=#preuencionesque  n=#el  R=r  35=e  26=i  pun=#defrancia  21=h  15=a  38=z  40=i  20=a  hin=#para  fol=#que  fi=#los  per=#rebeldes  bo=po  12=b  fal=la  Je=se  28=n  39=i  18=for  mel=∅  cli=ti  18=f  45=i  47=ca  Je=se  28=n  15=a  O=is  fal=la  x=de  72=ra  33=s  39=i  fol=#los  fi=#inconuinientes  19=q  43=u  33=e  S=de  54=l  26=l  55=o  bo=po  13=d  74=r  30=i  15=a  28=n  73=re  Ju=su  26=l  cla=ta  32=r  S=que  35=e  33=s  51=co  Ja=sa  R=que  55=o  14=b  fil=li  Ja=∅  xal=ga  15=a  60=po  67=ne  32=r  fla=la  dar=#cuidado  30=e  28=n  35=e  26=l  pla=#remedio  13=∅  15=∅
+
+## tramo b
+15=d  x=e  156=#francia  34=∅  13=∅
+
+## tramo c
+q?=a  13=l  30=s  20=e  26=c  216=∅  x=re  C=ta  ca44?=ri  32=o  S=de  88=m  73=i  Ji=#embaxadaresidente  V=a  34=lli
+
+## tramo d
+15=∅  39=i  39=i  70=u  28=n  cla=ta  fle=me  21=n  30=t  33=e  12=h  74=e  clo=#escrito  15=a  155=#flandes  R=que  cle=te  68=ni  35=e  28=n  56=do  cel=#efecto  fal=la  ye=#paz  51=co  28=n  fol=lo  33=s  60=d  54=e  fal=∅  fi=#las  39=i  33=s  fal=la  33=s  Je=se  29=p  76=ro  52=cu  73=re  bo=#capitular  44=d  32=∅  x=e  41=ba  36=x  55=o  V=de  12=c  fal=la  70=u  Ju=su  fal=la  172=#que  R=n  69=o  bo=po  12=b  fal=la  22=ra  28=n  68=ni  22=for  mol=∅  cli'=ti  18=f  45=i  47=ca  72=ra  ci'=∅  35=∅  28=n  glis=#enninguna  ba=pa  32=r  cle=te  x=de  S=que  15=a  C=mi  68=ni  20=a  C=mi  33=s  188=#hermanos  fi=∅  bu=pu  35=e  53=da  75=u  30=e  68=ni  32=r  be=pe  32=r  39=i  75=u  45=i  49=zi  55=o  37=i  Zo=#daño  51=co  28=n  S=que  Je=se  bo=po  13=d  73=ri  15=a  51=co  28=n  fe=#iusto  g=t  clo=∅  cli=i  34=t  80=u  fol=lo  20=i  62=m  be=pe  56=di  32=r  pi=#qualquiera  51=co  Ja=sa  V=de  33=s  cla=ta  47=ca  fil=li  51=d  53=a  13=d  S=que  Zin=#despues  t=qui  Ji=si  35=e  Je=se  28=n  45=i  28=n  cle=te  28=n  34=t  13=a  32=r  35=e  28=n  34=t  73=re  237=∅  37=tan  73=to  O=#ireis  29=p  76=ro  52=cu  72=ra  28=n  57=do  Ja=sa  42=be  32=r  fol=lo  S=que  Je=se  18=f  70=u  mel=e  35=re  24=h  15=a  38=z  40=i  35=e  28=n  56=do  57=i  99=po  b?=r  ba=pa  32=r  cle=te  x=de  26=l  56=di  g=cho  pan=#rei  bu=#como  54=de  fol=lo  33=s  per=#rebeldes  30=a  15=g  bu=u  72=ar  28=dan  57=do  f?=lo  51=co  28=n  ya=#particular  dar=#cuidado  37=i  B=me  fol=lo  102=#auisareis  hin=#que  51=co  28=n  18=for  mol=∅  B=me  15=a  fol=lo  R=que  V=de  clo=to  33=das  ba=pa  32=r  cle=te  33=s  30=se  28=en  cle=te  28=n  56=di  mel=e  35=re  Je=se  29=p  73=re  70=u  35=e  28=n  fal=∅  xal=ga  35=e  26=l  pla=#remedio  gla=∅  bu=∅  35=n  33=e  69=c  35=e  33=s  51=∅  Ja=∅  ba=a  72=r  29=i  15=o  Ja=#pues  32=∅  fal=#no  35=e  2?=s  Zul=#cosa  15=qu  16=e
+
+## tabla (valor: veces)
+A	ma:3, mas:1
+B	me:6
+C	mi:3, #predecesores:1, ta:1
+Ja	sa:5, ∅:2, #de:1, #pues:1
+Je	se:13, ∅:1, #agoraen:1
+Ji	si:2, #embaxadaresidente:1
+Ju	su:2, #que:1
+O	is:7, #ireis:1
+R	que:15, ∅:2, e:2, h:1, #loque:1, #señorque:1, tu:1, r:1, n:1
+S	que:6, de:2, r:1, qui:1
+V	de:3, a:1
+Zin	#despues:1
+Zo	#daño:1
+Zul	#cosa:1
+ba	pa:5, ta:1, #sepa:1, a:1
+be	pe:3
+bo	po:7, #por:1, #otraocasion:1, #capitular:1
+bu	#como:2, #honrrecomo:1, pu:1, u:1, ∅:1
+bus	#carta:2
+cax	#emperador:1
+cel	#efecto:1
+ci'	∅:1
+cla	ta:9, ∅:1
+cle	te:9, #lapersona:1, e:1
+cli	ti:1, i:1
+cli'	ti:1
+clo	to:4, #aquiembiastes:1, #cierto:1, #escrito:1, ∅:1
+clu	u:1
+dar	#cuidado:2
+del	#conde:1
+fal	la:16, ∅:2, #enuuestra:1, #no:1
+fe	#iusto:1
+fel	#gloriai:1, #fuentesi:1, le:1, se:1, #iasi:1
+fi	∅:2, #el:1, #los:1, #inconuinientes:1, #las:1
+fil	li:2
+fla	#mucho:1, la:1
+fle	me:2, ∅:1
+fol	lo:16, do:1, #que:1, #los:1
+g	t:1, cho:1
+gla	∅:1
+glis	#enninguna:1
+gul	#mui:1, mu:1
+hil	#ordenado:1
+hin	#merced:1, #para:1, #que:1
+lo	#preuencionesque:1
+mel	e:5, ∅:5, que:1
+mi	i:5, #al:1
+mil	#que:1
+mol	∅:2
+n	#el:1
+ni	i:2
+p	os:5, t:1
+pan	a:1, #uuestros:1, #rei:1
+par	#razon:1
+per	#rebeldes:2
+pi	#qualquiera:1
+pla	#remedio:2
+pun	#defrancia:1
+t	qui:1
+x	de:3, e:2, ∅:1, re:1
+xal	ga:3, a:1
+xil	gi:1
+xol	go:2
+xul	#señoriaasegurar:1
+ya	#particularmente:1, #particular:1
+ye	#paz:1
+yi	#creenciame:1, #persona:1
+102	#auisareis:1
+155	#flandes:1
+156	#francia:1
+172	#que:1
+188	#hermanos:1
+216	∅:1
+220	#hizieronal:1
+221	#seruicio:2
+230	#sumagestad:2
+237	∅:1
+255	#uuestra:3
+259	#agora:1, #uuestra:1
+10	s:1, a:1
+12	b:2, h:1, c:1
+13	d:3, ∅:2, l:1, a:1
+14	b:1
+15	a:21, d:2, o:2, ∅:2, le:1, q:1, g:1, qu:1
+16	e:2
+17	o:1, a:1, n:1, pod:1
+18	f:4, for:3, a:1
+19	g:2, ∅:1, q:1
+20	a:11, i:2, e:2
+21	h:8, e:2, m:1, hu:1, gor:1, n:1
+22	ra:1, for:1
+24	tra:1, h:1
+26	l:13, c:2, que:1, ll:1, i:1
+27	fer:1, m:1, em:1
+28	n:37, o:2, a:2, s:1, r:1, dan:1, en:1
+29	p:4, t:1, i:1
+30	s:2, e:2, ta:1, i:1, t:1, a:1, se:1
+32	r:20, ∅:2, car:1, se:1, u:1, o:1
+33	s:24, e:3, r:1, o:1, z:1, que:1, as:1, das:1
+34	t:5, d:1, ∅:1, lli:1
+35	e:34, re:6, ∅:4, i:1, s:1, l:1, t:1, no:1, n:1
+36	e:1, g:1, x:1
+37	i:19, de:1, n:1, tan:1
+38	z:4, zer:2, o:1, zir:1
+39	i:6
+40	i:2, q:1
+41	ba:1
+42	be:1
+43	i:2, em:1, bi:1, u:1
+44	d:1
+45	i:4
+47	ca:11, o:1, a:1
+48	ci:1, ce:1, se:1
+49	p:1, i:1, zi:1
+50	i:1
+51	co:18, d:1, ∅:1
+52	cu:3, u:1
+53	da:3, a:1
+54	de:17, d:1, i:1, l:1, e:1
+55	o:7, b:1
+56	di:5, do:2
+57	do:10, ∅:1, to:1, u:1, da:1, lla:1, i:1
+60	le:1, po:1, d:1
+62	m:1
+66	na:1
+67	lo:1, ne:1
+68	ni:5
+69	no:1, o:1, c:1
+70	u:4
+72	ra:10, q:1, ar:1, r:1
+73	re:11, r:1, p:1, do:1, s:1, e:1, n:1, i:1, ri:1, to:1
+74	ri:2, a:1, he:1, ell:1, r:1, e:1
+75	u:8
+76	ro:4, r:2, s:1, de:1
+80	u:1
+85	i:2, a:1
+88	m:1
+99	a:1, po:1

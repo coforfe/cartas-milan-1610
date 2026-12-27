@@ -1,0 +1,159 @@
+# Tabla v3 (edición) de la cifra de 1610: cotejo de las dos cartas con texto en claro (alineación v5) + v2. analisis/edicion_1610_v3.py.
+grupo	valor	origen
+10	s	cotejo (1 de 2)
+102	auisareis	cotejo (1 de 1) palabra
+11	que	v2
+12	b	cotejo (2 de 4)
+13	d	cotejo (3 de 5)
+14	b	cotejo (1 de 1)
+15	a	cotejo (21 de 29)
+155	flandes	cotejo (1 de 1) palabra
+156	francia	cotejo (1 de 1) palabra
+16	e	cotejo (2 de 2)
+17	o	cotejo (1 de 4)
+172	que	cotejo (1 de 1) palabra
+18	f	cotejo (4 de 8)
+188	hermanos	cotejo (1 de 1) palabra
+19	g	cotejo (2 de 3)
+20	a	cotejo (11 de 15)
+21	h	cotejo (8 de 14)
+216	de	v2
+22	ra	v2
+220	hizieronal	cotejo (1 de 1) palabra
+221	seruicio	cotejo (2 de 2) palabra
+230	sumagestad	cotejo (2 de 2) palabra
+24	h	v2
+255	uuestra	cotejo (3 de 3) palabra
+259	agora	cotejo (1 de 2) palabra
+26	l	cotejo (13 de 18)
+27	n	v2
+28	n	cotejo (37 de 45)
+29	p	cotejo (4 de 6)
+30	s	cotejo (2 de 9)
+32	r	cotejo (20 de 24)
+33	s	cotejo (24 de 33)
+34	t	cotejo (5 de 7)
+35	e	cotejo (34 de 46)
+36	x	v2
+37	i	cotejo (19 de 22)
+38	z	cotejo (4 de 8)
+39	i	cotejo (6 de 6)
+40	i	cotejo (2 de 3)
+41	ba	cotejo (1 de 1)
+42	be	cotejo (1 de 1)
+43	i	cotejo (2 de 5)
+44	d	cotejo (1 de 1)
+45	i	cotejo (4 de 4)
+47	ca	cotejo (11 de 13)
+48	ci	cotejo (1 de 3)
+49	zi	v2
+50	i	cotejo (1 de 1)
+51	co	cotejo (18 de 19)
+52	cu	cotejo (3 de 4)
+53	da	cotejo (3 de 4)
+54	de	cotejo (17 de 21)
+55	o	cotejo (7 de 8)
+56	di	cotejo (5 de 7)
+57	do	cotejo (10 de 15)
+60	n	v2
+62	m	cotejo (1 de 1)
+66	na	cotejo (1 de 1)
+67	e	v2
+68	ni	cotejo (5 de 5)
+69	o	v2
+70	u	cotejo (4 de 4)
+72	ra	cotejo (10 de 13)
+73	re	cotejo (11 de 20)
+74	ri	cotejo (2 de 7)
+75	u	cotejo (8 de 8)
+76	ro	cotejo (4 de 8)
+80	u	cotejo (1 de 1)
+85	i	cotejo (2 de 3)
+88	m	cotejo (1 de 1)
+88:	xa	v2
+99	po	v2
+A	ma	cotejo (3 de 4)
+B	me	cotejo (6 de 6)
+C	mi	cotejo (3 de 5)
+G	que	v2
+Ja	sa	cotejo (5 de 7)
+Je	se	cotejo (13 de 14)
+Ji	si	cotejo (2 de 3)
+Jo	so	v2
+Ju	su	cotejo (2 de 3)
+O	is	cotejo (7 de 8)
+R	que	cotejo (15 de 23)
+S	que	cotejo (6 de 10)
+V	de	cotejo (3 de 4)
+Zin	despues	cotejo (1 de 1) palabra
+Zo	daño	cotejo (1 de 1) palabra
+Zul	cosa	cotejo (1 de 1) palabra
+ba	pa	cotejo (5 de 8)
+be	pe	cotejo (3 de 3)
+bi	pi	v2
+bo	po	cotejo (7 de 10)
+bu	como	cotejo (2 de 5) palabra
+bus	carta	cotejo (2 de 2) palabra
+cax	emperador	cotejo (1 de 1) palabra
+cel	efecto	cotejo (1 de 1) palabra
+cla	ta	cotejo (9 de 9)
+cle	te	cotejo (9 de 11)
+cli	ti	v2
+cli'	ti	cotejo (1 de 1)
+clo	to	cotejo (4 de 7)
+clu	u	cotejo (1 de 1)
+dar	cuidado	cotejo (2 de 2) palabra
+del	conde	cotejo (1 de 1) palabra
+fal	la	cotejo (16 de 18)
+fe	iusto	cotejo (1 de 1) palabra
+fel	le	v2
+fi	los	v2
+fil	li	cotejo (2 de 2)
+fla	la	v2
+fle	me	cotejo (2 de 2)
+fol	lo	cotejo (16 de 19)
+g	cho	v2
+gla	a	v2
+gli	i	v2
+glis	enninguna	cotejo (1 de 1) palabra
+gol	do	v2
+gul	du	v2
+hil	ordenado	cotejo (1 de 1) palabra
+hin	para	v2
+i	si	v2
+l	que	v2
+lo	preuencionesque	cotejo (1 de 1) palabra
+mel	e	cotejo (5 de 6)
+mi	i	cotejo (5 de 6)
+mil	que	cotejo (1 de 1) palabra
+mol	o	v2
+n	el	cotejo (1 de 1) palabra
+ni	i	cotejo (2 de 2)
+p	os	cotejo (5 de 6)
+pan	rei	v2
+par	razon	cotejo (1 de 1) palabra
+per	rebeldes	cotejo (2 de 2) palabra
+pi	qualquiera	cotejo (1 de 1) palabra
+pla	remedio	cotejo (2 de 2) palabra
+pun	defrancia	cotejo (1 de 1) palabra
+t	qui	cotejo (1 de 1)
+x	de	cotejo (3 de 6)
+xal	ga	cotejo (3 de 4)
+xil	gi	cotejo (1 de 1)
+xol	go	cotejo (2 de 2)
+xul	señoriaasegurar	cotejo (1 de 1) palabra
+ya	particular	v2
+ye	paz	cotejo (1 de 1) palabra
+yi	si	v2
+J·	s·	marco (v2)
+b·	p·	marco (v2)
+cl·	t·	marco (v2)
+d·l	l·	marco (v2)
+f·l	l·	marco (v2)
+gl·	·	marco (v2)
+g·l	d·	marco (v2)
+m·	·	marco (v2)
+m·l	·	marco (v2)
+n·	·	marco (v2)
+y·	s·	marco (v2)
+·	s·	marco (v2)
