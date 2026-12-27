@@ -1,0 +1,181 @@
+# Dos cartas en cifra de Felipe III sobre Carlos Roca, 1610: un estudio reproducible
+
+[English](README.md) · **Español**
+
+**Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1610).
+
+> **Estado:**
+> - **La tabla de la cifra se ha reconstruido aquí**, a partir de una carta del mismo año que tiene su texto en claro, y ha superado dos pruebas con predicción sellada.
+> - **Carta 2:** leída. Es la carta del rey a Carlos Roca, y su copia en claro de la época confirma la lectura.
+> - **Carta 1:** leída en parte, 17 de sus 21 renglones en cifra. No tiene copia en claro, y no hemos encontrado ninguna lectura anterior.
+> - **Falta** que lo revise una persona experta.
+
+**Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dicen](#qué-dicen-las-cartas-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
+
+## Resumen ejecutivo
+
+*Última actualización: 27 de diciembre de 2026.*
+
+En abril de 1610 la corte de Felipe III, en Valladolid, preparó dos cartas en cifra sobre un tal **Carlos Roca**. Iban para el gobierno de Milán, donde mandaba el conde de Fuentes. Se conservan en la Biblioteca Nacional de España, Mss/775, ff. 294r-v y 298r-v, junto con una copia en claro de la segunda (f. 296r-v).
+
+Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifrar» se refieren solo a estos textos del siglo XVII.
+
+![A la izquierda, el principio de la copia en claro del f. 296r: «La copia de la carta de Su Magestad para Carlos Roca. Carlos Roca, he recivido vuestra carta de los 30 de Enero…»; a la derecha, el principio de la cifra del f. 298r: «fal 51 bi 15 54 fal bus 54 230 ba 72 47 32 fol 33 76 47», «35 26 pan» y los primeros renglones de números y sílabas](docs/img/carta2_copia_y_cifra.jpg)
+
+*Carta 2. A la izquierda, la copia en claro (f. 296r); a la derecha, la misma carta en cifra (f. 298r). Las dos empiezan igual: «La copia de la carta de Su Magestad para Carlos Roca». Foto: Biblioteca Nacional de España, Mss/775, CC BY 4.0; recortada y montada.*
+
+### Lo que sabemos
+
+- **La tabla sale de otra carta.** En otro tomo de la BNE, el Mss/8695, hay una carta del rey a Fuentes del mismo año y con la misma cifra que trae al lado su texto en claro. Casando las dos, grupo a grupo, salió la tabla v1.
+- **Prueba 1.** La tabla v1, sellada, lee la carta 1, que no se usó para sacarla. Cobertura 0,83, y texto más castellano que con cualquiera de 200 tablas barajadas.
+- **Prueba 2.** La carta 2 se apartó desde el principio y no se copió hasta sellar la tabla v2. Cobertura 0,89, y un margen sobre la mejor barajada más del doble que en la prueba 1.
+- **La copia de la época lo confirma.** La tabla v2, sellada antes de transcribir la copia del f. 296, reproduce el 67 % de sus letras; la mejor de 200 tablas barajadas, el 25 %.
+
+### Lo que no sabemos
+
+- **Quién era Carlos Roca**, y por qué podía temer a la Inquisición o que lo entregaran a Francia.
+- **Cuatro renglones de la carta 1** y algunos grupos que salen una sola vez.
+- **Cuánto falla la transcripción.** La hizo un solo lector, un modelo de Claude.
+
+<!-- contexto -->
+## Contexto histórico y personajes
+
+**Por qué se escribió.** Era la primavera de 1610. Enrique IV de Francia preparaba la guerra, y en abril firmó con el duque de Saboya el [tratado de Bruzolo](https://en.wikipedia.org/wiki/Treaty_of_Brussol) (en inglés), contra el Milanesado español. Enrique IV fue asesinado el 14 de mayo, y el tratado quedó en nada. El conde de Fuentes, gobernador de Milán, murió allí en julio.
+
+**Qué preocupaba.** Las cartas no dicen qué ofrecía Carlos Roca. Dicen que el rey le agradece su celo y le manda acudir a Fuentes para contarle todo. También le asegura su protección y una recompensa. En la carta 1, ni él ni los que vengan con él a estos reinos serán entregados, y la Inquisición no preguntará por lo sucedido fuera de ellos (inferido).
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg"><img src="docs/img/retratos/1605_felipe_iii.jpg" width="110" alt="Retrato de Felipe III"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a">Felipe III</a></b><br>escribe</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Felipe III](https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a)**, rey de España.
+- *Recibe:* **Carlos Roca** («Carles Roca» en la carta 1), de quien no hemos encontrado una biografía.
+- *Se menciona a:* el **[conde de Fuentes](https://es.wikipedia.org/wiki/Pedro_Enr%C3%ADquez_de_Acevedo)**, Pedro Enríquez de Acevedo, gobernador de Milán de 1600 a 1610; y el Emperador, «mi señor, que haya gloria», con quien sirvieron los antepasados de Roca.
+- *Firma la nota:* **[Andrés de Prada](https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada)**, secretario de Estado, que en 1610 pasó a la Secretaría de Italia.
+
+*Cada nombre lleva a su biografía en Wikipedia, y el retrato, a su original. Carlos Roca va sin enlace: no hemos encontrado una biografía segura.*
+
+<details><summary><b>Retrato: autor, fecha y licencia</b></summary>
+
+El retrato viene de [Wikimedia Commons](https://commons.wikimedia.org/), recortado y reducido.
+
+- **Felipe III:** Pedro Antonio Vidal, 1617. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg)
+
+</details>
+
+<!-- /contexto -->
+
+## Qué dicen las cartas, en español y en inglés
+
+Lectura comentada completa: [en español](lectura_carta_milan_1610.md) · [in English](lectura_carta_milan_1610.en.md).
+
+### Carta 2 · el rey a Carlos Roca, Valladolid, 10 de abril de 1610
+
+- El rey ha recibido la carta de Roca de 30 de enero, y la persona que envió le ha contado lo que traía a cargo.
+- Le agradece el celo en su servicio, el mismo que mostraron sus antepasados con el Emperador.
+- Le manda acudir al conde de Fuentes y contarle todo. Fuentes lo oirá, lo honrará y tratará con él lo que haya que hacer, también la recompensa.
+- Al pie, una nota de Andrés de Prada: el original firmado se queda en la Corte, por el riesgo de que lo intercepten.
+
+> «Carlos Roca, he recibido vuestra carta de 30 de enero próximo pasado […] y he sido servido que acudáis al conde de Fuentes y le aviséis y comuniquéis con él todo lo que aquí se me ha representado de vuestra parte […] y conforme al servicio que me hiciereis será la merced que os mandaré hacer.»
+
+*In English.* The king thanks Carlos Roca for his zeal and tells him to go to the Count of Fuentes in Milan and tell him everything. Fuentes will hear him, honour him and settle his reward. Andrés de Prada adds that the signed original stays at court, for fear that it might be seized.
+
+### Carta 1 · cómo recibir a Carlos Roca
+
+- **Lo que dice la cifra** (inferido):
+  - Roca ha de acudir al Conde y comunicarle todo «y lo demás que tuviere que decir»;
+  - el rey ha ordenado que se le oiga «muy gratamente» y le asegura su protección;
+  - ni él ni los que vengan con él a estos reinos serán entregados, y estarán seguros.
+- **Las frases en claro** añaden que la Inquisición «no acostumbra inquerir» lo sucedido fuera de los reinos, y que se le recompensará su servicio.
+
+*In English.* Letter 1 gives the instructions for receiving Roca: he is to go to the Count and tell him everything; the king will protect him; neither he nor those who come with him will be handed over. The clear phrases add that the Inquisition does not inquire into what happened abroad, and that he will be rewarded.
+
+<!-- clave -->
+## La clave y el sistema de cifrado
+
+**Origen.** La tabla es nuestra, reconstruida aquí. Sale de casar la carta de las imágenes 42-43 del Mss/8695 con su texto en claro (tabla v1), de la carta 1 (v2) y de la carta 2 con su copia (v3). Las claves de la época que ya había en Cyphersolver para la correspondencia de Fuentes (`fuentes1605` y `vivas1610`) no dan castellano en la carta 1.
+
+**El sistema** es un silabario con homófonos y un nomenclátor:
+- **Números de una o dos cifras** para letras y sílabas: 15 = a, 28 = n, 33 = s, 35 = e, 51 = co, 54 = de, 57 = do, 73 = re, 76 = ro.
+- **Grupos de letras con una vocal** que **conservan la vocal y cambian la consonante**, por marcos fijos:
+
+| Marco | Vale | Ejemplos |
+|:---:|:---:|:---:|
+| J· | s· | Ja sa, Je se, Ji si, Ju su |
+| b· | p· | ba pa, be pe, bo po |
+| cl· | t· | cla ta, cle te, clo to |
+| f·l | l· | fal la, fel le, fol lo, fil li |
+| x·l | g· | xal ga, xil gi, xol go |
+| g·l | d· | gol do, gul du |
+| m·l | la vocal | mel e, mol o |
+
+- **Números de tres cifras y algunos grupos de letras** para palabras: 230 = Su Magestad, 221 = servicio, 255 = vuestra, 259 = agora, 156 = Francia, 155 = Flandes; bus = carta, pan = rey, par = razón, pla = remedio, per = rebeldes, dar = cuidado.
+- **Signos sueltos:** R y S = que, V = de, B = me, C = mi, A = ma.
+
+**Los grupos más frecuentes en las tres cartas** (tabla v3):
+
+| Grupo | Valor | Grupo | Valor | Grupo | Valor |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 35 | e | 28 | n | 33 | s |
+| 15 | a | 37 | i | 54 | de |
+| 26 | l | 32 | r | 51 | co |
+| R | que | fal | la | fol | lo |
+| fel | le | Je | se | cle | te |
+| 230 | Su Magestad | 221 | servicio | 255 | vuestra |
+
+La tabla completa, con el origen de cada valor, está en [`resultados/tabla_1610_v3.tsv`](resultados/tabla_1610_v3.tsv). Algunos grupos que salen una sola vez tienen allí dos palabras pegadas (`220`, `xul`, `lo`, `glis`). Son restos del cotejo automático, no lecturas.
+<!-- /clave -->
+
+## Cambios recientes y conclusiones
+
+### Las dos cartas de Milán, leídas con una tabla reconstruida · 27 de diciembre de 2026
+
+![A la izquierda, la copia en claro de la carta 2; a la derecha, la misma carta en cifra](docs/img/carta2_copia_y_cifra.jpg)
+
+*Carta 2: copia en claro (f. 296r) y cifra (f. 298r). Foto: Biblioteca Nacional de España, Mss/775, CC BY 4.0; recortada y montada.*
+
+- **La tabla se sacó de una carta con su texto en claro** (Mss/8695) y pasó dos pruebas selladas: en la carta 1 y en la carta 2, que estaba apartada.
+- **La carta 2 tenía su copia en claro** en el mismo tomo, y no lo sabíamos hasta después de la prueba. La tabla sellada reproduce el 67 % de sus letras.
+- **La carta 1 se lee en parte.** Son las instrucciones para recibir a Carlos Roca y protegerlo.
+
+## Todas las pruebas, en orden
+
+| Prueba | Pregunta | Resultado | Medida | Umbral |
+|:---:|:---|:---:|:---:|:---:|
+| 1 | ¿Lee la tabla v1, sacada de la carta del Mss/8695, la carta 1? | Superada | cobertura 0,83; nota −2,338 frente a −2,432 de la mejor barajada | cobertura ≥ 0,60 y nota > mejor barajada |
+| 2 | ¿Lee la tabla v2 la carta 2, apartada? | Superada | cobertura 0,89; nota −2,416 frente a −2,626 | cobertura ≥ 0,60 y nota > mejor barajada |
+| — | Cotejo con la copia del f. 296 (sin sellar) | Coincide | 0,673 de las letras; mejor barajada 0,253 | — |
+
+Detalle, predicciones selladas y límites en [`resultados/prueba1_resultado.md`](resultados/prueba1_resultado.md) y [`resultados/prueba2_resultado.md`](resultados/prueba2_resultado.md). Huellas de las predicciones, en [`resultados/PREDICCIONES_SELLADAS.tsv`](resultados/PREDICCIONES_SELLADAS.tsv).
+
+## Límites
+
+- **Un solo lector.** La transcripción de las tres cartas y de la copia la hizo un modelo de Claude. La carta 2 se copió después del sellado, pero quien la copió ya conocía la tabla.
+- **La carta 1 es edición.** La tabla v3 se sacó con la carta 2 y su copia, y ya no queda texto apartado. Lo leído casa letra a letra con la salida de la tabla en el 89 %.
+- **La copia en claro** tiene palabras cortadas en el borde, que no se han adivinado.
+- **Búsqueda de lecturas anteriores.** No hemos encontrado ninguna, sin agotar la búsqueda: solo se ha mirado Cyphersolver.
+
+## Cómo reproducirlo
+
+Los programas solo leen las transcripciones de estas cartas y el texto del *Quijote* (Proyecto Gutenberg, libro 2000, en `datos/referencia/`). Las fotos no van en el repositorio: se descargan de la BNE, como explica [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md).
+
+```bash
+python3 -I analisis/alinear_carta42_v4.py . real E
+python3 -I analisis/prueba_tabla1610_carta1.py . comprobar
+python3 -I analisis/tabla_1610_v2.py .
+python3 -I analisis/prueba_tabla1610_carta2.py . comprobar
+python3 -I analisis/alinear_carta2_v5.py .
+python3 -I analisis/edicion_1610_v3.py .
+python3 -I analisis/cotejo_lectura_1610.py .
+```
+
+## Licencia y créditos
+
+- **Fotos:** Biblioteca Nacional de España, Mss/775 y Mss/8695, CC BY 4.0.
+- **Este trabajo:** el código va con licencia MIT ([LICENSE](LICENSE)); textos, figuras y resultados, con CC BY 4.0 ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
+- **Retrato:** Wikimedia Commons, dominio público; véase [su apartado](#contexto-histórico-y-personajes).
+- Transcripción, tabla y lectura hechas con Claude Code (Claude, de Anthropic), dirigido por el autor.

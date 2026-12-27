@@ -1,0 +1,181 @@
+# Two cipher letters of Philip III about Carlos Roca, 1610: a reproducible study
+
+**English** · [Español](README.es.md)
+
+**Part of the series [Letters in cipher, 1524-1687](https://github.com/coforfe/cartas-cifradas).** It lists every letter in historical order, with [the background and people of this one](https://github.com/coforfe/cartas-cifradas#carta-1610).
+
+> **Status:**
+> - **The cipher table was rebuilt here**, from a letter of the same year that has its clear text, and it passed two tests with sealed predictions.
+> - **Letter 2:** read. It is the king's letter to Carlos Roca, and its period clear copy confirms the reading.
+> - **Letter 1:** read in part, 17 of its 21 cipher lines. It has no clear copy, and we have found no earlier reading.
+> - **Still needed:** a review by an expert.
+
+**Go to:** [Background and people](#historical-background-and-people) · [What the letters say](#what-the-letters-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-tests-in-order) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
+
+## Summary
+
+*Last updated: 27 December 2026.*
+
+In April 1610 the court of Philip III, at Valladolid, prepared two cipher letters about one **Carlos Roca**. They were for the government of Milan, where the Count of Fuentes was in charge. They are kept in the Biblioteca Nacional de España, Mss/775, ff. 294r-v and 298r-v, together with a clear copy of the second (f. 296r-v).
+
+This is a historical and linguistic study. "Cipher", "key" and "decipher" refer only to these seventeenth-century texts.
+
+![Left, the start of the clear copy on f. 296r: "La copia de la carta de Su Magestad para Carlos Roca. Carlos Roca, he recivido vuestra carta de los 30 de Enero…"; right, the start of the cipher on f. 298r: "fal 51 bi 15 54 fal bus 54 230 ba 72 47 32 fol 33 76 47", "35 26 pan" and the first lines of numbers and syllables](docs/img/carta2_copia_y_cifra.jpg)
+
+*Letter 2. Left, the clear copy (f. 296r); right, the same letter in cipher (f. 298r). Both begin the same way: "Copy of His Majesty's letter to Carlos Roca". Images: Biblioteca Nacional de España, Mss/775, CC BY 4.0; cropped and combined.*
+
+### What we know
+
+- **The table comes from another letter.** Another BNE volume, Mss/8695, holds a letter from the king to Fuentes of the same year and in the same cipher, with its clear text beside it. Matching the two, group by group, gave table v1.
+- **Test 1.** Sealed table v1 reads letter 1, which was not used to build it. Coverage 0.83, and text more like Spanish than with any of 200 shuffled tables.
+- **Test 2.** Letter 2 was held out from the start and not copied until table v2 was sealed. Coverage 0.89, and a margin over the best shuffled table more than twice that of test 1.
+- **The period copy confirms it.** Table v2, sealed before the copy on f. 296 was transcribed, reproduces 67% of its letters; the best of 200 shuffled tables, 25%.
+
+### What we do not know
+
+- **Who Carlos Roca was**, and why he might fear the Inquisition or being handed over to France.
+- **Four lines of letter 1** and a few groups that occur only once.
+- **How many errors the transcription has.** A single reader, a Claude model, made it.
+
+<!-- contexto -->
+## Historical background and people
+
+**Why it was written.** It was the spring of 1610. Henry IV of France was preparing for war, and in April he signed the [Treaty of Brussol](https://en.wikipedia.org/wiki/Treaty_of_Brussol) with the Duke of Savoy, aimed at Spanish Milan. Henry IV was murdered on 14 May, and the treaty came to nothing. The Count of Fuentes, governor of Milan, died there in July.
+
+**What was at stake.** The letters do not say what Carlos Roca was offering. They say that the king thanks him for his zeal and sends him to Fuentes to tell him everything. The king also assures him of his protection and a reward. In letter 1, neither he nor those who come with him to these kingdoms will be handed over, and the Inquisition will not inquire into what happened outside them (inferred).
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg"><img src="docs/img/retratos/1605_felipe_iii.jpg" width="110" alt="Portrait of Philip III"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_III_of_Spain">Philip III</a></b><br>writes</sub></td>
+</tr>
+</table>
+
+- *Writes:* **[Philip III](https://en.wikipedia.org/wiki/Philip_III_of_Spain)**, King of Spain.
+- *Receives:* **Carlos Roca** ("Carles Roca" in letter 1), for whom we have found no biography.
+- *Mentioned:* the **[Count of Fuentes](https://en.wikipedia.org/wiki/Pedro_Henriquez_de_Acevedo,_Count_of_Fuentes)**, Pedro Enríquez de Acevedo, governor of Milan from 1600 to 1610; and the Emperor, "my lord, may he be in glory", whom Roca's forebears served.
+- *Signs the note:* **[Andrés de Prada](https://es.wikipedia.org/wiki/Andr%C3%A9s_de_Prada)** (in Spanish), secretary of state, who in 1610 moved to the secretariat for Italy.
+
+*Each name links to its biography on Wikipedia, and the portrait to its original. Carlos Roca has no link: we have found no reliable biography.*
+
+<details><summary><b>Portrait: artist, date and licence</b></summary>
+
+The portrait comes from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced.
+
+- **Philip III:** Pedro Antonio Vidal, 1617. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg)
+
+</details>
+
+<!-- /contexto -->
+
+## What the letters say, in Spanish and English
+
+Full annotated reading: [in English](lectura_carta_milan_1610.en.md) · [en español](lectura_carta_milan_1610.md).
+
+### Letter 2 · the king to Carlos Roca, Valladolid, 10 April 1610
+
+- The king has received Roca's letter of 30 January, and the person Roca sent has told him what he was charged with.
+- He thanks him for his zeal in his service, the same his forebears showed the Emperor.
+- He tells him to go to the Count of Fuentes and tell him everything. Fuentes will hear him, honour him and settle with him what is to be done, including the reward.
+- At the foot, a note from Andrés de Prada: the signed original stays at court, for fear that it might be seized.
+
+> «Carlos Roca, he recibido vuestra carta de 30 de enero próximo pasado […] y he sido servido que acudáis al conde de Fuentes y le aviséis y comuniquéis con él todo lo que aquí se me ha representado de vuestra parte […] y conforme al servicio que me hiciereis será la merced que os mandaré hacer.»
+
+*In English.* "Carlos Roca, I have received your letter of 30 January last […] and it is my pleasure that you go to the Count of Fuentes and inform him, and tell him all that has been put to me here on your behalf […] and the favour I grant you will match the service you do me."
+
+### Letter 1 · how to receive Carlos Roca
+
+- **What the cipher says** (inferred):
+  - Roca is to go to the Count and tell him everything, "and whatever else he has to say";
+  - the king has ordered that he be heard "very kindly" and assures him of his protection;
+  - neither he nor those who come with him to these kingdoms will be handed over, and they will be safe.
+- **The clear phrases** add that the Inquisition "is not accustomed to inquire into" what happened outside the kingdoms, and that his service will be rewarded.
+
+*En español.* La carta 1 da las instrucciones para recibir a Roca: que acuda al Conde y le cuente todo; el rey lo protegerá; ni él ni los suyos serán entregados.
+
+<!-- clave -->
+## The key and the cipher system
+
+**Origin.** The table is ours, rebuilt here. It comes from matching the letter on images 42-43 of Mss/8695 with its clear text (table v1), from letter 1 (v2), and from letter 2 with its copy (v3). The period keys already in Cyphersolver for Fuentes's correspondence (`fuentes1605` and `vivas1610`) give no Spanish on letter 1.
+
+**The system** is a syllabary with homophones and a nomenclator:
+- **One- and two-digit numbers** for letters and syllables: 15 = a, 28 = n, 33 = s, 35 = e, 51 = co, 54 = de, 57 = do, 73 = re, 76 = ro.
+- **Letter groups with one vowel**, which **keep the vowel and change the consonant**, through fixed frames:
+
+| Frame | Value | Examples |
+|:---:|:---:|:---:|
+| J· | s· | Ja sa, Je se, Ji si, Ju su |
+| b· | p· | ba pa, be pe, bo po |
+| cl· | t· | cla ta, cle te, clo to |
+| f·l | l· | fal la, fel le, fol lo, fil li |
+| x·l | g· | xal ga, xil gi, xol go |
+| g·l | d· | gol do, gul du |
+| m·l | the vowel | mel e, mol o |
+
+- **Three-digit numbers and some letter groups** for words: 230 = Su Magestad, 221 = servicio, 255 = vuestra, 259 = agora, 156 = Francia, 155 = Flandes; bus = carta, pan = rey, par = razón, pla = remedio, per = rebeldes, dar = cuidado.
+- **Single signs:** R and S = que, V = de, B = me, C = mi, A = ma.
+
+**The most frequent groups in the three letters** (table v3):
+
+| Group | Value | Group | Value | Group | Value |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 35 | e | 28 | n | 33 | s |
+| 15 | a | 37 | i | 54 | de |
+| 26 | l | 32 | r | 51 | co |
+| R | que | fal | la | fol | lo |
+| fel | le | Je | se | cle | te |
+| 230 | Su Magestad | 221 | servicio | 255 | vuestra |
+
+The full table, with the source of each value, is in [`resultados/tabla_1610_v3.tsv`](resultados/tabla_1610_v3.tsv). A few groups that occur only once have two words run together there (`220`, `xul`, `lo`, `glis`). These are leftovers of the automatic match, not readings.
+<!-- /clave -->
+
+## Recent changes and conclusions
+
+### The two Milan letters, read with a rebuilt table · 27 December 2026
+
+![Left, the clear copy of letter 2; right, the same letter in cipher](docs/img/carta2_copia_y_cifra.jpg)
+
+*Letter 2: clear copy (f. 296r) and cipher (f. 298r). Images: Biblioteca Nacional de España, Mss/775, CC BY 4.0; cropped and combined.*
+
+- **The table was built from a letter with its clear text** (Mss/8695) and passed two sealed tests: on letter 1, and on letter 2, which had been held out.
+- **Letter 2 had its clear copy** in the same volume, and we did not know it until after the test. The sealed table reproduces 67% of its letters.
+- **Letter 1 reads in part.** It holds the instructions for receiving and protecting Carlos Roca.
+
+## All tests, in order
+
+| Test | Question | Result | Measure | Threshold |
+|:---:|:---|:---:|:---:|:---:|
+| 1 | Does table v1, built from the Mss/8695 letter, read letter 1? | Passed | coverage 0.83; score −2.338 against −2.432 for the best shuffled table | coverage ≥ 0.60 and score > best shuffled |
+| 2 | Does table v2 read letter 2, held out? | Passed | coverage 0.89; score −2.416 against −2.626 | coverage ≥ 0.60 and score > best shuffled |
+| — | Check against the copy on f. 296 (not sealed) | Matches | 0.673 of the letters; best shuffled 0.253 | — |
+
+Details, sealed predictions and limits in [`resultados/prueba1_resultado.md`](resultados/prueba1_resultado.md) and [`resultados/prueba2_resultado.md`](resultados/prueba2_resultado.md) (in Spanish). The hashes of the predictions are in [`resultados/PREDICCIONES_SELLADAS.tsv`](resultados/PREDICCIONES_SELLADAS.tsv).
+
+## Limits
+
+- **A single reader.** A Claude model transcribed the three letters and the copy. Letter 2 was copied after sealing, but the copyist already knew the table.
+- **Letter 1 is editing.** Table v3 was built with letter 2 and its copy, so no held-out text is left. The reading matches the table's output letter by letter for 89%.
+- **The clear copy** has words cut at the edge, which have not been guessed.
+- **Search for earlier readings.** We have found none, without exhausting the search: only Cyphersolver was checked.
+
+## How to reproduce it
+
+The scripts only read the transcriptions of these letters and the text of *Don Quixote* (Project Gutenberg, book 2000, in `datos/referencia/`). The images are not in the repository: they are downloaded from the BNE, as [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) explains.
+
+```bash
+python3 -I analisis/alinear_carta42_v4.py . real E
+python3 -I analisis/prueba_tabla1610_carta1.py . comprobar
+python3 -I analisis/tabla_1610_v2.py .
+python3 -I analisis/prueba_tabla1610_carta2.py . comprobar
+python3 -I analisis/alinear_carta2_v5.py .
+python3 -I analisis/edicion_1610_v3.py .
+python3 -I analisis/cotejo_lectura_1610.py .
+```
+
+## Licence and credits
+
+- **Images:** Biblioteca Nacional de España, Mss/775 and Mss/8695, CC BY 4.0.
+- **This work:** code under the MIT licence ([LICENSE](LICENSE)); texts, figures and results under CC BY 4.0 ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
+- **Portrait:** Wikimedia Commons, public domain; see [its section](#historical-background-and-people).
+- Transcription, table and reading made with Claude Code (Claude, by Anthropic), under the author's direction.
