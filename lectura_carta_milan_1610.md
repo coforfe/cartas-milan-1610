@@ -6,6 +6,8 @@ de las imágenes 42-43 del Mss/8695, del mismo año y con la misma cifra. Fotos:
 Versión 2, 27 de diciembre de 2026 (la v1 leía 17 renglones de la carta 1; la v2, con la tabla v4, 18). La transcripción, la tabla y la lectura las ha hecho un modelo de IA (Claude, de Anthropic),
 dirigido por el autor del proyecto. **Ninguna persona experta las ha revisado todavía.**
 
+> **Corrección (27 de diciembre de 2026).** La cifra ya estaba publicada: la reconstruyó Alberto Garvía García (Zenodo, 2026, doi 10.5281/zenodo.24174363) y la recoge Cyphersolver (`anover1610`), con añadidos de Damien Bauchau y Brice Dudout. Nuestra tabla se hizo sin conocerla. Las cartas del Mss/8695 de las imágenes 16 y 42-43 ya las había transcrito Brice Dudout, con sus claros de la época. La tabla v5 junta las dos claves (`resultados/edicion_v5_cartas.txt`); esta lectura sigue en la v4.
+
 ## En pocas palabras
 
 - **La carta 2** (f. 298r-v) es la carta de Felipe III a **Carlos Roca**, escrita en Valladolid el 10 de abril de 1610 y puesta en

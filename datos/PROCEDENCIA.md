@@ -70,3 +70,22 @@ Extraídas sin recomprimir en `derivados/mss8695_imgN.jpeg`.
 ## Texto de referencia
 
 - `datos/referencia/pg2000_es_quijote.txt`: Proyecto Gutenberg, libro 2000, dominio público; SHA-256 `8a3738c61aa507f2319fad526a886c2de74c17c7ba1d64726c53d3591fa62321` (copiado de CartaLondres1687 el 2026-12-27; no es una descarga nueva). Solo para el modelo de trigramas de letras.
+
+## Garvía García (2026), Zenodo 10.5281/zenodo.24174363
+
+- **Obra:** Alberto Garvía García, «Felipe III y el conde de Añover (1610): reconstrucción parcial de una clave diplomática y desciframiento de una carta sobre el comercio holandés en Angola», Zenodo, 2026-11-12. https://doi.org/10.5281/zenodo.24174363
+- **Derechos:** CC BY 4.0 (metadatos del registro). Citar al autor y el DOI.
+- **Descarga:** 2026-12-27, 21:10, con permiso de la persona usuaria («Sí, descárgalos»), desde https://zenodo.org/api/records/24174363/files/Felipe_III_Anover_1610_Investigacion_Zenodo_FINAL.pdf/content. MD5 igual al que publica Zenodo (`0fdb569fd76570a183ac825a8b928c05`).
+
+| Archivo | Bytes | SHA-256 |
+|:---|:---:|:---|
+| `raw/garvia_zenodo24174363/Felipe_III_Anover_1610_Investigacion_Zenodo_FINAL.pdf` | 6.692.935 | `3d34e482a4d0005192a4feab413ff439f9c098785eb1a6b920e54969f9232afe` |
+
+## Cyphersolver, `targets/anover1610/key.tsv`
+
+- **Qué:** la tabla del informe de Garvía García (sección 6) con los añadidos de Cyphersolver y de otros colaboradores (Bauchau, Dudout). Solo la tabla; los programas no se descargan ni se ejecutan.
+- **Descarga:** 2026-12-27, 21:10, con permiso de la persona usuaria («Sí, descárgalos»), con `gh api` desde https://github.com/dbourdeau/cyphersolver/blob/c7cf1dd8cea101901bd435132c8bf7092f22193c/targets/anover1610/key.tsv (commit fijado).
+
+| Archivo | Bytes | SHA-256 |
+|:---|:---:|:---|
+| `raw/cyphersolver_anover1610/key.tsv` | 14.125 | `0e2a57c4d7999a84fa620ea7c98115dad4ad256d2e59674e34e3b6febddd27a0` |

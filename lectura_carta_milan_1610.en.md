@@ -6,6 +6,8 @@ images 42-43 of Mss/8695, from the same year and in the same cipher. Images: BNE
 Version 2, 27 December 2026 (v1 read 17 lines of letter 1; v2, with table v4, reads 18). The transcription, table and reading were made by an AI model (Claude, by Anthropic) under the
 direction of the project's author. **No expert has reviewed them yet.**
 
+> **Correction (27 December 2026).** The cipher had already been published: Alberto Garvía García rebuilt it (Zenodo, 2026, doi 10.5281/zenodo.24174363) and Cyphersolver holds it (`anover1610`), with additions by Damien Bauchau and Brice Dudout. Our table was made without knowing it. The letters of Mss/8695 on images 16 and 42-43 had already been transcribed by Brice Dudout, with their period clear leaves. Table v5 joins the two keys (`resultados/edicion_v5_cartas.txt`); this reading still uses v4.
+
 ## In brief
 
 - **Letter 2** (f. 298r-v) is Philip III's letter to **Carlos Roca**, written at Valladolid on 10 April 1610 and put into cipher. It

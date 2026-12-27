@@ -5,7 +5,7 @@
 **Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1610).
 
 > **Estado:**
-> - **La tabla de la cifra se ha reconstruido aquí**, a partir de una carta del mismo año que tiene su texto en claro, y ha superado dos pruebas con predicción sellada.
+> - **La cifra ya estaba publicada**, aunque no lo supimos hasta el 27 de diciembre: es la de Felipe III de 1610 que reconstruyó [Alberto Garvía García (Zenodo, 2026)](https://doi.org/10.5281/zenodo.24174363) y que recoge [Cyphersolver, `anover1610`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610). Nuestra tabla se reconstruyó aparte, coincide con la suya en lo principal y pasó dos pruebas con predicción sellada. La edición v5 junta las dos.
 > - **Carta 2:** leída. Es la carta del rey a Carlos Roca, y su copia en claro de la época confirma la lectura.
 > - **Carta 1:** leída en parte, 18 de sus 21 renglones en cifra. No tiene copia en claro, y no hemos encontrado ninguna lectura anterior.
 > - **Falta** que lo revise una persona experta.
@@ -26,6 +26,7 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 
 ### Lo que sabemos
 
+- **La clave no es nueva.** La misma cifra la había reconstruido Alberto Garvía García en noviembre de 2026 con cartas de Felipe III al conde de Añover; Cyphersolver la amplió con Damien Bauchau y Brice Dudout. Nuestra tabla, hecha sin conocerla, da el mismo valor en 69 de los 119 grupos que comparten, entre ellos los más frecuentes.
 - **La tabla sale de otra carta.** En otro tomo de la BNE, el Mss/8695, hay una carta del rey a Fuentes del mismo año y con la misma cifra que trae al lado su texto en claro. Casando las dos, grupo a grupo, salió la tabla v1.
 - **Prueba 1.** La tabla v1, sellada, lee la carta 1, que no se usó para sacarla. Cobertura 0,83, y texto más castellano que con cualquiera de 200 tablas barajadas.
 - **Prueba 2.** La carta 2 se apartó desde el principio y no se copió hasta sellar la tabla v2. Cobertura 0,89, y un margen sobre la mejor barajada más del doble que en la prueba 1.
@@ -97,7 +98,7 @@ Lectura comentada completa: [en español](lectura_carta_milan_1610.md) · [in En
 <!-- clave -->
 ## La clave y el sistema de cifrado
 
-**Origen.** La tabla es nuestra, reconstruida aquí. Sale de casar la carta de las imágenes 42-43 del Mss/8695 con su texto en claro (tabla v1), de la carta 1 (v2) y de la carta 2 con su copia (v3). Las claves de la época que ya había en Cyphersolver para la correspondencia de Fuentes (`fuentes1605` y `vivas1610`) no dan castellano en la carta 1.
+**Origen.** La cifra es la de Felipe III de 1610, ya reconstruida por [Alberto Garvía García (Zenodo, 2026)](https://doi.org/10.5281/zenodo.24174363) y recogida en [Cyphersolver, `anover1610`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610), con añadidos de Damien Bauchau y Brice Dudout. No lo sabíamos al empezar: nuestra tabla se reconstruyó aparte. Sale de casar la carta de las imágenes 42-43 del Mss/8695 con su texto en claro (tabla v1), de la carta 1 (v2) y de la carta 2 con su copia (v3). Las claves de la época que ya había en Cyphersolver para la correspondencia de Fuentes (`fuentes1605` y `vivas1610`) no dan castellano en la carta 1.
 
 **El sistema** es un silabario con homófonos y un nomenclátor:
 - **Números de una o dos cifras** para letras y sílabas: 15 = a, 28 = n, 33 = s, 35 = e, 51 = co, 54 = de, 57 = do, 73 = re, 76 = ro.
@@ -127,10 +128,22 @@ Lectura comentada completa: [en español](lectura_carta_milan_1610.md) · [in En
 | fel | le | Je | se | cle | te |
 | 230 | Su Magestad | 221 | servicio | 255 | vuestra |
 
-La tabla completa, con el origen de cada valor, está en [`resultados/tabla_1610_v4.tsv`](resultados/tabla_1610_v4.tsv). La v4 corrige dos valores de la v3 con las dos copias en claro: 60 = po («poner», «podrá») y yi = persona («vuestra persona»). Algunos grupos que salen una sola vez tienen allí dos palabras pegadas (`220`, `xul`, `lo`, `glis`). Son restos del cotejo automático, no lecturas.
+La tabla completa, con el origen de cada valor, está en [`resultados/tabla_1610_v5.tsv`](resultados/tabla_1610_v5.tsv) (v5: la v4 más la clave publicada; la v4 sigue en [`tabla_1610_v4.tsv`](resultados/tabla_1610_v4.tsv)). La v4 corrige dos valores de la v3 con las dos copias en claro: 60 = po («poner», «podrá») y yi = persona («vuestra persona»). Algunos grupos que salen una sola vez tienen allí dos palabras pegadas (`220`, `xul`, `lo`, `glis`). Son restos del cotejo automático, no lecturas.
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
+
+### La clave ya estaba publicada: corrección y tabla v5 · 27 de diciembre de 2026
+
+![A la izquierda, la copia en claro de la carta 2; a la derecha, la misma carta en cifra](docs/img/carta2_copia_y_cifra.jpg)
+
+*Carta 2: copia en claro (f. 296r) y cifra (f. 298r). Foto: Biblioteca Nacional de España, Mss/775, CC BY 4.0; recortada y montada.*
+
+- **Corrección.** La cifra de estas cartas ya estaba reconstruida: la publicó Alberto Garvía García en Zenodo (noviembre de 2026, [10.5281/zenodo.24174363](https://doi.org/10.5281/zenodo.24174363)) con cédulas de Felipe III al conde de Añover, y Cyphersolver la recoge en [`anover1610`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610). Lo vimos el 27 de diciembre en sus notas. Nuestra tabla se hizo sin conocerla y no es una clave nueva.
+- **Coinciden en lo principal.** De los 119 grupos que tienen las dos, 69 valen lo mismo, entre ellos los más frecuentes (fal = la, fol = lo, R = que, 28 = n, 35 = e, cla = ta).
+- **Tabla v5 (edición).** La v4 más los 131 grupos que solo tiene la publicada y 24 valores suyos que mejoran el parecido con las dos copias de la época. Entre ellos, 216 = secretario («al secretario de mi embajada»), 259 = Vuestra Excelencia y 30 = e. Parecido con la copia del f. 296: de 0,818 a 0,844; con el claro de las imágenes 43-44: de 0,859 a 0,899. Cobertura en las cuatro cartas: 0,98.
+- **Las cartas del Mss/8695 no eran inéditas.** Brice Dudout transcribió en Cyphersolver (23 de diciembre de 2026) las de las imágenes 16 y 42-43, cada una con su hoja en claro de la época. Lo que dijimos de la carta de la imagen 16 como «tercera carta» leída por nosotros queda corregido: tiene su descifrado de la época, que no hemos visto.
+- **Siguen sin lectura anterior conocida** las dos cartas del Mss/775 sobre Carlos Roca.
 
 ### Una tercera carta, leída con la tabla sin tocarla · 27 de diciembre de 2026
 
@@ -170,6 +183,7 @@ La tabla completa, con el origen de cada valor, está en [`resultados/tabla_1610
 | 2 | ¿Lee la tabla v2 la carta 2, apartada? | Superada | cobertura 0,89; nota −2,416 frente a −2,626 | cobertura ≥ 0,60 y nota > mejor barajada |
 | — | Cotejo con la copia del f. 296 (sin sellar) | Coincide | 0,673 de las letras; mejor barajada 0,253 | — |
 | — | ¿Lee la tabla v4, sin cambios, la carta del 21-II-1610 (Mss/8695, img. 16)? Sin sellar | Sí | cobertura 0,885; nota −2,217 frente a −2,331 de la mejor barajada | — |
+| — | Edición v5: v4 más la clave publicada (Garvía García 2026; Cyphersolver `anover1610`). No es prueba | Mejor parecido | copia del f. 296 0,818 → 0,844; claro de las imágenes 43-44 0,859 → 0,899 | — |
 
 Detalle, predicciones selladas y límites en [`resultados/prueba1_resultado.md`](resultados/prueba1_resultado.md) y [`resultados/prueba2_resultado.md`](resultados/prueba2_resultado.md). Huellas de las predicciones, en [`resultados/PREDICCIONES_SELLADAS.tsv`](resultados/PREDICCIONES_SELLADAS.tsv).
 
@@ -178,7 +192,7 @@ Detalle, predicciones selladas y límites en [`resultados/prueba1_resultado.md`]
 - **Un solo lector.** La transcripción de las tres cartas y de la copia la hizo un modelo de Claude. La carta 2 se copió después del sellado, pero quien la copió ya conocía la tabla.
 - **La carta 1 es edición.** Las tablas v3 y v4 se sacaron con la carta 2 y su copia, y ya no queda texto apartado. Lo leído casa letra a letra con la salida de la tabla en el 89 %.
 - **La copia en claro** tiene palabras cortadas en el borde, que no se han adivinado.
-- **Búsqueda de lecturas anteriores.** No hemos encontrado ninguna, sin agotar la búsqueda: solo se ha mirado Cyphersolver.
+- **Búsqueda de lecturas anteriores.** La clave ya estaba publicada (Garvía García 2026; Cyphersolver `anover1610`), y las cartas del Mss/8695 de las imágenes 16 y 42-43 ya estaban transcritas por Brice Dudout. No hemos encontrado ninguna lectura anterior de las dos cartas del Mss/775. Al principio se pasó por alto porque buscamos por la signatura de Milán y no por la cifra.
 
 ## Cómo reproducirlo
 
@@ -195,6 +209,7 @@ python3 -I analisis/cotejo_lectura_1610.py .
 python3 -I analisis/edicion_1610_v4.py .
 python3 -I analisis/cotejo_lectura_1610_v2.py .
 python3 -I analisis/comprobar_v4_carta16.py .
+python3 -I analisis/edicion_1610_v5.py .
 ```
 
 ## Licencia y créditos
@@ -202,4 +217,5 @@ python3 -I analisis/comprobar_v4_carta16.py .
 - **Fotos:** Biblioteca Nacional de España, Mss/775 y Mss/8695, CC BY 4.0.
 - **Este trabajo:** el código va con licencia MIT ([LICENSE](LICENSE)); textos, figuras y resultados, con CC BY 4.0 ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
 - **Retrato:** Wikimedia Commons, dominio público; véase [su apartado](#contexto-histórico-y-personajes).
+- **Clave publicada antes:** Alberto Garvía García, «Felipe III y el conde de Añover (1610)…», Zenodo, 2026, doi 10.5281/zenodo.24174363, CC BY 4.0; Cyphersolver, `targets/anover1610`, con añadidos de Damien Bauchau y Brice Dudout.
 - Transcripción, tabla y lectura hechas con Claude Code (Claude, de Anthropic), dirigido por el autor.
