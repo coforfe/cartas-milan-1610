@@ -52,3 +52,17 @@ Extraídas sin recomprimir en `derivados/mss8695_imgN.jpeg`.
 | 43 | Izq.: final de la anterior, Madrid, 5-III-160? (último dígito ilegible); dcha.: el mismo texto en claro, sin cifra | 2022 × 1562 | `5ad2baf098206791dd4bd334589b8ae5c6b296383818f9a90c15cc1fe3d07732` |
 
 **Comprobado:** tres páginas, tres fotografías distintas, cada una la imagen pedida.
+
+### Imagen 44 (descargada el 2026-12-27)
+
+- Con permiso de la persona usuaria («Sí, descárgala»), botón «Descargar» del visor, «PDF de esta página». Mismo nombre original que la anterior; copiado sin cambios (comprobado con `cmp`) y borrado de Descargas.
+
+| Archivo | Bytes | SHA-256 |
+|:---|:---:|:---|
+| `raw/bne_mss8695_img44.pdf` | 329.227 | `85029fd5f02b406f48a9c46f56ca265e5e0eff7b81a9da0eb0a5ec9b51285bb6` |
+
+| Imagen | Contenido | Dimensiones (px) | SHA-256 |
+|:---:|:---|:---:|:---|
+| 44 | Izq.: final del texto en claro de la carta de las imágenes 42-43; dcha.: hoja de avisos casi borrada por la tinta del otro lado | 2045 × 1562 | `45f08f47ae5fc208aa46d2b297a418613d0b42a553e480c8deb8c3007c4ec10c` |
+
+**Comprobado:** una página, la pedida, distinta de las anteriores.
