@@ -28,3 +28,27 @@ Extraídas sin cambios en `derivados/imgN.jpeg`.
 
 **Comprobado:** cada página del PDF trae una fotografía y un rótulo pequeño de la BNE; no hay repetidas; la imagen descargada de las dos maneras es idéntica byte a byte.
 **Inferido:** los folios de la izquierda, por la foliación de los rectos.
+
+## Biblioteca Nacional de España, Mss/8695
+
+- **Obra:** «Papeles de Pedro Enríquez de Acevedo, Conde de Fuentes, Gobernardor y Capitán General de Milán y de Flandes. Tomo 1». Ficha: https://bnedigital.bne.es/bd/es/card?id=a27da50c-ece0-472e-b2a1-7b237267437e
+- **Derechos:** «Obra en dominio público. CC BY 4.0 o equivalente. Atribución a la Biblioteca Nacional de España» (panel de descargas del visor, comprobado el 2026-12-27). Atribución: «Biblioteca Nacional de España, Mss/8695».
+- **Descarga:** 2026-12-27, con permiso de la persona usuaria para estas 3 imágenes («Sí, descárgalas»), con el botón «Descargar» del visor, «PDF de varias páginas», campo «16,42-43». Nombre original: `Papeles-de-Pedro-Enriquez-de-Acevedo-Conde-de-Fuentes-Gobernardor-y-Capitan-General-de-Milan-y-de-Flandes-Tomo-1.pdf`; copiado sin cambios (comprobado con `cmp`) y borrado de Descargas.
+
+### Archivos descargados
+
+| Archivo | Bytes | SHA-256 |
+|:---|:---:|:---|
+| `raw/bne_mss8695_imgs16-42-43.pdf` | 1.174.108 | `204d0da478575ec0d20dc5b90d54a169aff45dfb890dc83164585c4bfda91657` |
+
+### Fotografías
+
+Extraídas sin recomprimir en `derivados/mss8695_imgN.jpeg`.
+
+| Imagen | Contenido | Dimensiones (px) | SHA-256 |
+|:---:|:---|:---:|:---|
+| 16 | Felipe III a Fuentes, Madrid, 21-II-1610, casi toda en cifra; refrenda Andrés de Prada | 1990 × 1539 | `a6b9cd1fb6466fe221b5afc24962866d8163bd8ae90eaac40e9ae1c9acb3d67f` |
+| 42 | Felipe III a Fuentes, responde a la carta de 22 de enero; cifra con frases en claro | 2022 × 1562 | `b0eef7b136e0fee4bfb2bff348f7fd753313360bf9ff6f3d7ef7d6dff39d9ae9` |
+| 43 | Izq.: final de la anterior, Madrid, 5-III-160? (último dígito ilegible); dcha.: el mismo texto en claro, sin cifra | 2022 × 1562 | `5ad2baf098206791dd4bd334589b8ae5c6b296383818f9a90c15cc1fe3d07732` |
+
+**Comprobado:** tres páginas, tres fotografías distintas, cada una la imagen pedida.
