@@ -1,0 +1,40 @@
+r01	37/39 = 0.95	lectura: sumagestadresponderaalapersonaqueaquiha
+		literal: elaoquesumagestadresponderalapersonaqueaqueha
+r02	26/28 = 0.93	lectura: uenidoennombredecarlesrocaas
+		literal: uenidoenomqueredecarlesrocaas
+r03	27/27 = 1.00	lectura: queacudaalcondeileaduiertai
+		literal: equeacudaalcondeileaduiertai
+r04	29/30 = 0.97	lectura: comuniqueconeltodosauisosqueha
+		literal: coqueniqueconeltodosleauisosqueha
+r05	29/33 = 0.88	lectura: dadoilodemasquetuuierequedezirque
+		literal: dadoiledemasquetuuierequedezir
+r06	35/39 = 0.90	lectura: sumagestadlehaordenadoqueleoigamuigrata
+		literal: quesumagestadlehaordendoleoigamuigrata
+r07	29/29 = 1.00	lectura: menteialastrescosasquepideque
+		literal: menteialastrescosasquepideque
+r08	35/39 = 0.90	lectura: queleasegurarasumagestadlaprotecciondes
+		literal: queleasegarasumagestadlaprotebiondes
+r09	32/33 = 0.97	lectura: personaidelosqueconeluinierenique
+		literal: personaidelasqueconeluinierenique
+r10	42/47 = 0.89	lectura: porninguncasoniinstanciaquesehagaasumagestadpor
+		literal: poricasoniinstanciaquesehagaasumagestadpor
+r11	29/30 = 0.97	lectura: losdefranciainoseraentregadoel
+		literal: lesdefranciainoseraentregadoel
+r12	14/15 = 0.93	lectura: ningunodelosque
+		literal: ningunodelesquebinicorehpos
+r13	8/9 = 0.89	lectura: compañias
+		literal: companias
+r14	28/28 = 1.00	lectura: aeldichocarlesrocailesquecon
+		literal: aeldichocarlesrocailesquecon
+r15	21/22 = 0.95	lectura: eluinierenaestosreinos
+		literal: eluinierenaenestoreinos
+r16	24/25 = 0.96	lectura: eltiempoqueestuuierenendi
+		literal: eltiempoqueestubierenenesilesdi
+r17	28/30 = 0.93	lectura: chosreinospodranestarsegurosel
+		literal: chosreinospoaranestarsegarosel
+v02	32/32 = 1.00	lectura: alcondequeesministrotanprincipal
+		literal: alcondequeesministrotanprincipal
+v03	39/40 = 0.97	lectura: queensumagestadhazetantaspreuencionesque
+		literal: queensumagestadhazetantapreuencionesquei
+
+letras de la lectura que casan con la salida literal: 544/575 = 0.95

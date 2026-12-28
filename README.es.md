@@ -5,16 +5,16 @@
 **Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1610).
 
 > **Estado:**
-> - **La cifra ya estaba publicada**, aunque no lo supimos hasta el 27 de diciembre: es la de Felipe III de 1610 que reconstruyó [Alberto Garvía García (Zenodo, 2026)](https://doi.org/10.5281/zenodo.24174363) y que recoge [Cyphersolver, `anover1610`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610). Nuestra tabla se reconstruyó aparte, coincide con la suya en lo principal y pasó dos pruebas con predicción sellada. La edición v5 junta las dos.
+> - **La cifra ya estaba publicada**, aunque no lo supimos hasta el 27 de diciembre: es la de Felipe III de 1610 que reconstruyó [Alberto Garvía García (Zenodo, 2026)](https://doi.org/10.5281/zenodo.24174363) y que recoge [Cyphersolver, `anover1610`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610). Nuestra tabla se reconstruyó aparte, coincide con la suya en lo principal y pasó dos pruebas con predicción sellada. La edición v6b junta las dos y recoge las comprobaciones que propuso Cyphersolver.
 > - **Carta 2:** leída. Es la carta del rey a Carlos Roca, y su copia en claro de la época confirma la lectura.
-> - **Carta 1:** leída en parte, 18 de sus 21 renglones en cifra. No tiene copia en claro, y no hemos encontrado ninguna lectura anterior.
+> - **Carta 1:** leída en parte, 19 de sus 21 renglones en cifra (uno, solo en parte). No tiene copia en claro, y no hemos encontrado ninguna lectura anterior.
 > - **Falta** que lo revise una persona experta.
 
 **Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dicen](#qué-dicen-las-cartas-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
-*Última actualización: 27 de diciembre de 2026.*
+*Última actualización: 28 de diciembre de 2026.*
 
 En abril de 1610 la corte de Felipe III, en Valladolid, preparó dos cartas en cifra sobre un tal **Carlos Roca**. Iban para el gobierno de Milán, donde mandaba el conde de Fuentes. Se conservan en la Biblioteca Nacional de España, Mss/775, ff. 294r-v y 298r-v, junto con una copia en claro de la segunda (f. 296r-v).
 
@@ -35,7 +35,7 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 ### Lo que no sabemos
 
 - **Quién era Carlos Roca**, y por qué podía temer a la Inquisición o que lo entregaran a Francia.
-- **Tres renglones de la carta 1** y algunos grupos que salen una sola vez.
+- **Dos renglones de la carta 1 y parte de otro**, y algunos grupos que salen una sola vez.
 - **Cuánto falla la transcripción.** La hizo un solo lector, un modelo de Claude.
 
 <!-- contexto -->
@@ -115,7 +115,7 @@ Lectura comentada completa: [en español](lectura_carta_milan_1610.md) · [in En
 | m·l | la vocal | mel e, mol o |
 
 - **Números de tres cifras y algunos grupos de letras** para palabras: 230 = Su Magestad, 221 = servicio, 255 = vuestra, 156 = Francia, 155 = Flandes; bus = carta, pan = rey, par = razón, pla = remedio, per = rebeldes, dar = cuidado.
-- **Signos sueltos:** R y S = que, V = de, B = me, C = mi, A = ma.
+- **Signos sueltos:** R y S = que, V = de, B = me, C = mi, A = ma, G = s. El subrayado parece anular el signo (inferido).
 
 **Los grupos más frecuentes en las tres cartas** (tabla v3):
 
@@ -128,10 +128,24 @@ Lectura comentada completa: [en español](lectura_carta_milan_1610.md) · [in En
 | fel | le | Je | se | cle | te |
 | 230 | Su Magestad | 221 | servicio | 255 | vuestra |
 
-La tabla completa, con el origen de cada valor, está en [`resultados/tabla_1610_v5.tsv`](resultados/tabla_1610_v5.tsv) (v5: la v4 más la clave publicada; la v4 sigue en [`tabla_1610_v4.tsv`](resultados/tabla_1610_v4.tsv)). La v4 corrige dos valores de la v3 con las dos copias en claro: 60 = po («poner», «podrá») y yi = persona («vuestra persona»). Algunos grupos que salen una sola vez tienen allí dos palabras pegadas (`220`, `xul`, `lo`, `glis`). Son restos del cotejo automático, no lecturas.
+La tabla completa, con el origen de cada valor, está en [`resultados/tabla_1610_v6b.tsv`](resultados/tabla_1610_v6b.tsv) (v6b: la v5 más seis valores que propuso Cyphersolver; la v5, la v4 más la clave publicada, sigue en [`tabla_1610_v5.tsv`](resultados/tabla_1610_v5.tsv)). La v4 corrige dos valores de la v3 con las dos copias en claro: 60 = po («poner», «podrá») y yi = persona («vuestra persona»). Algunos grupos que salen una sola vez tienen allí dos palabras pegadas (`220`, `lo`, `glis`). Son restos del cotejo automático, no lecturas.
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
+
+### Un renglón que faltaba y seis valores que propuso Cyphersolver · 28 de diciembre de 2026
+
+![Cinco renglones de números y sílabas de la carta 2, f. 298r. El tercero, «30 33 clo 20 26 R 54 38 O R 254 … 29 73 54 48 … 73», faltaba en nuestra copia; en el cuarto se ven subrayados «C» y «220», y no «pan»](docs/img/carta2_renglon_r06b.jpg)
+
+*Carta 2, f. 298r. El tercer renglón, «30 33 clo 20 26 R 54 38…», faltaba en nuestra transcripción: dice «esto al que de […] vuestros predecesores». En el cuarto, «C» y «220» («mi señor») están subrayados y «pan» («rey») no. Foto: Biblioteca Nacional de España, Mss/775, imagen 301, CC BY 4.0; recortada.*
+
+Cyphersolver (Daniel Bourdeau, [aviso 4479](https://github.com/dbourdeau/cyphersolver/issues/4479)) propuso mirar varias cosas en las fotos. Lo hemos hecho:
+
+- **Faltaba un renglón de la carta 2** (comprobado). Entre nuestros r06 y r07 hay otro, que la primera copia se saltó: «esto al que de […] vuestros predecesores», como en la copia en claro. Con él, el parecido con esa copia sube de 0,848 a 0,867.
+- **Subrayados** (comprobado). En el paso «al Emperador mi señor», la cifra dice «al rey mi señor emperador mi señor», con «mi señor» subrayado; «rey» no lo está. Si el subrayado anula, el secretario tachó «mi señor» y no «rey» (inferido).
+- **Seis valores de la tabla.** Dos mejoran el parecido con la copia en claro y entran en la tabla v6: 17 = d y 85 = agora (0,874). Otros cuatro solo salen en la carta 1, o bajan un poco el parecido (`xul`), y entran en la edición v6b porque encajan en ella (inferido): G = s («avisos», «tres cosas», «reinos»), gol = ministro («al Conde, que es ministro tan principal»), i = cho («el dicho Carles Roca», «dichos reinos») y xul = gu («ninguno»).
+- **La carta 1 se lee ahora en 19 de sus 21 renglones**, uno de ellos solo en parte. El 95 % de las letras leídas está en la salida literal de la tabla (antes, el 92 %). Copiados otra vez, el «11» de r10 resulta ser un 15 («se haga»), y v01 se transcribe de otro modo; «pa» y «con» siguen sin valor.
+- **No cambia lo que dicen las cartas.** La lectura comentada pasa a la versión 4.
 
 ### La carta de la imagen 16 trata del príncipe de Condé; la lectura pasa a la tabla v5 · 27 de diciembre de 2026
 
@@ -194,13 +208,14 @@ La tabla completa, con el origen de cada valor, está en [`resultados/tabla_1610
 | — | Cotejo con la copia del f. 296 (sin sellar) | Coincide | 0,673 de las letras; mejor barajada 0,253 | — |
 | — | ¿Lee la tabla v4, sin cambios, la carta del 21-II-1610 (Mss/8695, img. 16)? Sin sellar | Sí | cobertura 0,885; nota −2,217 frente a −2,331 de la mejor barajada | — |
 | — | Edición v5: v4 más la clave publicada (Garvía García 2026; Cyphersolver `anover1610`). No es prueba | Mejor parecido | copia del f. 296 0,818 → 0,844; claro de las imágenes 43-44 0,859 → 0,899 | — |
+| — | Edición v6: renglón r06b de la carta 2 y dos valores que propuso Cyphersolver (17 = d, 85 = agora). No es prueba | Mejor parecido | copia del f. 296 0,848 → 0,874 | — |
 
 Detalle, predicciones selladas y límites en [`resultados/prueba1_resultado.md`](resultados/prueba1_resultado.md) y [`resultados/prueba2_resultado.md`](resultados/prueba2_resultado.md). Huellas de las predicciones, en [`resultados/PREDICCIONES_SELLADAS.tsv`](resultados/PREDICCIONES_SELLADAS.tsv).
 
 ## Límites
 
 - **Un solo lector.** La transcripción de las tres cartas y de la copia la hizo un modelo de Claude. La carta 2 se copió después del sellado, pero quien la copió ya conocía la tabla.
-- **La carta 1 es edición.** Las tablas v3 y v4 se sacaron con la carta 2 y su copia, y ya no queda texto apartado. Lo leído casa letra a letra con la salida de la tabla v5 en el 92 % (con la v4, el 89 %).
+- **La carta 1 es edición.** Las tablas v3 y v4 se sacaron con la carta 2 y su copia, y ya no queda texto apartado. Lo leído casa letra a letra con la salida de la tabla v6b en el 95 % (con la v5, el 92 %). Cuatro valores de la v6b (G, gol, i, xul) entran solo porque encajan en ella.
 - **La copia en claro** tiene palabras cortadas en el borde, que no se han adivinado.
 - **Búsqueda de lecturas anteriores.** La clave ya estaba publicada (Garvía García 2026; Cyphersolver `anover1610`), y las cartas del Mss/8695 de las imágenes 16 y 42-43 ya estaban transcritas por Brice Dudout. No hemos encontrado ninguna lectura anterior de las dos cartas del Mss/775. Al principio se pasó por alto porque buscamos por la signatura de Milán y no por la cifra.
 
@@ -221,6 +236,9 @@ python3 -I analisis/cotejo_lectura_1610_v2.py .
 python3 -I analisis/comprobar_v4_carta16.py .
 python3 -I analisis/edicion_1610_v5.py .
 python3 -I analisis/cotejo_lectura_1610_v3.py .
+python3 -I analisis/edicion_1610_v6.py .
+python3 -I analisis/edicion_1610_v6b.py .
+python3 -I analisis/cotejo_lectura_1610_v4.py .
 ```
 
 ## Licencia y créditos

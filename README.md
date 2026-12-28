@@ -5,16 +5,16 @@
 **Part of the series [Letters in cipher, 1524-1687](https://github.com/coforfe/cartas-cifradas).** It lists every letter in historical order, with [the background and people of this one](https://github.com/coforfe/cartas-cifradas#carta-1610).
 
 > **Status:**
-> - **The cipher had already been published**, though we only learnt it on 27 December: it is Philip III's cipher of 1610, rebuilt by [Alberto Garvía García (Zenodo, 2026)](https://doi.org/10.5281/zenodo.24174363) and held in [Cyphersolver, `anover1610`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610). Our table was rebuilt separately, agrees with it on the main values and passed two tests with sealed predictions. Edition v5 joins the two.
+> - **The cipher had already been published**, though we only learnt it on 27 December: it is Philip III's cipher of 1610, rebuilt by [Alberto Garvía García (Zenodo, 2026)](https://doi.org/10.5281/zenodo.24174363) and held in [Cyphersolver, `anover1610`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610). Our table was rebuilt separately, agrees with it on the main values and passed two tests with sealed predictions. Edition v6b joins the two and takes in the checks Cyphersolver proposed.
 > - **Letter 2:** read. It is the king's letter to Carlos Roca, and its period clear copy confirms the reading.
-> - **Letter 1:** read in part, 18 of its 21 cipher lines. It has no clear copy, and we have found no earlier reading.
+> - **Letter 1:** read in part, 19 of its 21 cipher lines (one only in part). It has no clear copy, and we have found no earlier reading.
 > - **Still needed:** a review by an expert.
 
 **Go to:** [Context and people](#historical-context-and-people) · [What the letters say](#what-the-letters-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-tests-in-order) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Summary
 
-*Last updated: 27 December 2026.*
+*Last updated: 28 December 2026.*
 
 In April 1610 the court of Philip III, at Valladolid, prepared two cipher letters about one **Carlos Roca**. They were for the government of Milan, where the Count of Fuentes was in charge. They are kept in the Biblioteca Nacional de España, Mss/775, ff. 294r-v and 298r-v, together with a clear copy of the second (f. 296r-v).
 
@@ -35,7 +35,7 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 ### What we do not know
 
 - **Who Carlos Roca was**, and why he might fear the Inquisition or being handed over to France.
-- **Three lines of letter 1** and a few groups that occur only once.
+- **Two lines of letter 1 and part of another**, and a few groups that occur only once.
 - **How many errors the transcription has.** A single reader, a Claude model, made it.
 
 <!-- contexto -->
@@ -115,7 +115,7 @@ Full annotated reading: [in English](lectura_carta_milan_1610.en.md) · [en espa
 | m·l | the vowel | mel e, mol o |
 
 - **Three-digit numbers and some letter groups** for words: 230 = Su Magestad, 221 = servicio, 255 = vuestra, 156 = Francia, 155 = Flandes; bus = carta, pan = rey, par = razón, pla = remedio, per = rebeldes, dar = cuidado.
-- **Single signs:** R and S = que, V = de, B = me, C = mi, A = ma.
+- **Single signs:** R and S = que, V = de, B = me, C = mi, A = ma, G = s. Underlining seems to cancel a sign (inferred).
 
 **The most frequent groups in the three letters** (table v3):
 
@@ -128,10 +128,24 @@ Full annotated reading: [in English](lectura_carta_milan_1610.en.md) · [en espa
 | fel | le | Je | se | cle | te |
 | 230 | Su Magestad | 221 | servicio | 255 | vuestra |
 
-The full table, with the source of each value, is in [`resultados/tabla_1610_v5.tsv`](resultados/tabla_1610_v5.tsv) (v5: v4 plus the published key; v4 stays in [`tabla_1610_v4.tsv`](resultados/tabla_1610_v4.tsv)). v4 corrects two values of v3 using both clear copies: 60 = po ("poner", "podrá") and yi = persona ("vuestra persona"). A few groups that occur only once have two words run together there (`220`, `xul`, `lo`, `glis`). These are leftovers of the automatic match, not readings.
+The full table, with the source of each value, is in [`resultados/tabla_1610_v6b.tsv`](resultados/tabla_1610_v6b.tsv) (v6b: v5 plus six values Cyphersolver proposed; v5, v4 plus the published key, stays in [`tabla_1610_v5.tsv`](resultados/tabla_1610_v5.tsv)). v4 corrects two values of v3 using both clear copies: 60 = po ("poner", "podrá") and yi = persona ("vuestra persona"). A few groups that occur only once have two words run together there (`220`, `lo`, `glis`). These are leftovers of the automatic match, not readings.
 <!-- /clave -->
 
 ## Recent changes and conclusions
+
+### A missing line and six values proposed by Cyphersolver · 28 December 2026
+
+![Five lines of numbers and syllables of letter 2, f. 298r. The third, "30 33 clo 20 26 R 54 38 O R 254 … 29 73 54 48 … 73", was missing from our copy; in the fourth, "C" and "220" are underlined and "pan" is not](docs/img/carta2_renglon_r06b.jpg)
+
+*Letter 2, f. 298r. The third line, "30 33 clo 20 26 R 54 38…", was missing from our transcription: it says "esto al que de […] vuestros predecesores" (in this to that which your forebears…). In the fourth, "C" and "220" ("mi señor", my lord) are underlined and "pan" ("rey", king) is not. Photo: Biblioteca Nacional de España, Mss/775, image 301, CC BY 4.0; cropped.*
+
+Cyphersolver (Daniel Bourdeau, [notice 4479](https://github.com/dbourdeau/cyphersolver/issues/4479)) proposed checking several things on the images. We have done so:
+
+- **A line of letter 2 was missing** (checked). Between our r06 and r07 there is another, which the first copy skipped: "esto al que de […] vuestros predecesores", as in the clear copy. With it, the match with that copy rises from 0.848 to 0.867.
+- **Underlines** (checked). At "to the Emperor my lord", the cipher says "al rey mi señor emperador mi señor", with "mi señor" underlined; "rey" is not. If underlining cancels, the secretary struck out "mi señor" but not "rey" (inferred).
+- **Six values of the table.** Two improve the match with the clear copy and enter table v6: 17 = d and 85 = agora (0.874). The other four occur only in letter 1, or lower the match slightly (`xul`), and enter edition v6b because they fit that letter (inferred): G = s ("avisos", "tres cosas", "reinos"), gol = ministro ("al Conde, que es ministro tan principal"), i = cho ("el dicho Carles Roca", "dichos reinos") and xul = gu ("ninguno").
+- **Letter 1 now reads in 19 of its 21 lines**, one of them only in part. 95% of the letters read are in the literal output of the table (before, 92%). Copied again, the "11" in r10 turns out to be a 15 ("se haga"), and v01 is transcribed differently; "pa" and "con" still have no value.
+- **What the letters say does not change.** The annotated reading moves to version 4.
 
 ### The letter on image 16 is about the Prince of Condé; the reading moves to table v5 · 27 December 2026
 
@@ -194,13 +208,14 @@ The full table, with the source of each value, is in [`resultados/tabla_1610_v5.
 | — | Check against the copy on f. 296 (not sealed) | Matches | 0.673 of the letters; best shuffled 0.253 | — |
 | — | Does table v4, unchanged, read the letter of 21-II-1610 (Mss/8695, img. 16)? Not sealed | Yes | coverage 0.885; score −2.217 against −2.331 for the best shuffled | — |
 | — | Edition v5: v4 plus the published key (Garvía García 2026; Cyphersolver `anover1610`). Not a test | Better match | f. 296 copy 0.818 → 0.844; clear of images 43-44 0.859 → 0.899 | — |
+| — | Edition v6: line r06b of letter 2 and two values Cyphersolver proposed (17 = d, 85 = agora). Not a test | Better match | f. 296 copy 0.848 → 0.874 | — |
 
 Details, sealed predictions and limits in [`resultados/prueba1_resultado.md`](resultados/prueba1_resultado.md) and [`resultados/prueba2_resultado.md`](resultados/prueba2_resultado.md) (in Spanish). The hashes of the predictions are in [`resultados/PREDICCIONES_SELLADAS.tsv`](resultados/PREDICCIONES_SELLADAS.tsv).
 
 ## Limits
 
 - **A single reader.** A Claude model transcribed the three letters and the copy. Letter 2 was copied after sealing, but the copyist already knew the table.
-- **Letter 1 is editing.** Tables v3 and v4 were built with letter 2 and its copy, so no held-out text is left. The reading matches the output of table v5 letter by letter for 92% (with v4, 89%).
+- **Letter 1 is editing.** Tables v3 and v4 were built with letter 2 and its copy, so no held-out text is left. The reading matches the output of table v6b letter by letter for 95% (with v5, 92%). Four values of v6b (G, gol, i, xul) enter only because they fit it.
 - **The clear copy** has words cut at the edge, which have not been guessed.
 - **Search for earlier readings.** The key had already been published (Garvía García 2026; Cyphersolver `anover1610`), and the letters of Mss/8695 on images 16 and 42-43 had been transcribed by Brice Dudout. We have found no earlier reading of the two letters of Mss/775. It was missed at first because we searched by the Milan shelfmark, not by the cipher.
 
@@ -221,6 +236,9 @@ python3 -I analisis/cotejo_lectura_1610_v2.py .
 python3 -I analisis/comprobar_v4_carta16.py .
 python3 -I analisis/edicion_1610_v5.py .
 python3 -I analisis/cotejo_lectura_1610_v3.py .
+python3 -I analisis/edicion_1610_v6.py .
+python3 -I analisis/edicion_1610_v6b.py .
+python3 -I analisis/cotejo_lectura_1610_v4.py .
 ```
 
 ## Licence and credits
