@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1524-1687](https://github.com/coforfe/cartas-cifradas).** It lists every letter in historical order, with [the background and people of this one](https://github.com/coforfe/cartas-cifradas#carta-1610).
+**Part of the series [Letters in cipher, 1524-1690](https://github.com/coforfe/cartas-cifradas).** It lists every letter in historical order, with [the background and people of this one](https://github.com/coforfe/cartas-cifradas#carta-1610).
 
 > **Status:**
 > - **The cipher had already been published**, though we only learnt it on 27 December: it is Philip III's cipher of 1610, rebuilt by [Alberto Garvía García (Zenodo, 2026)](https://doi.org/10.5281/zenodo.24174363) and held in [Cyphersolver, `anover1610`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610). Our table was rebuilt separately, agrees with it on the main values and passed two tests with sealed predictions. Edition v6b joins the two and takes in the checks Cyphersolver proposed.
