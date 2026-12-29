@@ -1,0 +1,47 @@
+# Copia en claro de la carta de Felipe III a Carlos Roca y nota de Andrés de Prada. BNE Mss/775, f. 296r-v (imágenes 299-300). Mano de la copia.
+# Versión 2 (2026-12-29) = la v1 con siete sitios corregidos tras una segunda transcripción independiente (claro_mss775_f296_lectorB.txt) y otra mirada a las fotos.
+# La v1 no se borra: es la de las medidas selladas. Aquí la cifra se ha usado para decidir en tres dudas, así que la v2 no sirve para probar una clave.
+# Ortografía del original; abreviaturas desarrolladas entre < >; ? = dudoso; [...] = cortado en el borde. Cambios:
+# - f. 296r, r5: se lee «cuya». La cifra no trae esa palabra.
+# - r9: «deçis», en una palabra; la cifra, 54 38 O. El lector B lee «esso»; la cifra dice «esto».
+# - r11: «sere»; la cifra, je 73.
+# - r12: «aduirtais»; la cifra, a-d-u-i-r-ta-is.
+# - f. 296v, v9: «çediesse correria». El final de v8, cortado, es «si su»: la cifra dice «si sucediese correría». El lector B vio la «ç» y no reconoció «correria».
+# - v10: «fr.ª»; la cifra, 156 = Francia. «V. S.ª» no es seguro: la cifra trae 259 = Vuestra Excelencia.
+# - v12: «q.do» y el comienzo de una s.
+# f. 296r
+La copia de la carta de Su Mag<esta>d p<ar>a Car<los>
+Roca
+Carlos Roca he recivido v<uest>ra carta de
+los 30 de En<er>o proximo passado
+en cuya creençia me ha referido la
+p<erson>a q<ue> aqui embiastes todo lo q<ue> traia
+a cargo y agradezcoos mucho el zelo
+q<ue> mostrais a mi servi<ci>o correspondiendo
+en esto al q<ue> deçis q<ue> v<uest>ros predecessores
+hizieron al Emp<erad>or mi S<eñ>or q<ue> aya gloria
+y sere servido q<ue> acudais al Conde de
+Fuentes y le advirtais y comuniqueis
+con el todo lo q<ue> aqui se me ha repre-
+sentado de v<uest>ra parte y lo demas q<ue>
+tuvieredes por dezir q<ue> yo le he ordenado
+q<ue> os oya muy gratam<en>te y os honrre
+como lo mereçe v<uest>ra p<erson>a y trate y
+asiente con vos todo lo q<ue> se huv<ier>e de
+hazer y lo q<ue> toca a la recompensa
+como mas particularm<en>te lo entendereis del
+# f. 296v
+y podeis estar muy çierto de q<ue> te[rne]
+con vos la q<uen>ta q<ue> es razon y
+conforme el servi<ci>o q<ue> me hizie[re]
+des sera la merçed q<ue> os mandare
+hazer
+El original desta carta firmada de S. M[ag<esta>d]
+queda aca y no se le embio agora a[...]
+por el riesgo de q<ue> la cogan y el q<ue> d[...]
+cediesse correria Carlos Roca alla nd[...]
+agora en fr<anci>a y assi le podra V<uest>ra S<eñori>a
+asegurar q<ue> esta es la causa de no em-
+biarla agora asta otra ocassion q<uan>do s[...]
+sepa q<ue> ha llegado ay
+Andres de Prada

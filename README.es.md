@@ -5,8 +5,8 @@
 **Parte de la serie [Cartas en clave, 1523-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1610).
 
 > **Estado:**
-> - **La cifra ya estaba publicada**, aunque no lo supimos hasta el 27 de diciembre: es la de Felipe III de 1610 que reconstruyó [Alberto Garvía García (Zenodo, 2026)](https://doi.org/10.5281/zenodo.24174363) y que recoge [Cyphersolver, `anover1610`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610). Nuestra tabla se reconstruyó aparte, coincide con la suya en lo principal y pasó dos pruebas con predicción sellada. La edición v7 junta las dos y recoge las comprobaciones que propuso Cyphersolver.
-> - **Carta 2:** leída. Es la carta del rey a Carlos Roca, y su copia en claro de la época confirma la lectura.
+> - **La cifra ya estaba publicada**, aunque no lo supimos hasta el 27 de diciembre: es la de Felipe III de 1610 que reconstruyó [Alberto Garvía García (Zenodo, 2026)](https://doi.org/10.5281/zenodo.24174363) y que recoge [Cyphersolver, `anover1610`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610). Nuestra tabla se reconstruyó aparte, coincide con la suya en lo principal y pasó dos pruebas con predicción sellada. La edición v8 junta las dos y recoge las comprobaciones que propuso Cyphersolver.
+> - **Carta 2:** leída entera, salvo lo que corta el borde, sobre dos copias independientes. Es la carta del rey a Carlos Roca, y su copia en claro de la época confirma la lectura.
 > - **Carta 1:** leída casi entera, 142 de sus 149 palabras en cifra (edición), sobre dos copias independientes. No tiene copia en claro, y no hemos encontrado ninguna lectura anterior.
 > - **Falta** que lo revise una persona experta.
 
@@ -34,18 +34,20 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 
 - **La carta 1 es la respuesta al enviado de Roca**, punto por punto (inferido). Una segunda copia, hecha a ciegas por otro lector, corrigió uno de cada diez signos de la primera, y con ella se lee casi entera.
 
+- **Carlos Roca estaba en Francia** en abril de 1610 (comprobado). Lo dicen la cifra (`156`) y la copia en claro («fr.ª»). Por eso no le mandan el original firmado: si lo cogían, el riesgo lo corría él.
+
 ### Lo que no sabemos
 
 - **Quién era Carlos Roca**, y por qué podía temer a la Inquisición o que lo entregaran a Francia.
 - **Cuatro palabras de la carta 1**, y tres más que son dudosas.
-- **Cuánto falla la transcripción de la carta 2.** La hizo un solo lector, un modelo de Claude, el mismo que en la carta 1 falló en uno de cada diez signos.
+- **Cuánto fallan las transcripciones.** Las dos cartas tienen ya dos copias independientes, pero todos los lectores son modelos Claude.
 
 <!-- contexto -->
 ## Contexto histórico y personajes
 
 **Por qué se escribió.** En la primavera de 1610 Enrique IV de Francia preparaba la guerra, y en abril firmó con el duque de Saboya el tratado de Bruzolo, contra el Milanesado español. Enrique IV fue asesinado el 14 de mayo, y el tratado quedó en nada.
 
-**Qué preocupaba.** Las cartas no dicen qué ofrecía Carlos Roca. Por lo que se le promete, temía que lo entregaran al rey de Francia y que la Inquisición le pidiera cuentas (inferido). El original firmado se quedó en la Corte, por miedo a que lo interceptaran.
+**Qué preocupaba.** Las cartas no dicen qué ofrecía Carlos Roca, que estaba entonces en Francia. Por lo que se le promete, temía que lo entregaran al rey de Francia y que la Inquisición le pidiera cuentas (inferido). El original firmado se quedó en la Corte: si lo cogían, el riesgo lo correría él.
 
 **Quién es quién**
 
@@ -81,11 +83,11 @@ Lectura comentada completa: [en español](lectura_carta_milan_1610.md) · [in En
 - El rey ha recibido la carta de Roca de 30 de enero, y la persona que envió le ha contado lo que traía a cargo.
 - Le agradece el celo en su servicio, el mismo que mostraron sus antepasados con el Emperador.
 - Le manda acudir al conde de Fuentes y contarle todo. Fuentes lo oirá, lo honrará y tratará con él lo que haya que hacer, también la recompensa.
-- Al pie, una nota de Andrés de Prada: el original firmado se queda en la Corte, por el riesgo de que lo intercepten.
+- Al pie, una nota de Andrés de Prada: el original firmado se queda en la Corte, por el riesgo de que lo cojan y por el que correría Roca, «hallándose ahora en Francia».
 
-> «Carlos Roca, he recibido vuestra carta de 30 de enero próximo pasado […] y he sido servido que acudáis al conde de Fuentes y le aviséis y comuniquéis con él todo lo que aquí se me ha representado de vuestra parte […] y conforme al servicio que me hiciereis será la merced que os mandaré hacer.»
+> «Carlos Roca, he recibido vuestra carta de 30 de enero próximo pasado […] y seré servido que acudáis al conde de Fuentes y le advirtáis y comuniquéis con él todo lo que aquí se me ha representado de vuestra parte […] y conforme al servicio que me hiciereis será la merced que os mandaré hacer.»
 
-*In English.* The king thanks Carlos Roca for his zeal and tells him to go to the Count of Fuentes in Milan and tell him everything. Fuentes will hear him, honour him and settle his reward. Andrés de Prada adds that the signed original stays at court, for fear that it might be seized.
+*In English.* The king thanks Carlos Roca for his zeal and tells him to go to the Count of Fuentes in Milan and tell him everything. Fuentes will hear him, honour him and settle his reward. Andrés de Prada adds that the signed original stays at court: it might be seized, and that would put Roca, who is now in France, in danger.
 
 ### Carta 1 · lo que el rey manda responder al enviado de Carlos Roca
 
@@ -120,7 +122,7 @@ Lectura comentada completa: [en español](lectura_carta_milan_1610.md) · [in En
 
 - **Números de tres cifras y algunos grupos de letras** para palabras: 230 = Su Magestad, 221 = servicio, 255 = vuestra, 156 = Francia, 155 = Flandes; bus = carta, pan = rey, par = razón, pla = remedio, per = rebeldes, dar = cuidado.
 - **Signos sueltos:** R y S = que, V = de, B = me, C = mi, A = ma, G = s.
-- **Las marcas** (regla publicada por Brice Dudout en Cyphersolver el 23 de diciembre de 2026): un rasgo encima del signo, o un subrayado, lo anulan; dos puntos encima lo doblan (`15:` = aa, `32:` = rr, `68:` = nn). `S:`, con los dos puntos al lado, es «qui».
+- **Las marcas** (regla publicada por Brice Dudout en Cyphersolver el 23 de diciembre de 2026): un rasgo encima del signo, o un subrayado, lo anulan; dos puntos encima lo doblan (`15:` = aa, `32:` = rr, `68:` = nn). `S:`, con los dos puntos al lado, es «qui». El punto de la i, aunque sea grande o en forma de acento, no es una de estas marcas (visto en `yi` y `mil`, carta 2).
 
 **Los grupos más frecuentes en las tres cartas** (tabla v3):
 
@@ -133,10 +135,26 @@ Lectura comentada completa: [en español](lectura_carta_milan_1610.md) · [in En
 | fel | le | Je | se | cle | te |
 | 230 | Su Magestad | 221 | servicio | 255 | vuestra |
 
-La tabla completa, con el origen de cada valor, está en [`resultados/tabla_1610_v7.tsv`](resultados/tabla_1610_v7.tsv) (v7: la v6b más once valores, casi todos de la clave publicada; las anteriores siguen en sus archivos). La v7 retira un error nuestro: 60 no vale «po», sino «o», como en la clave publicada; donde leímos 60 pone `bo`. Algunos grupos que salen una sola vez tienen allí dos palabras pegadas (`220`, `glis`). Son restos del cotejo automático, no lecturas.
+La tabla completa, con el origen de cada valor, está en [`resultados/tabla_1610_v8.tsv`](resultados/tabla_1610_v8.tsv) (v8: la v7 más seis valores; las anteriores siguen en sus archivos). Los seis son 99 = assí, de la clave publicada, `d` = mo, que ya daba Cyphersolver, y cuatro que salen de la carta 2 y su copia: `fun` = merced, `ho` = ocasión, `po` = cuando y `lt` = trate. Estos cuatro están en un solo sitio cada uno (inferido). La v7 retiró un error nuestro: 60 no vale «po», sino «o», como en la clave publicada; donde leímos 60 pone `bo`. Algunos grupos que salen una sola vez tienen allí dos palabras pegadas (`220`, `glis`). Son restos del cotejo automático, no lecturas.
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
+
+### La carta 2, copiada otra vez a ciegas: Carlos Roca estaba en Francia · 29 de diciembre de 2026
+
+![Arriba, dos renglones de cifra de la carta 2, f. 298v: «ji ju 48 56 35 je 51 73 74 15 47 32 fol 33 76 47» y «28 57 je 85 35 28 156 37 99 fel bo 17 72 259»; abajo, el mismo pasaje en la copia en claro del f. 296v: «cediesse correria Carlos Roca, alla nd…» y «agora en fr.ª y assi le podra…»](docs/img/carta2_correria_francia.jpg)
+
+*Carta 2. Arriba, la cifra (f. 298v): «si sucediese correría Carlos Roca», «[hallá]ndose agora en **Francia** [`156`], y assí le podrá Vuestra Excelencia». Abajo, lo mismo en la copia en claro (f. 296v): «cediesse correria Carlos Roca…», «agora en **fr.ª**». Foto: Biblioteca Nacional de España, Mss/775, imágenes 302 y 300, CC BY 4.0; recortada y montada.*
+
+Otro lector ha copiado la carta 2 sin ver nuestra copia, la clave ni la lectura. También hemos hecho una segunda copia del texto en claro.
+
+- **La primera copia era buena** (comprobado). Coinciden 487 de 514 signos (95 %), más que en la carta 1 (89 %). Un tercero juzgó 27 dudas sin saber de quién era cada opción: 25 para la copia nueva, y 12 de 12 controles acertados.
+- **La predicción sellada queda en duda.** Con la clave publicada, la copia de consenso tenía que parecerse a la copia en claro en 0,8346 o más. Da **0,8300**. No baja de 0,8222, que la habría refutado, pero tampoco llega.
+- **Por qué no llega** (inferido, visto después). Los signos corregidos mejoran la medida. La bajan seis marcas que tomamos por rasgos de anular y no lo son. En `yi` (dos veces) y `mil`, por ejemplo, es el punto de la i. Sin esas seis da 0,8441, pero eso ya no cuenta como prueba.
+- **Cambia el final de la carta** (comprobado en la cifra y en la copia). Habíamos leído «se diese con ella a Carlos Roca, hallándose ahora en Italia». Dice que, si la cogiesen, el riesgo lo «correría Carlos Roca, hallándose ahora en **Francia**». Cyphersolver ya había leído «sucediese correría» en la cifra. Lo nuevo es «Francia»: en la foto pone `156`, y nosotros habíamos copiado `136`.
+- **Otros errores nuestros en la copia en claro.** Pone «seré servido», no «he sido»; «le advirtáis», no «le aviséis»; «en cuya creencia», «al que decís» y «otra ocasión, cuando sepa». La lectura de Cyphersolver, hecha sobre la cifra, ya traía «seré servido», «le advirtáis» y «al que decís».
+- **La carta se lee seguida.** De 514 signos quedan dos sin valor, cortados por el borde. Cuatro valores se apoyan solo en la copia en claro, en un sitio cada uno: entre ellos `fun` = merced.
+- **Límite.** Todos los lectores son modelos Claude y pueden compartir errores. La lectura comentada pasa a la versión 6.
 
 ### Una segunda copia a ciegas: la carta 1 se lee casi entera · 29 de diciembre de 2026
 
@@ -233,12 +251,16 @@ Cyphersolver (Daniel Bourdeau, [aviso 4479](https://github.com/dbourdeau/cyphers
 | — | Segunda copia de la carta 1, a ciegas. No es prueba | Corrige la primera | 291 de 328 signos iguales; 27 de 30 desacuerdos, para la nueva; controles 12 de 12 | — |
 | — | ¿Mejora la carta 1 con la copia de consenso y la clave publicada sin cambiar? Sin sellar | Sí, por palabras | por palabras, −2,751 → −2,439 (mejor barajada −2,949); por tríos de letras, −2,172 → −2,169 | — |
 | — | Edición v7: once valores y la regla de las marcas. No es prueba | Mejor parecido | copia del f. 296 0,874 → 0,882 | — |
+| — | Segunda copia de la carta 2, a ciegas. No es prueba | Confirma casi toda la primera | 487 de 514 signos iguales; 25 de 27 dudas, para la nueva; controles 12 de 12 | — |
+| L2 | ¿Se parece la carta 2, con la copia de consenso y la clave publicada sin cambiar, a su copia en claro al menos tanto como antes? | **Dudosa** | 0,8300 (copias anteriores: 0,8015, 0,8222 y 0,8346); la copia nueva sola, 0,8277 | cumple ≥ 0,8346; refutada < 0,8222 |
+| — | Edición v8: seis valores, seis marcas que no anulan y copia en claro corregida. No es prueba | Mejor parecido | copia del f. 296: 0,882 → 0,905; con la copia en claro corregida, 0,932 | — |
 
 Detalle, predicciones selladas y límites en [`resultados/prueba1_resultado.md`](resultados/prueba1_resultado.md) y [`resultados/prueba2_resultado.md`](resultados/prueba2_resultado.md). Huellas de las predicciones, en [`resultados/PREDICCIONES_SELLADAS.tsv`](resultados/PREDICCIONES_SELLADAS.tsv).
 
 ## Límites
 
-- **Lectores.** La carta 1 tiene dos copias independientes, pero todos los lectores son modelos Claude y pueden compartir errores. La carta 2, las del Mss/8695 y la copia en claro siguen con un solo lector. La carta 2 se copió después del sellado, pero quien la copió ya conocía la tabla.
+- **Lectores.** Las dos cartas y la copia en claro tienen dos copias independientes, pero todos los lectores son modelos Claude y pueden compartir errores. Las cartas del Mss/8695 siguen con un solo lector.
+- **La carta 2 no puede probar ya ninguna clave nuestra.** Las tablas v3 a v8 se ajustaron con ella, y la copia en claro corregida usó la cifra para resolver tres dudas.
 - **La carta 1 es edición.** Las tablas v3 y v4 se sacaron con la carta 2 y su copia, y ya no queda texto apartado. Lo leído casa letra a letra con la salida de la tabla v7 en el 99 % (con la v6b, el 95 %). Algunos valores (G, gol, i, xul, hilp, gli) entran sobre todo porque encajan en ella.
 - **La copia en claro** tiene palabras cortadas en el borde, que no se han adivinado.
 - **Búsqueda de lecturas anteriores.** La clave ya estaba publicada (Garvía García 2026; Cyphersolver `anover1610`), y las cartas del Mss/8695 de las imágenes 16 y 42-43 ya estaban transcritas por Brice Dudout. No hemos encontrado ninguna lectura anterior de las dos cartas del Mss/775. Al principio se pasó por alto porque buscamos por la signatura de Milán y no por la cifra.
@@ -268,6 +290,10 @@ python3 -I analisis/consenso_carta1.py .
 python3 -I analisis/medir_copias_carta1.py .
 python3 -I analisis/edicion_1610_v7.py .
 python3 -I analisis/cotejo_lectura_1610_v5.py .
+python3 -I analisis/comparar_lectores_carta2.py .
+python3 -I analisis/consenso_carta2.py .
+python3 -I analisis/medir_copias_carta2.py . despues
+python3 -I analisis/edicion_1610_v8.py .
 ```
 
 ## Licencia y créditos

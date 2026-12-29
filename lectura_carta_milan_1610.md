@@ -3,8 +3,10 @@
 Biblioteca Nacional de España, Mss/775, ff. 294r-v y 298r-v (cifra) y f. 296r-v (copia en claro). Con ellas se ha usado la carta
 de las imágenes 42-43 del Mss/8695, del mismo año y con la misma cifra. Fotos: BNE, dominio público, CC BY 4.0.
 
-Versión 5, 29 de diciembre de 2026 (la v1 leía 17 renglones de la carta 1; la v2, con la tabla v4, 18; la v3 usa la tabla v5, que suma la clave publicada; la v4 recoge las comprobaciones que propuso Cyphersolver y lee 19; la v5 parte de una segunda copia independiente de la carta 1 y la lee casi entera). La transcripción, la tabla y la lectura las ha hecho un modelo de IA (Claude, de Anthropic),
+Versión 6, 29 de diciembre de 2026 (la v1 leía 17 renglones de la carta 1; la v2, con la tabla v4, 18; la v3 usa la tabla v5, que suma la clave publicada; la v4 recoge las comprobaciones que propuso Cyphersolver y lee 19; la v5 parte de una segunda copia independiente de la carta 1 y la lee casi entera; la v6 hace lo mismo con la carta 2 y con su copia en claro). La transcripción, la tabla y la lectura las ha hecho un modelo de IA (Claude, de Anthropic),
 dirigido por el autor del proyecto. **Ninguna persona experta las ha revisado todavía.**
+
+> **Versión 6 (29 de diciembre de 2026).** Otro lector ha copiado a ciegas la carta 2, y otro su copia en claro. La primera copia de la cifra era buena: coinciden 487 de 514 signos. En la copia en claro nos habíamos equivocado en siete sitios. El más importante está al final: Carlos Roca no estaba en Italia, sino en **Francia**, y era él quien corría el riesgo si cogían la carta. Cyphersolver ya había leído en la cifra «sucediese correría», «seré servido» y «le advirtáis». La lectura de la carta 1 no cambia.
 
 > **Versión 5 (29 de diciembre de 2026).** Daniel Bourdeau pidió en Cyphersolver una segunda copia de la carta 1, hecha por otro lector. La hemos hecho a ciegas. Nuestra primera copia fallaba en uno de cada diez signos. Con la copia corregida se leen 142 de sus 149 palabras en cifra. Se aplica también la regla de las marcas que publicó Brice Dudout: los signos con un rasgo encima o subrayados no cuentan. Se corrige lo que decíamos del «rey» de la carta 2, que sí está anulado.
 
@@ -17,7 +19,7 @@ dirigido por el autor del proyecto. **Ninguna persona experta las ha revisado to
 - **La carta 2** (f. 298r-v) es la carta de Felipe III a **Carlos Roca**, escrita en Valladolid el 10 de abril de 1610 y puesta en
   cifra. La sigue una nota de **Andrés de Prada**, también en cifra. El f. 296r-v guarda una copia en claro de las dos. **Leída
   (comprobado):** la tabla v2, sellada antes de copiar esa hoja, reproduce el 67 % de sus letras. La mejor de 200 tablas barajadas
-  llega al 25 %.
+  llega al 25 %. Desde la versión 6 se lee seguida, salvo lo que corta el borde.
 - **La carta 1** (f. 294r-v) trata del mismo asunto y no tiene copia en claro. **Leída casi entera (edición):** 142 de sus 149 palabras en
   cifra; 3 son dudosas y 4 no se leen. Es lo que el rey manda responder al enviado de Carlos Roca: que acuda al conde de Fuentes y le cuente
   todo; que el rey lo protege y no lo entregará aunque lo pida el rey de Francia; que la Inquisición no pregunta por lo hecho fuera; y que se le
@@ -49,6 +51,10 @@ dirigido por el autor del proyecto. **Ninguna persona experta las ha revisado to
 | Medida de las copias | La clave publicada, sin cambiarla, sobre cada copia; nota por palabras | −2,751 → −2,439; mejor barajada, −2,949 | comprobado |
 | Tabla v7 | v6b + once valores, casi todos de la clave publicada, y la regla de las marcas | copia del f. 296: 0,874 → 0,882 | edición |
 | Lectura de la carta 1 (v5) | Lectura sobre la copia de consenso y la tabla v7 | 142 de 149 palabras; 99 % de las letras leídas casan | edición |
+| Segunda copia de la carta 2 | Otro lector, a ciegas; un tercero juzga las dudas y un cuarto, las marcas | 487 de 514 signos iguales; 25 de 27 dudas, para la copia nueva | comprobado |
+| Predicción L2 | La clave publicada, sin cambiarla, sobre la copia de consenso; sellada antes de la segunda lectura: 0,8346 o más | **0,8300: dudosa** (la refutaba menos de 0,8222) | comprobado |
+| Segunda copia del texto en claro | Otro lector, sin ver la primera ni la cifra | siete sitios corregidos | comprobado |
+| Tabla v8 | v7 + seis valores; seis marcas que no anulan | copia del f. 296: 0,882 → 0,905; con la copia en claro corregida, 0,932 | edición |
 
 La tabla v3 se sacó con la carta 2 y su copia: ya no hay texto apartado con el que comprobarla. La lectura de la carta 1 es, por tanto,
 edición. Su respaldo son las pruebas 1 y 2, hechas con las tablas anteriores.
@@ -72,35 +78,49 @@ edición. Su respaldo son las pruebas 1 y 2, hechas con las tablas anteriores.
 - **Las marcas.** La regla la publicó Brice Dudout en Cyphersolver el 23 de diciembre de 2026 (`anover1610`, `contributor_dudout_bne8695`), con
   cartas del rey que tienen copia en claro. **Un rasgo encima o un subrayado anulan el signo. Dos puntos encima lo doblan** (`15:` = aa, `32:` = rr,
   `68:` = nn). `S:`, con los dos puntos al lado, es «qui». Aquí se cumple en la carta 2: al aplicarla, el parecido con su copia sube de 0,875
-  a 0,882 (comprobado).
-- Tabla completa, con el origen de cada valor: `resultados/tabla_1610_v7.tsv` (las anteriores siguen en sus archivos). Algunos grupos que salen una sola vez tienen en ella
+  a 0,882 (comprobado con la transcripción v3).
+  **Qué no es una marca (v6).** Con la copia de consenso, seis «rasgos encima» no anulan nada: el valor del signo hace falta en la frase. En `yi`
+  (dos veces) y en `mil` es el punto de la i, grueso o en forma de acento o de circulito. En `hol` es un lazo pegado a la l; en `e`, un gancho; en
+  un `35`, una coma (inferido: lo decide la copia en claro). Sí anulan la tilde de `30`, el rasgo en T de `pan` y `40` y los subrayados.
+- Tabla completa, con el origen de cada valor: `resultados/tabla_1610_v8.tsv` (las anteriores siguen en sus archivos). Algunos grupos que salen una sola vez tienen en ella
   valores de dos palabras pegadas (`220`, `glis`). Son restos del cotejo automático y no deben tomarse como lectura.
 
 ## Carta 2 (f. 298r-v): Felipe III a Carlos Roca, Valladolid, 10 de abril de 1610
 
-El texto es el de la copia en claro del f. 296r-v (`resultados/claro_mss775_f296.txt`), con la ortografía regularizada. La cifra lo
-confirma (comprobado: `resultados/edicion_v3_cartas.txt`, carta 2). Las notas dicen dónde la cifra añade o difiere.
+El texto es el de la copia en claro del f. 296r-v (`resultados/claro_mss775_f296_v2.txt`), con la ortografía regularizada. La cifra lo
+confirma renglón a renglón (comprobado: `resultados/edicion_v8_carta2.txt`). Las notas dicen dónde la cifra añade o difiere.
 
 > La copia de la carta de Su Majestad para Carlos Roca. *[La cifra añade: «El Rey».]*
 >
-> Carlos Roca: He recibido vuestra carta de 30 de enero próximo pasado, y en vuestra creencia me ha referido la persona que aquí
+> Carlos Roca: He recibido vuestra carta de 30 de enero próximo pasado, en cuya creencia me ha referido la persona que aquí
 > enviasteis todo lo que traía a cargo. Os agradezco mucho el celo que mostráis a mi servicio, correspondiendo en esto al que decís
-> que vuestros predecesores hicieron al Emperador mi señor, que haya gloria. Y he sido servido que acudáis al conde de
-> Fuentes y le aviséis, y comuniquéis con él todo lo que aquí se me ha representado de vuestra parte y lo demás que tuviereis por
+> que vuestros predecesores hicieron al Emperador mi señor, que haya gloria. Y seré servido que acudáis al conde de
+> Fuentes y le advirtáis, y comuniquéis con él todo lo que aquí se me ha representado de vuestra parte y lo demás que tuviereis por
 > decir. Yo le he ordenado que os oiga muy gratamente y os honre como lo merece vuestra persona, y que trate y asiente con vos todo lo
 > que se hubiere de hacer. Lo que toca a la recompensa, más particularmente lo entenderéis de él. Y podéis estar muy cierto de que
 > tendré con vos la cuenta que es razón, y conforme al servicio que me hiciereis será la merced que os mandaré hacer.
 >
 > De Valladolid, a 10 de abril de 1610. *[En claro en la carta cifrada.]*
 >
-> El original de esta carta, firmada de Su Majestad, queda acá. No se le envió ahora por el riesgo de que la cojan, y [...] se diese
-> con ella a Carlos Roca, hallándose ahora en Italia. Así le podrá Vuestra Señoría asegurar que ésta es la causa de no enviarla
-> ahora, hasta otra ocasión, que sepa que ha llegado ahí. — Andrés de Prada.
+> El original de esta carta, firmada de Su Majestad, queda acá. No se le envía ahora a Vuestra Excelencia por el riesgo de que la cojan, y el que, si
+> sucediese, correría Carlos Roca, hallándose ahora en Francia. Y así le podrá Vuestra Excelencia asegurar que ésta es la causa de no
+> enviarla ahora, hasta otra ocasión, cuando sepa que ha llegado ahí. — Andrés de Prada.
 
 **Notas**
 
-- «Hallándose»: en la copia la palabra está cortada en el borde («alla nd[...]»), y la cifra da «…n do se» (inferido). La copia lee
-  «agora en Ita[lia]»; la cifra trae en ese lugar el grupo `136`, que no sale en otra parte.
+- «Hallándose»: en la copia la palabra está cortada en el borde («alla nd[...]»), y la cifra da «…n do se» (inferido).
+- **«En Francia»** (comprobado). **Corrección:** hasta la versión 5 leíamos «agora en Ita[lia]». La copia en claro pone «fr.ª», y la cifra, `156`,
+  que vale Francia; lo habíamos copiado como `136`. Lo vieron por separado el lector de la cifra y el de la copia en claro.
+- **«Y el que, si sucediese, correría Carlos Roca»** (comprobado en la cifra: `ji ju 48 56 35 je 51 73: 74 15`). **Corrección:** leíamos «se diese
+  con ella a Carlos Roca». La copia pone «[...]çediesse correria». Cyphersolver ya lo leía así en la cifra. El segundo lector de la copia en claro
+  vio la «ç», pero no reconoció la palabra «correria». «Y el que» está casi todo en lo que corta el borde (inferido).
+- **«Seré servido», «le advirtáis»** (comprobado en la foto y en la cifra: `je 73 je 32 75 ni 57`, `15 17 75 ni 32 cla O`). **Corrección:** leíamos «he
+  sido servido» y «le aviséis». Cyphersolver también lo leía ya así.
+- «En cuya creencia»: lo dice la copia en claro. La cifra no trae «cuya», y escribe `14 73 35 28 49 15`, que da «breencia».
+- «Será la merced»: el signo es `fun`, no `hin` («para que»), y ocupa el sitio de «merced» (inferido: sale una vez).
+- «Hasta otra ocasión, cuando sepa»: en la copia, «q[uan]do s[...]»; antes leíamos «que V. S.». En la cifra, `hol ho po` (inferido). El primer signo
+  lleva un lazo que quizá indica «otra» y no «otro» (NO VERIFICADO).
+- La cifra dice «acudáis al Conde», sin «de Fuentes»; el nombre lo da la copia en claro.
 - «Correspondiendo en esto al que decís que vuestros predecesores hicieron»: la copia escribe «de si q[ue] v[uest]ros», y la cifra lo aclara:
   `54 38 O R 254` = «de z is que vuestro», o sea, «dezís que vuestros» (comprobado en la salida literal; Cyphersolver lo lee igual). Hasta la
   versión 4 suplíamos aquí «de sí [dieron]», y sobraba. Está en un renglón de la cifra (r06b) que la transcripción v1 se saltó.
@@ -109,8 +129,8 @@ confirma (comprobado: `resultados/edicion_v3_cartas.txt`, carta 2). Las notas di
   palabras «rey mi señor» están anuladas, y la cifra dice lo mismo que la copia: «al Emperador mi señor». El último grupo está cortado por el
   borde y parece «C 220» (NO VERIFICADO).
 - «Como lo merece» y «como más particularmente»: el signo es `bru` (como), y no `bu` (comprobado en la foto). La transcripción v3 de la carta 2
-  corrige trece sitios como este. **No es una segunda copia completa:** hará falta hacerla.
-- La nota de Prada se dirige a «Vuestra Señoría». Que sea el conde de Fuentes es **inferido**, porque la carta manda a Roca acudir a él.
+  corregía trece sitios como este; la v4 sale de dos copias completas e independientes.
+- La nota de Prada se dirige a «Vuestra Excelencia» en la cifra (`259`). En la copia en claro se lee «V. S.ª» o «V. E.ª», y no es seguro. Que sea el conde de Fuentes es **inferido**, porque la carta manda a Roca acudir a él.
 - La línea al pie del f. 298r, bajo la raya, es el comienzo de la nota: «el original desta carta firmada de Su Magestad».
 
 ## Carta 1 (f. 294r-v): lo que el rey manda responder al enviado de Carlos Roca
@@ -217,8 +237,9 @@ Original de Felipe III al conde de Fuentes, firmado «Yo el Rey» y «Andrés de
 
 - La carta 1 tiene ya dos copias independientes, pero **todos los lectores son el mismo tipo de programa** (modelos Claude) y pueden compartir
   errores. No sustituyen a una persona. El segundo lector veía las frases en claro de la carta, que están en la misma foto.
-- La carta 2, las del Mss/8695 y la copia en claro siguen con un solo lector. En la carta 1 esa primera copia falló en uno de cada diez signos.
-  La carta 2 se copió después del sellado, pero quien la copió ya conocía la tabla.
+- La carta 2 y su copia en claro tienen también dos copias independientes, con el mismo límite. Las cartas del Mss/8695 siguen con un solo lector.
+- La carta 2 ya no puede probar ninguna tabla nuestra: las v3 a v8 se ajustaron con ella, y la copia en claro corregida usó la cifra en tres dudas.
+  Cuatro valores de la v8 (`fun`, `ho`, `po`, `lt`) se apoyan solo en esa copia, en un sitio cada uno. El `24` que va delante de `lt` no se explica.
 - La copia en claro del f. 296 tiene palabras cortadas en el borde derecho del vuelto, que no se han adivinado.
 - La lectura de la carta 1 es edición, sin texto apartado. Cuatro palabras no se leen y tres son dudosas. Algunos valores (G, gol, i, xul, hilp,
   gli) se aceptan sobre todo porque encajan en ella.
@@ -242,7 +263,12 @@ Original de Felipe III al conde de Fuentes, firmado «Yo el Rey» y «Andrés de
 | `resultados/comparacion_lectores_AB_carta1.tsv`, `resultados/juicio_ciego_carta1_*.tsv`, `resultados/juicio_marcas_carta1_*.tsv` | Comparación de las dos copias, juicio de los desacuerdos y de las marcas |
 | `resultados/transcripcion_v3_carta1.txt`, `resultados/transcripcion_v3_carta2.txt` | Copia de consenso de la carta 1; carta 2 con trece sitios corregidos |
 | `resultados/medida_copias_carta1.json` | Las dos claves, sin cambiarlas, sobre las cuatro copias |
-| `resultados/tabla_1610_v7.tsv`, `resultados/edicion_v7_cartas.txt`, `resultados/edicion_v7_medidas.json` | Tabla v7, salida literal y medida que usa esta lectura |
+| `resultados/tabla_1610_v7.tsv`, `resultados/edicion_v7_cartas.txt`, `resultados/edicion_v7_medidas.json` | Tabla v7, salida literal y medida que usa la lectura de la carta 1 |
+| `resultados/transcripcion_v1_carta2_lectorB.txt`, `analisis/protocolo_segunda_lectura_carta2.md` | Segunda copia de la carta 2, hecha a ciegas, y sus reglas con la predicción sellada |
+| `resultados/comparacion_lectores_AB_carta2.tsv`, `resultados/juicio_ciego_carta2_*.tsv`, `resultados/juicio_marcas_carta2_*.tsv` | Comparación de las dos copias, juicio de las dudas y de las marcas |
+| `resultados/transcripcion_v4_carta2.txt`, `resultados/medida_copias_carta2.json` | Copia de consenso de la carta 2 y medida sellada |
+| `resultados/claro_mss775_f296_lectorB.txt`, `resultados/claro_mss775_f296_v2.txt` | Segunda copia del texto en claro y versión corregida, con el motivo de cada cambio |
+| `resultados/tabla_1610_v8.tsv`, `resultados/edicion_v8_carta2.txt`, `resultados/edicion_v8_medidas.json` | Tabla v8, salida literal de la carta 2 y medidas |
 | `resultados/lectura_carta1_v5.tsv`, `resultados/cotejo_lectura_carta1_v5.txt` | Lectura v5 de la carta 1 y su cotejo |
 | `resultados/lectura_carta1_v4.tsv`, `resultados/cotejo_lectura_carta1_v4.txt` | Lectura v4 de la carta 1 y su cotejo (las anteriores, en `..._v1.tsv` a `..._v3.tsv` y sus cotejos) |
 | `resultados/transcripcion_v1_mss8695_carta16.txt`, `resultados/edicion_v4_carta16.txt`, `resultados/comprobar_v4_carta16.json` | Carta del 21-II-1610: transcripción, salida literal con la v4 y medida |

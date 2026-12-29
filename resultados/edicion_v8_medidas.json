@@ -1,0 +1,50 @@
+[
+ {
+  "claro": "claro_mss775_f296.txt",
+  "copia": "v3",
+  "marcas": "todas las marcas",
+  "publicada": 0.8346,
+  "v7": 0.8816,
+  "v8": 0.8893
+ },
+ {
+  "claro": "claro_mss775_f296.txt",
+  "copia": "consenso v4",
+  "marcas": "todas las marcas",
+  "publicada": 0.83,
+  "v7": 0.8771,
+  "v8": 0.8936
+ },
+ {
+  "claro": "claro_mss775_f296.txt",
+  "copia": "consenso v4",
+  "marcas": "sin las seis",
+  "publicada": 0.8441,
+  "v7": 0.8902,
+  "v8": 0.9054
+ },
+ {
+  "claro": "claro_mss775_f296_v2.txt",
+  "copia": "v3",
+  "marcas": "todas las marcas",
+  "publicada": 0.8544,
+  "v7": 0.9012,
+  "v8": 0.9089
+ },
+ {
+  "claro": "claro_mss775_f296_v2.txt",
+  "copia": "consenso v4",
+  "marcas": "todas las marcas",
+  "publicada": 0.8553,
+  "v7": 0.902,
+  "v8": 0.9203
+ },
+ {
+  "claro": "claro_mss775_f296_v2.txt",
+  "copia": "consenso v4",
+  "marcas": "sin las seis",
+  "publicada": 0.8692,
+  "v7": 0.915,
+  "v8": 0.9319
+ }
+]

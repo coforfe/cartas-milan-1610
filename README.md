@@ -5,8 +5,8 @@
 **Part of the series [Letters in cipher, 1523-1690](https://github.com/coforfe/cartas-cifradas).** It lists every letter in historical order, with [the background and people of this one](https://github.com/coforfe/cartas-cifradas#carta-1610).
 
 > **Status:**
-> - **The cipher had already been published**, though we only learnt it on 27 December: it is Philip III's cipher of 1610, rebuilt by [Alberto Garvía García (Zenodo, 2026)](https://doi.org/10.5281/zenodo.24174363) and held in [Cyphersolver, `anover1610`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610). Our table was rebuilt separately, agrees with it on the main values and passed two tests with sealed predictions. Edition v7 joins the two and takes in the checks Cyphersolver proposed.
-> - **Letter 2:** read. It is the king's letter to Carlos Roca, and its period clear copy confirms the reading.
+> - **The cipher had already been published**, though we only learnt it on 27 December: it is Philip III's cipher of 1610, rebuilt by [Alberto Garvía García (Zenodo, 2026)](https://doi.org/10.5281/zenodo.24174363) and held in [Cyphersolver, `anover1610`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610). Our table was rebuilt separately, agrees with it on the main values and passed two tests with sealed predictions. Edition v8 joins the two and takes in the checks Cyphersolver proposed.
+> - **Letter 2:** read in full, except what the page edge cuts off, from two independent copies. It is the king's letter to Carlos Roca, and its period clear copy confirms the reading.
 > - **Letter 1:** read almost in full, 142 of its 149 cipher words (editing), from two independent copies. It has no clear copy, and we have found no earlier reading.
 > - **Still needed:** a review by an expert.
 
@@ -34,18 +34,20 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 
 - **Letter 1 is the answer to Roca's envoy**, point by point (inferred). A second copy, made blind by another reader, corrected one sign in ten of the first, and with it the letter reads almost in full.
 
+- **Carlos Roca was in France** in April 1610 (checked). The cipher (`156`) and the clear copy ("fr.ª") both say so. That is why the signed original is not sent to him: if it were seized, he would be the one at risk.
+
 ### What we do not know
 
 - **Who Carlos Roca was**, and why he might fear the Inquisition or being handed over to France.
 - **Four words of letter 1**, and three more that are doubtful.
-- **How many errors the transcription of letter 2 has.** A single reader, a Claude model, made it: the same one that was wrong in one sign out of ten in letter 1.
+- **How many errors the transcriptions have.** Both letters now have two independent copies, but all the readers are Claude models.
 
 <!-- contexto -->
 ## Historical context and people
 
 **Why it was written.** In the spring of 1610 Henry IV of France was preparing for war, and in April he signed the Treaty of Brussol with the Duke of Savoy, aimed at Spanish Milan. Henry IV was murdered on 14 May, and the treaty came to nothing.
 
-**What was worrying them.** The letters do not say what Carlos Roca was offering. Judging by what he is promised, he feared being handed over to the King of France and being called to account by the Inquisition (inferred). The signed original stayed at court, for fear that it might be seized.
+**What was worrying them.** The letters do not say what Carlos Roca, who was then in France, was offering. Judging by what he is promised, he feared being handed over to the King of France and being called to account by the Inquisition (inferred). The signed original stayed at court: if it were seized, he would be the one at risk.
 
 **Who is who**
 
@@ -81,11 +83,11 @@ Full annotated reading: [in English](lectura_carta_milan_1610.en.md) · [en espa
 - The king has received Roca's letter of 30 January, and the person Roca sent has told him what he was charged with.
 - He thanks him for his zeal in his service, the same his forebears showed the Emperor.
 - He tells him to go to the Count of Fuentes and tell him everything. Fuentes will hear him, honour him and settle with him what is to be done, including the reward.
-- At the foot, a note from Andrés de Prada: the signed original stays at court, for fear that it might be seized.
+- At the foot, a note from Andrés de Prada: the signed original stays at court, because it might be seized and because of the risk to Roca, "being now in France".
 
-> «Carlos Roca, he recibido vuestra carta de 30 de enero próximo pasado […] y he sido servido que acudáis al conde de Fuentes y le aviséis y comuniquéis con él todo lo que aquí se me ha representado de vuestra parte […] y conforme al servicio que me hiciereis será la merced que os mandaré hacer.»
+> «Carlos Roca, he recibido vuestra carta de 30 de enero próximo pasado […] y seré servido que acudáis al conde de Fuentes y le advirtáis y comuniquéis con él todo lo que aquí se me ha representado de vuestra parte […] y conforme al servicio que me hiciereis será la merced que os mandaré hacer.»
 
-*In English.* "Carlos Roca, I have received your letter of 30 January last […] and it is my pleasure that you go to the Count of Fuentes and inform him, and tell him all that has been put to me here on your behalf […] and the favour I grant you will match the service you do me."
+*In English.* "Carlos Roca, I have received your letter of 30 January last […] and I shall be pleased for you to go to the Count of Fuentes and inform him, and tell him all that has been put to me here on your behalf […] and the favour I grant you will match the service you do me."
 
 ### Letter 1 · what the king orders to be answered to Carlos Roca's envoy
 
@@ -120,7 +122,7 @@ Full annotated reading: [in English](lectura_carta_milan_1610.en.md) · [en espa
 
 - **Three-digit numbers and some letter groups** for words: 230 = Su Magestad, 221 = servicio, 255 = vuestra, 156 = Francia, 155 = Flandes; bus = carta, pan = rey, par = razón, pla = remedio, per = rebeldes, dar = cuidado.
 - **Single signs:** R and S = que, V = de, B = me, C = mi, A = ma, G = s.
-- **The marks** (rule published by Brice Dudout on Cyphersolver on 23 December 2026): a stroke above a sign, or an underline, cancels it; two dots above double it (`15:` = aa, `32:` = rr, `68:` = nn). `S:`, with the two dots beside it, is "qui".
+- **The marks** (rule published by Brice Dudout on Cyphersolver on 23 December 2026): a stroke above a sign, or an underline, cancels it; two dots above double it (`15:` = aa, `32:` = rr, `68:` = nn). `S:`, with the two dots beside it, is "qui". The dot of an i, even when large or shaped like an accent, is not one of these marks (seen in `yi` and `mil`, letter 2).
 
 **The most frequent groups in the three letters** (table v3):
 
@@ -133,10 +135,26 @@ Full annotated reading: [in English](lectura_carta_milan_1610.en.md) · [en espa
 | fel | le | Je | se | cle | te |
 | 230 | Su Magestad | 221 | servicio | 255 | vuestra |
 
-The full table, with the source of each value, is in [`resultados/tabla_1610_v7.tsv`](resultados/tabla_1610_v7.tsv) (v7: v6b plus eleven values, almost all from the published key; the earlier ones stay in their files). v7 withdraws an error of ours: 60 is not "po" but "o", as in the published key; where we read 60 the image has `bo`. A few groups that occur only once have two words run together there (`220`, `glis`). These are leftovers of the automatic match, not readings.
+The full table, with the source of each value, is in [`resultados/tabla_1610_v8.tsv`](resultados/tabla_1610_v8.tsv) (v8: v7 plus six values; the earlier ones stay in their files). The six are 99 = assí, from the published key, `d` = mo, which Cyphersolver already gave, and four that come from letter 2 and its copy: `fun` = merced, `ho` = ocasión, `po` = cuando and `lt` = trate. These four occur in a single place each (inferred). v7 withdrew an error of ours: 60 is not "po" but "o", as in the published key; where we read 60 the image has `bo`. A few groups that occur only once have two words run together there (`220`, `glis`). These are leftovers of the automatic match, not readings.
 <!-- /clave -->
 
 ## Recent changes and conclusions
+
+### Letter 2 copied again, blind: Carlos Roca was in France · 29 December 2026
+
+![Top, two cipher lines of letter 2, f. 298v: "ji ju 48 56 35 je 51 73 74 15 47 32 fol 33 76 47" and "28 57 je 85 35 28 156 37 99 fel bo 17 72 259"; bottom, the same passage in the clear copy on f. 296v: "cediesse correria Carlos Roca, alla nd…" and "agora en fr.ª y assi le podra…"](docs/img/carta2_correria_francia.jpg)
+
+*Letter 2. Top, the cipher (f. 298v): "si sucediese correría Carlos Roca" (if it happened, Carlos Roca would run the risk), "[hallá]ndose agora en **Francia** [`156`], y assí le podrá Vuestra Excelencia" (being now in France, and so Your Excellency can). Bottom, the same in the clear copy (f. 296v): "cediesse correria Carlos Roca…", "agora en **fr.ª**". Photo: Biblioteca Nacional de España, Mss/775, images 302 and 300, CC BY 4.0; cropped and combined.*
+
+Another reader has copied letter 2 without seeing our copy, the key or the reading. We have also made a second copy of the clear text.
+
+- **The first copy was good** (checked). 487 of 514 signs agree (95%), more than in letter 1 (89%). A third reader judged 27 doubts without knowing whose each option was: 25 for the new copy, with 12 of 12 controls right.
+- **The sealed prediction is left in doubt.** With the published key, the agreed copy had to match the clear copy at 0.8346 or more. It gives **0.8300**. It does not fall below 0.8222, which would have refuted it, but it does not get there either.
+- **Why it falls short** (inferred, seen afterwards). The corrected signs improve the measure. Six marks lower it: we took them for cancelling strokes and they are not. In `yi` (twice) and `mil`, for example, the mark is the dot of the i. Without those six it gives 0.8441, but that no longer counts as a test.
+- **The end of the letter changes** (checked in the cipher and in the copy). We had read "it should be handed to Carlos Roca, who is now in Italy". It says that, if the letter were seized, the risk would be run by "Carlos Roca, being now in **France**". Cyphersolver had already read "sucediese correría" in the cipher. What is new is "France": the image has `156`, and we had copied `136`.
+- **Other errors of ours in the clear copy.** It has "seré servido" (I shall be pleased), not "he sido"; "le advirtáis", not "le aviséis"; "en cuya creencia", "al que decís" and "otra ocasión, cuando sepa". Cyphersolver's reading, made from the cipher, already had "seré servido", "le advirtáis" and "al que decís".
+- **The letter now reads straight through.** Of 514 signs, two are left without a value, cut by the page edge. Four values rest only on the clear copy, in one place each: `fun` = merced (favour) is one of them.
+- **Limit.** All the readers are Claude models and may share errors. The annotated reading moves to version 6.
 
 ### A second, blind copy: letter 1 reads almost in full · 29 December 2026
 
@@ -233,12 +251,16 @@ Cyphersolver (Daniel Bourdeau, [notice 4479](https://github.com/dbourdeau/cypher
 | — | Second copy of letter 1, blind. Not a test | Corrects the first | 291 of 328 signs equal; 27 of 30 disagreements for the new one; controls 12 of 12 | — |
 | — | Does letter 1 improve with the agreed copy and the published key unchanged? Not sealed | Yes, by words | by words, −2.751 → −2.439 (best shuffled −2.949); by three-letter runs, −2.172 → −2.169 | — |
 | — | Edition v7: eleven values and the rule for the marks. Not a test | Better match | f. 296 copy 0.874 → 0.882 | — |
+| — | Second copy of letter 2, blind. Not a test | Confirms most of the first | 487 of 514 signs equal; 25 of 27 doubts for the new one; controls 12 of 12 | — |
+| L2 | With the agreed copy and the published key unchanged, does letter 2 match its clear copy at least as well as before? | **In doubt** | 0.8300 (earlier copies: 0.8015, 0.8222 and 0.8346); the new copy alone, 0.8277 | met ≥ 0.8346; refuted < 0.8222 |
+| — | Edition v8: six values, six marks that do not cancel, and the clear copy corrected. Not a test | Better match | f. 296 copy 0.882 → 0.905; with the corrected clear copy, 0.932 | — |
 
 Details, sealed predictions and limits in [`resultados/prueba1_resultado.md`](resultados/prueba1_resultado.md) and [`resultados/prueba2_resultado.md`](resultados/prueba2_resultado.md) (in Spanish). The hashes of the predictions are in [`resultados/PREDICCIONES_SELLADAS.tsv`](resultados/PREDICCIONES_SELLADAS.tsv).
 
 ## Limits
 
-- **Readers.** Letter 1 has two independent copies, but all the readers are Claude models and may share errors. Letter 2, those of Mss/8695 and the clear copy still have a single reader. Letter 2 was copied after sealing, but the copyist already knew the table.
+- **Readers.** Both letters and the clear copy have two independent copies, but all the readers are Claude models and may share errors. The letters of Mss/8695 still have a single reader.
+- **Letter 2 can no longer test any key of ours.** Tables v3 to v8 were fitted on it, and the corrected clear copy used the cipher to settle three doubts.
 - **Letter 1 is editing.** Tables v3 and v4 were built with letter 2 and its copy, so no held-out text is left. The reading matches the output of table v7 letter by letter for 99% (with v6b, 95%). Some values (G, gol, i, xul, hilp, gli) enter mainly because they fit it.
 - **The clear copy** has words cut at the edge, which have not been guessed.
 - **Search for earlier readings.** The key had already been published (Garvía García 2026; Cyphersolver `anover1610`), and the letters of Mss/8695 on images 16 and 42-43 had been transcribed by Brice Dudout. We have found no earlier reading of the two letters of Mss/775. It was missed at first because we searched by the Milan shelfmark, not by the cipher.
@@ -268,6 +290,10 @@ python3 -I analisis/consenso_carta1.py .
 python3 -I analisis/medir_copias_carta1.py .
 python3 -I analisis/edicion_1610_v7.py .
 python3 -I analisis/cotejo_lectura_1610_v5.py .
+python3 -I analisis/comparar_lectores_carta2.py .
+python3 -I analisis/consenso_carta2.py .
+python3 -I analisis/medir_copias_carta2.py . despues
+python3 -I analisis/edicion_1610_v8.py .
 ```
 
 ## Licence and credits
