@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-**Parte de la serie [Cartas en clave, 1524-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1610).
+**Parte de la serie [Cartas en clave, 1523-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1610).
 
 > **Estado:**
 > - **La cifra ya estaba publicada**, aunque no lo supimos hasta el 27 de diciembre: es la de Felipe III de 1610 que reconstruyó [Alberto Garvía García (Zenodo, 2026)](https://doi.org/10.5281/zenodo.24174363) y que recoge [Cyphersolver, `anover1610`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/anover1610). Nuestra tabla se reconstruyó aparte, coincide con la suya en lo principal y pasó dos pruebas con predicción sellada. La edición v6b junta las dos y recoge las comprobaciones que propuso Cyphersolver.
