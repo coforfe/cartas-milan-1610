@@ -9,3 +9,7 @@ prueba	archivo	sha256	fecha	sellado
 2	analisis/tabla_1610_v2.py	5b446a3e57abac4bb54ad3f8fa5bd1d998e55af5a76ccb466d5fbfb5c5aa6d7b	2026-12-27T16:39:24+01:00	commit local antes de transcribir la carta 2
 2	analisis/prueba_tabla1610_carta2.py	58fac580c005a96c0b3b771ab2039305005f7042991a858356ffdef62c77c3ef	2026-12-27T16:39:24+01:00	commit local antes de transcribir la carta 2
 2	resultados/prueba2_calibracion.json	3120ae2858baee884564e0e374f3e93f32fc998cd51345238de3b11320436b13	2026-12-27T16:39:24+01:00	commit local antes de transcribir la carta 2
+L2	analisis/protocolo_segunda_lectura_carta2.md	e82375b59df2c65cb54dbc2e4e609ac09e21830d26951affc32fa4172205dcf8	2026-12-29T12:25:43+01:00	commit local antes de la segunda lectura de la carta 2
+L2	analisis/medir_copias_carta2.py	379588776deaa6684e4e3e418d98370574684fa8d811f48b03018646f4e5c91b	2026-12-29T12:25:43+01:00	commit local antes de la segunda lectura de la carta 2
+L2	resultados/medida_copias_carta2_antes.json	07add7c7b46170279ffe58bda8cce935d0a57e391bcef2174a942b2ccd3cfc94	2026-12-29T12:25:43+01:00	commit local antes de la segunda lectura de la carta 2
+L2	analisis/recortar_carta2_lectorB.py	6db5a523f99e565ce27a5d8498d08591bbff76bd50effc08b52fb5549c0dc686	2026-12-29T12:25:43+01:00	commit local antes de la segunda lectura de la carta 2
