@@ -3,8 +3,10 @@
 Biblioteca Nacional de España, Mss/775, ff. 294r-v and 298r-v (cipher) and f. 296r-v (clear copy). Used with them: the letter on
 images 42-43 of Mss/8695, from the same year and in the same cipher. Images: BNE, public domain, CC BY 4.0.
 
-Version 4, 28 December 2026 (v1 read 17 lines of letter 1; v2, with table v4, reads 18; v3 uses table v5, which adds the published key; v4 takes in the checks Cyphersolver proposed and reads 19). The transcription, table and reading were made by an AI model (Claude, by Anthropic) under the
+Version 5, 29 December 2026 (v1 read 17 lines of letter 1; v2, with table v4, 18; v3 uses table v5, which adds the published key; v4 takes in the checks Cyphersolver proposed and reads 19; v5 starts from a second, independent copy of letter 1 and reads almost all of it). The transcription, table and reading were made by an AI model (Claude, by Anthropic) under the
 direction of the project's author. **No expert has reviewed them yet.**
+
+> **Version 5 (29 December 2026).** On Cyphersolver, Daniel Bourdeau asked for a second copy of letter 1, by another reader. We have made it, blind. Our first copy was wrong in one sign out of ten. With the corrected copy, 142 of its 149 cipher words can be read. We also apply the rule for the marks published by Brice Dudout: signs with a stroke above, or underlined, do not count. What we said about "rey" in letter 2 is corrected: it is cancelled.
 
 > **Version 4 (28 December 2026).** Cyphersolver (Daniel Bourdeau, [notice 4479](https://github.com/dbourdeau/cyphersolver/issues/4479)) proposed checking on the images a line that might be missing in letter 2, the underlines in its r07, six values of the table and some signs of letter 1. We have checked them: the line was missing, and all six values enter the edition. Two improve the match with the clear copy; four cannot be measured that way, or lower it slightly (`xul`), and enter only because they fit letter 1. Details under "How it was read" and in the notes to each letter.
 
@@ -15,9 +17,10 @@ direction of the project's author. **No expert has reviewed them yet.**
 - **Letter 2** (f. 298r-v) is Philip III's letter to **Carlos Roca**, written at Valladolid on 10 April 1610 and put into cipher. It
   is followed by a note from **Andrés de Prada**, also in cipher. Folio 296r-v holds a clear copy of both. **Read (checked):** table
   v2, sealed before that leaf was copied, reproduces 67% of its letters. The best of 200 shuffled tables reaches 25%.
-- **Letter 1** (f. 294r-v) deals with the same matter and has no clear copy. **Read in part:** 19 of its 21 cipher lines give
-  connected text, one of them only in part. What can be read: Carlos Roca must go to the Count of Fuentes and tell him everything; the king assures him of his
-  protection; he and those who come with him will be safe in these kingdoms; he will not be handed over.
+- **Letter 1** (f. 294r-v) deals with the same matter and has no clear copy. **Read almost in full (editing):** 142 of its 149 cipher words;
+  3 are doubtful and 4 cannot be read. It is what the king orders to be answered to Carlos Roca's envoy: that he go to the Count of Fuentes and
+  tell him everything; that the king protects Roca and will not hand him over even if the King of France asks; that the Inquisition does not ask
+  about what was done abroad; and that he will be rewarded.
 - **The table** comes from matching the letter on images 42-43 of Mss/8695 with its clear text. It passed two tests, each with a
   prediction sealed before looking: on letter 1, and on letter 2, which had been held out.
 - We have found no earlier reading of these two letters: they are not in Cyphersolver's lists. A search beyond that is **not done
@@ -33,7 +36,7 @@ direction of the project's author. **No expert has reviewed them yet.**
 | Test 2 | Table v2 applied to letter 2, held out from the start and copied after sealing | passed: coverage 0.89; margin 0.21 | checked |
 | External check | Letter 2 with table v2 against the clear copy on f. 296 (used for no table) | 0.673 of the letters; best shuffled 0.253 | checked |
 | Table v3 | Match of both letters that have a clear text (42-43 and letter 2) | 145 groups | editing |
-| Table v4 | v3 + two values given by both clear copies: 60 = po ("poner", "podrá") and yi = persona ("vuestra persona") | likeness to the copy on f. 296: 0.818 (v3: 0.810) | editing |
+| Table v4 | v3 + two values given by both clear copies: 60 = po ("poner", "podrá"; **our copying error**: the image has `bo`, and 60 is "o") and yi = persona ("vuestra persona") | likeness to the copy on f. 296: 0.818 (v3: 0.810) | editing |
 | Reading of letter 1 (v2) | Line-by-line reading with v4, checked letter by letter against its literal output | 89% of the letters read match | editing |
 | Table v5 | v4 + the published key (Garvía García 2026; Cyphersolver `anover1610`): 131 new groups and 24 values that improve the match with both copies | copy on f. 296: 0.844; clear of images 43-44: 0.899 | editing |
 | Reading of letter 1 (v3) | The same reading, revised on the literal output of v5 | 92% of the letters read match | editing |
@@ -41,6 +44,10 @@ direction of the project's author. **No expert has reviewed them yet.**
 | Table v6 | v5 + the values Cyphersolver proposes that pass the v5 rule: 17 = d and 85 = agora | copy on f. 296: 0.874 | editing |
 | Table v6b | v6 + G = s, gol = ministro, i = cho and xul = gu, which cannot be measured on the clear copies and fit letter 1 | — | editing, inferred |
 | Reading of letter 1 (v4) | Reading revised on v6b and on transcription v2 of letter 1 (three signs copied again) | 95% of the letters read match | editing |
+| Second copy of letter 1 | Another reader, blind; a third judges the disagreements and a fourth, the marks | 291 of 328 signs equal; 27 of 30 disagreements for the new copy | checked |
+| Measuring the copies | The published key, unchanged, on each copy; score by words | −2.751 → −2.439; best shuffled, −2.949 | checked |
+| Table v7 | v6b + eleven values, almost all from the published key, and the rule for the marks | copy on f. 296: 0.874 → 0.882 | editing |
+| Reading of letter 1 (v5) | Reading on the agreed copy and table v7 | 142 of 149 words; 99% of the letters read match | editing |
 
 Table v3 was built with letter 2 and its copy, so no held-out text is left to test it. The reading of letter 1 is therefore editing.
 It rests on tests 1 and 2, made with the earlier tables.
@@ -61,9 +68,12 @@ It rests on tests 1 and 2, made with the earlier tables.
   156 = Francia, 155 = Flandes, `bus` = carta, `pan` = rey, `par` = razón, `pla` = remedio, `per` = rebeldes,
   `dar` = cuidado, `ya` = particular.
 - **Single signs**: R and S = que, V = de, B = me, C = mi, A = ma; G (long-tailed g) = s, from v6b.
-- **Underlining** seems to cancel a sign (inferred): in letter 2 "mi señor" is underlined just before "emperador mi señor".
-- The full table, with the source of each value, is in `resultados/tabla_1610_v6b.tsv` (the earlier ones stay in their files). A few groups that occur only once have two
-  words run together there (`220`, `xul`, `lo`, `glis`). These are leftovers of the automatic match and should not be taken as
+- **The marks.** Brice Dudout published the rule on Cyphersolver on 23 December 2026 (`anover1610`, `contributor_dudout_bne8695`), from letters of
+  the king that have a clear copy. **A stroke above a sign, or an underline, cancels it. Two dots above double it** (`15:` = aa, `32:` = rr,
+  `68:` = nn). `S:`, with the two dots beside it, is "qui". The rule holds in letter 2: when it is applied, the match with its copy rises from
+  0.875 to 0.882 (checked).
+- The full table, with the source of each value, is in `resultados/tabla_1610_v7.tsv` (the earlier ones stay in their files). A few groups that occur only once have two
+  words run together there (`220`, `glis`). These are leftovers of the automatic match and should not be taken as
   readings.
 
 ## Letter 2 (f. 298r-v): Philip III to Carlos Roca, Valladolid, 10 April 1610
@@ -74,8 +84,8 @@ The text is that of the clear copy on f. 296r-v (`resultados/claro_mss775_f296.t
 > Copy of His Majesty's letter to Carlos Roca. *[The cipher adds: "The King".]*
 >
 > Carlos Roca: I have received your letter of 30 January last, and on the strength of your credentials the person you sent here has
-> told me all that he was charged with. I am most grateful for the zeal you show in my service, in which you match the zeal your
-> forebears showed the Emperor my lord, may he be in glory. And it is my pleasure that you go to the Count of Fuentes and inform him,
+> told me all that he was charged with. I am most grateful for the zeal you show in my service, answering in this to the service you
+> say your forebears did the Emperor my lord, may he be in glory. And it is my pleasure that you go to the Count of Fuentes and inform him,
 > and tell him all that has been put to me here on your behalf and whatever else you have to say. I have ordered him to hear you
 > very kindly and to honour you as you deserve, and to discuss and settle with you all that is to be done. As for the reward, you
 > will learn more of it from him. And you may be quite sure that I will take the account of you that is due, and that the favour I
@@ -91,73 +101,112 @@ The text is that of the clear copy on f. 296r-v (`resultados/claro_mss775_f296.t
 
 - "Who is now": in the copy the word is cut at the edge ("alla nd[…]", *hallándose*), and the cipher gives "…n do se" (inferred). The
   copy reads "agora en Ita[lia]"; at that place the cipher has the group `136`, which occurs nowhere else.
-- "Answering in this to the zeal your forebears showed": this passage is on a cipher line (r06b) that transcription v1 skipped. Seen
-  on image 301 on 28 December (checked), it gives "esto al que de […] vuestro[s] predece[s]ores".
-- "The Emperor my lord": the cipher gives "hizieron al rey **mi señor** emperador mi señor". The groups for "mi señor" (`C`, `220`)
-  are underlined; `pan` (king) is not: the stroke below it is the tail of the p, as in the "rey" of the heading (checked on the image).
-  If underlining cancels, the secretary wrote "al rey mi señor", struck out "mi señor" and went on with "emperador mi señor", without
-  striking out "rey" (inferred). The last group is cut by the edge and looks like "C 220" (NOT VERIFIED).
+- "Answering in this to the service you say your forebears did": the copy writes "de si q[ue] v[uest]ros", and the cipher makes it clear:
+  `54 38 O R 254` = "de z is que vuestro", that is, "dezís que vuestros" (you say that your; checked in the literal output; Cyphersolver reads it
+  the same way). Up to version 4 we supplied "de sí [dieron]" here, which was not needed. It is on a cipher line (r06b) that transcription v1
+  skipped.
+- "The Emperor my lord": the cipher gives "hizieron al rey mi señor emperador mi señor". **Correction:** version 4 said that `pan` (king) is not
+  cancelled. It is not underlined, but it has a T-shaped stroke above, like the `40` in r19 (checked on the image). So all three words, "rey mi
+  señor", are cancelled, and the cipher says the same as the copy: "al Emperador mi señor". The last group is cut by the edge and looks like
+  "C 220" (NOT VERIFIED).
+- "As you deserve" and "more particularly": the sign is `bru` (como), not `bu` (checked on the image). Transcription v3 of letter 2 corrects
+  thirteen places like this one. **It is not a full second copy:** one is still needed.
 - Prada's note is addressed to "Your Lordship". That this is the Count of Fuentes is **inferred**, because the letter sends Roca to
   him.
 - The line at the foot of f. 298r, below the rule, is the start of the note: "el original desta carta firmada de Su Magestad".
 
-## Letter 1 (f. 294r-v): on how to receive Carlos Roca
+## Letter 1 (f. 294r-v): what the king orders to be answered to Carlos Roca's envoy
 
-It has no clear copy. It carries three phrases in clear, which give the subject:
+It has no clear copy. It mixes cipher lines with phrases in clear. In this version the clear phrases are given in full, copied from the image.
 
-- "That in His Majesty's kingdoms the Holy Office of the Inquisition is not accustomed to inquire into cases that happened outside
-  them, and that not committing them…"
-- "His Majesty will have the service he does rewarded according to his greatness…"
-- "to deal with what concerns the reward…"
+**The text in Spanish.** Italics: what is in clear. `[x]` is a sign that cannot be read; `¿ ?`, something doubtful. Period spelling.
 
-The cipher read with table v6b. Brackets mark what cannot be read, and ¿? marks doubt. Lines r18 and v01 give no connected text
-and are left unread; r12 only in part. The Spanish reading is given first, then a translation.
+> Lo que Su Magestad manda responder a la persona que aquí ha venido en nombre de Carlos Roca: que acuda al Conde y le advierta y comunique
+> con él todos los avisos que ha dado y lo demás que tuviere que dezir, que Su Magestad le ha ordenado le oiga muy gratamente y `[pa]` a las
+> tres cosas que pide.
+>
+> [1] Le asegura Su Magestad la protección de su persona y de las que con él vinieren, y que por ningún caso ni instancia que se haga a Su
+> Magestad por los Reyes de Francia y `[con]` no será entregado él ni ninguno de los que ¿vinieren en su? compañía.
+>
+> 2 *Que en los Reynos de su M[agesta]d el sancto off[ici]o de la inquisicion no acostumbra inquerir de los casos q[ue] fuera dellos han
+> sucedido y q[ue] no cometiendolos* el dicho Carlos Roca y los que con él vinieren, el tiempo que estuvieren en los dichos reynos podrán
+> estar seguros él y los suyos.
+>
+> *Su M[agesta]d le mandara recompensar el serui[ci]o q[ue] le hiziere conforme a su grandeza y q[ue] p[ar]a poderlo mejor hazer quiere
+> q[ue]* pues `[b…]` al Conde, que es ministro tan principal, quien Su Magestad haze tanta `[lo]`, *trat[e] de lo q[ue] toca a la recompensa
+> y q[ue] por su medio s[e] asiente lo q[ue] se huvi[er]e de hazer, pues como p[er]son[a] de tanta experiencia le sabra dar su deuido* […]
 
-| Line | Reading | Translation |
-|:---:|:---|:---|
-| r01 | […] Su Majestad […] responderá a la persona que aquí ha | […] His Majesty […] will answer the person who has |
-| r02 | venido en ¿nombre? de Carles Roca, a s[…] | come in the ¿name? of Carles Roca, to [his…] |
-| r03 | […] que acuda al Conde y le advierta y | […] that he go to the Count and warn him and |
-| r04 | comunique con él todos […] avisos que ha | tell him all […] notices that he has |
-| r05 | dado, y lo demás que tuviere que decir, que | given, and whatever else he has to say, for |
-| r06 | Su Majestad le ha ordenado que le oiga muy grata- | His Majesty has ordered him to hear him very kind- |
-| r07 | mente y […] a las tres cosas que pide, que | ly and […] to the three things he asks, that |
-| r08 | que le asegurará Su Majestad la protección de s[u] | that His Majesty will assure him the protection of [his] |
-| r09 | persona y de los que con él vinieren, y que | person and of those who come with him, and that |
-| r10 | por ¿ningún? caso ni instancia que se haga a Su Majestad por | in ¿no? case nor request made to His Majesty by |
-| r11 | los de Francia y […] no será entregado el | those of France and […] he will not be handed over |
-| r12 | ninguno de los que […] | none of those who […] |
-| r13 | compañía s[…] | company […] |
-| r14 | a él, dicho Carles Roca, y [a] los que con | to him, the said Carles Roca, and to those who with |
-| r15 | él vinieren a estos reinos | him come to these kingdoms |
-| r16 | el tiempo que estuvieren en […] di- | the time they are in […] the said |
-| r17 | -chos reinos podrán estar seguros el | kingdoms they may be safe the |
-| v02 | al Conde, que es ministro tan principal | to the Count, who is so important a minister |
-| v03 | que en Su Majestad hace tantas prevenciones que | that in His Majesty makes so many preparations that |
+**In English:**
 
-- **Letter-by-letter check** (checked, `resultados/cotejo_lectura_carta1_v4.txt`): of the letters this reading claims to read, 544 of
-  575 (95%) are in the literal output of table v6b. The rest are vowels or single letters supplied from the sense, mainly in "ningún",
-  "nombre" and "asegurará". With v5, 523 of 567 matched (92%); with v4, 484 of 542 (89%).
-- **What v6b changes** (checked in the literal output; the values were proposed by Cyphersolver):
-  - `17` = d gives "advierta", which is no longer doubtful;
-  - `G` = s gives "avisos", "demás", "tres cosas" (before, "otras cosas") and "reinos";
-  - `i` = cho gives "el dicho Carles Roca" and "dichos reinos"; `gol` = ministro, "al Conde, que es ministro tan principal";
-  - `xul` = gu gives "ninguno de los que…" in r12, which could not be read before.
-- **Signs copied again** (`resultados/transcripcion_v2_carta1.txt`): the "11" in r10 is a 15, like the one at the end of r04, and gives
-  "se haga" (checked by comparing the shapes). In r02 the "51" looks like a 55; with `11` = b, as in the published key, it would read
-  "en nombre de Carles Roca", but that value lowers the match with the clear of letter 42-43 and does not enter the table (hence
-  ¿nombre?). v01 is "G.? 30 bu 35 33 11?"; whether the first sign is cipher or a "q." of the clear text cannot be told. "pa" (r07)
-  and "con" (r11) read so on the image and still have no value.
-- **What v5 changes** (checked in the literal output): "muy", "vinieren", "reinos", "estuvieren" and "decir", which were supplied from
-  the sense, now come out of the table. Three groups that had no value are read with values from the published key: `101` = aviso
-  (r04), `205` = instancia (r10) and `238` = tiempo (r16). In r03 v5 gives "a o u i er ta", which fits "advierta" better than
-  "avise"; it stays doubtful, because letter 2 says "le aviséis" at the same point (settled in v6b: `17` = d gives "advierta").
-- **What it says (inferred):** these are the instructions for receiving Carlos Roca. He is to go to the Count of Fuentes and tell him
-  everything. The king has ordered that he be heard and assures him of his protection. Neither he nor those who come with him to
-  these kingdoms will be handed over, and they will be safe; the clear phrases add that the Inquisition does not inquire into what
-  happened outside the kingdoms. His service will be rewarded.
-- "Carles Roca" in this letter, "Carlos Roca" in the other. Who he was, and why he might fear the Inquisition or being handed over
-  to France, is **NOT VERIFIED**. The subject fits the spring of 1610, when Henry IV was preparing for war.
+> What His Majesty orders to be answered to the person who has come here in the name of Carlos Roca: that he go to the Count, and inform him and
+> tell him of all the notices he has given and whatever else he may have to say, for His Majesty has ordered him to hear him very kindly and
+> `[pa]` to the three things he asks.
+>
+> [1] His Majesty assures him of the protection of his person and of those who come with him, and that in no case, and at no request made to His
+> Majesty by the Kings of France and `[con]`, will he be handed over, nor any of those who ¿come in his? company.
+>
+> 2 *That in His Majesty's kingdoms the Holy Office of the Inquisition is not accustomed to inquire into cases that have happened outside them,
+> and that if they commit none* the said Carlos Roca and those who come with him, for the time they are in the said kingdoms, may be safe, he
+> and his people.
+>
+> *His Majesty will have the service he does him rewarded according to his greatness, and, the better to do it, wishes that* since `[b…]` to the
+> Count, who is so important a minister, whom His Majesty so much `[lo]`, *he deal with what concerns the reward, and that through him what is to
+> be done be settled, for as a person of such experience he will know how to give it its due* […]
+
+**Line by line** (cipher only; `resultados/lectura_carta1_v5.tsv`):
+
+| Line | Reading |
+|:---:|:---|
+| r01 | Lo que Su Magestad manda responder a la persona que aquí ha |
+| r02 | venido en nombre de Carlos Roca |
+| r03 | que acuda al Conde y le advierta y |
+| r04 | comunique con él todos los avisos que ha |
+| r05 | dado y lo demás que tuviere que dezir |
+| r06 | que Su Magestad le ha ordenado le oiga muy grata- |
+| r07 | mente y [pa] a las tres cosas que pide |
+| r08 | le asegura Su Magestad la protección de su |
+| r09 | persona y de las que con él vinieren y que |
+| r10 | por ningún caso ni instancia que se haga a Su Magestad por |
+| r11 | los Reyes de Francia y [con] no será entregado él |
+| r12 | ni ninguno de los que ¿vinieren? ¿en? ¿su? |
+| r13 | compañía |
+| r14 | el dicho Carlos Roca y los que con |
+| r15 | él vinieren (cancelled: a en estos reynos) |
+| r16 | el tiempo que estuvieren en (cancelled: esi) los di- |
+| r17 | chos reynos podrán estar seguros él |
+| r18 | y los suyos |
+| v01 | pues [b...] |
+| v02 | al Conde que es ministro tan principal |
+| v03 | quien Su Magestad haze tanta [lo] |
+
+- **How much is read** (`resultados/cotejo_lectura_carta1_v5.txt`): 142 of the 149 words in cipher; 3 are doubtful and 4 remain unread. Of
+  the letters read, 573 of 580 (99%) are in the literal output of table v7.
+- **The second copy** (checked). A second reader copied the whole letter without seeing the first copy, the key or the reading. The two copies
+  agree on 291 of 328 signs (89%). A third reader judged 30 disagreements without knowing whose each option was: they sided with the new copy in
+  27, and got all 12 controls right. A fourth looked only at the marks and agreed with the new copy in 46 of 47 places. **Our first copy was
+  wrong in one sign out of ten.** The agreed copy is `resultados/transcripcion_v3_carta1.txt`.
+- **It improves without touching the key** (checked, `resultados/medida_copias_carta1.json`). With the published key, unchanged, the score by
+  words of *Don Quixote* goes from −2.751 with the earlier copy to −2.439 with the agreed one; the best of 200 shuffled keys gives −2.949. The
+  score by three-letter runs does not change (−2.172 and −2.169): it does not tell "les" from "los". The word score was added after seeing that.
+- **What is corrected:**
+  - it is **Carlos** Roca, not "Carles": the sign is `fol` (lo), which we had copied as `fel` (le) nine times;
+  - r01 begins "Lo que Su Magestad manda responder" (what His Majesty orders to be answered); before, "[…] responderá";
+  - r11 says "no será entregado él ni ninguno de los que…" (he will not be handed over, nor any of those who…);
+  - r13 is just "compañía"; r18, "y los suyos"; r04, "todos los avisos".
+- **Cancelled signs** (the rule is Brice Dudout's; see "The cipher system"). At the end of r15 ten marked signs say "a en estos reynos" (to in
+  these kingdoms). The secretary cancelled them and went on with "el tiempo que estuvieren en los dichos reynos". In r16 three more are cancelled.
+- **What stays doubtful or unread:**
+  - `pa` (r07): by its place, a verb. `con` (r11): by its place, another king or country, since it says "the Kings of France and…" (inferred);
+  - `lo` (v03): the published key gives "prevención", which does not fit here. After `lo` there is a cancelled 50;
+  - v01: "pues" and one more sign, `11?` (b), by the fold. The text goes on with "al Conde";
+  - r12, end: the signs are half hidden by the fold. "Vinieren en su" is proposed from the sense;
+  - r17 "podrán": the cipher has `15` (a) where `17` (d) is needed. Both readers see 15; it looks like a slip of the secretary's (inferred);
+  - `gel` = manda comes from the published key; here it is followed by two crossed strokes whose meaning we do not know.
+- **What it is (inferred).** It is not a letter to Roca. It is the answer the king orders to be given to his envoy, point by point. The numbers in
+  the margin (a "2" in clear, and what looks like a "1" in r08) count the "three things he asks": to be protected and not handed over, that the
+  Inquisition should not call him to account, and the reward.
+- Who Carlos Roca was is **NOT VERIFIED**. That he feared being handed over to the King of France is deduced from what he is promised. The subject
+  fits the spring of 1610, when Henry IV was preparing for war.
 
 ## The letter on images 42-43 of Mss/8695
 
@@ -186,11 +235,13 @@ An original from Philip III to the Count of Fuentes, signed "Yo el Rey" and "And
 
 ## Limits
 
-- A single reader, an AI model, for all three letters and the copy. Doubts in the transcription are marked "?". Letter 2 was copied
-  after sealing, but the copyist already knew the table.
+- Letter 1 now has two independent copies, but **all the readers are the same kind of program** (Claude models) and may share errors. They do not
+  replace a person. The second reader could see the letter's clear phrases, which are on the same image.
+- Letter 2, those of Mss/8695 and the clear copy still have a single reader. In letter 1 that first copy was wrong in one sign out of ten.
+  Letter 2 was copied after sealing, but the copyist already knew the table.
 - The clear copy on f. 296 has words cut at the right edge of the verso, which have not been guessed.
-- The reading of letter 1 is editing, with no held-out text. Two of its cipher lines cannot be read and another only in part. Four
-  values of table v6b (G, gol, i, xul) are accepted only because they fit it.
+- The reading of letter 1 is editing, with no held-out text. Four words cannot be read and three are doubtful. Some values (G, gol, i, xul, hilp,
+  gli) are accepted mainly because they fit it.
 - No search has been made in other archives for who Carlos Roca was, nor for any earlier reading outside Cyphersolver.
 
 ## Files
@@ -206,6 +257,12 @@ An original from Philip III to the Count of Fuentes, signed "Yo el Rey" and "And
 | `resultados/tabla_1610_v5.tsv`, `resultados/edicion_v5_cartas.txt`, `resultados/edicion_v5_medidas.json` | Table v5, literal output of the four letters and measures |
 | `resultados/transcripcion_v2_carta1.txt`, `resultados/transcripcion_v2_carta2.txt` | Transcriptions v2 (letter 1: three signs copied again; letter 2: line r06b) |
 | `resultados/tabla_1610_v6.tsv`, `resultados/edicion_v6_cartas.txt`, `resultados/edicion_v6_medidas.json` | Table v6, literal output and measures of Cyphersolver's six proposals |
-| `resultados/tabla_1610_v6b.tsv`, `resultados/edicion_v6b_cartas.txt` | Table v6b and the literal output this reading uses |
+| `resultados/tabla_1610_v6b.tsv`, `resultados/edicion_v6b_cartas.txt` | Table v6b and the literal output version 4 used |
+| `resultados/transcripcion_v1_carta1_lectorB.txt`, `analisis/protocolo_segunda_lectura_carta1.md` | Second copy of letter 1, made blind, and its rules |
+| `resultados/comparacion_lectores_AB_carta1.tsv`, `resultados/juicio_ciego_carta1_*.tsv`, `resultados/juicio_marcas_carta1_*.tsv` | Comparison of the two copies, judgement of the disagreements and of the marks |
+| `resultados/transcripcion_v3_carta1.txt`, `resultados/transcripcion_v3_carta2.txt` | Agreed copy of letter 1; letter 2 with thirteen places corrected |
+| `resultados/medida_copias_carta1.json` | Both keys, unchanged, on the four copies |
+| `resultados/tabla_1610_v7.tsv`, `resultados/edicion_v7_cartas.txt`, `resultados/edicion_v7_medidas.json` | Table v7, literal output and measure this reading uses |
+| `resultados/lectura_carta1_v5.tsv`, `resultados/cotejo_lectura_carta1_v5.txt` | Reading v5 of letter 1 and its check |
 | `resultados/lectura_carta1_v4.tsv`, `resultados/cotejo_lectura_carta1_v4.txt` | Reading v4 of letter 1 and its check (earlier ones in `..._v1.tsv` to `..._v3.tsv` and their checks) |
 | `resultados/transcripcion_v1_mss8695_carta16.txt`, `resultados/edicion_v4_carta16.txt`, `resultados/comprobar_v4_carta16.json` | Letter of 21-II-1610: transcription, literal output with v4 and measure |

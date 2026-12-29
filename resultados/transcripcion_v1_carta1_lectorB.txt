@@ -1,0 +1,53 @@
+# Carta 1, BNE Mss/775, f. 294r-v. Copia del lector B (sesión nueva de Claude), 2026-12-29, sin ver la copia anterior, la clave ni el texto. Reglas: analisis/protocolo_segunda_lectura_carta1.md. No se corrige.
+#
+# El lector B no ha abierto el protocolo: ha seguido las reglas tal como venían escritas en el encargo.
+# Vistos: los recortes de datos/derivados/franjas_lectorB/ y las fotos img297.jpeg e img298.jpeg.
+#
+# Notas generales
+# - «j» (ja, je, jo, ju): letra alta con gancho arriba a la izquierda y lazo largo abajo. Podría ser otra letra (una z o una y larga); siempre es la misma figura.
+# - «b» de ba, bi, bo, bu: palo recto e inclinado con base a la izquierda. El 6 tiene el lomo curvo. Se han separado por esa forma.
+# - «G» sale con lazo abajo o sin él (r15 al final, r17 la primera). Se copian igual. En r17 las dos llevan un punto a la derecha, arriba.
+# - El 1 tiene a veces un pie hacia la derecha, como una l pequeña (r02 el segundo de «11», r04 el de «51» y el último de «101»).
+#
+# Dudas, renglón a renglón
+# r01: tras «ge» hay una l con lazo y, pegados, dos trazos oblicuos cruzados por una raya que sale de la l, como «tt» o «#»; puede ser parte del grupo o una tachadura. El punto de la i de «yi» es un trazo largo.
+# r02: el rasgo final acaba en una curva gruesa como una S, con dos puntos a la derecha y otros puntitos debajo; puede ser solo rúbrica.
+# r03: la última letra de «mel» está casi borrada; queda el pie y un punto de tinta arriba. Podría ser «mei».
+# r04: la «e» termina en un rasgo largo con gancho hacia arriba. «3 101» se separa por el hueco; también cabría «31 01».
+# r05: la l de «mil» tiene el pie alargado en un rasgo grueso de fin de renglón. Si todo eso fuera rasgo, el grupo sería «mi».
+# r06: tras «hi» hay una l (o b) y, pegada, una raya con un trazo que acaba en lazo, como p o e. Otra lectura: «hi be». El 9 de «19» está emborronado.
+# r07: dos puntos sueltos por debajo del renglón, uno entre «fle» y «37» y otro bajo el 3; no es seguro que sean de este renglón. El trazo final es una sola raya curva.
+# r08: el primer signo sobresale por la izquierda y tiene pie: 1 o l. La u de «ju» se alarga en un rasgo de fin de renglón.
+# r09: sobre la i de «yi» hay una rayita en vez de punto.
+# r10: el último signo de «205» es algo más alto que el 0; cabría «20 S».
+# r12: un doblez del papel tapa una franja del renglón desde «R». Desde «55» solo se ve parte de cada cifra: del primer grupo, la mitad baja; de «28», la mitad alta; de «57», el centro; de «28», la parte baja. En el último grupo se ve la j, pero casi nada de la vocal. Junto al «69» se ve un punto, quizá dos.
+# r13: el punto de «51» es una rayita fina debajo del renglón.
+# r14: el signo suelto tiene pie y un punto grueso bastante más arriba: l, o una i larga con su punto.
+# r15: sobre «28» y sobre G, la marca es un rasgo con lazo; sobre «30», un trazo simple; sobre «pan», una raya larga.
+# r16: «40» está muy cargado de tinta y pegado a «33» y a «fol»; puede estar escrito encima de otra cosa.
+# r17: el primer signo sobresale por la izquierda y lleva un trazo encima: l, o una i larga.
+# r18: el segundo palo de la u de «ju» está emborronado. La «p» va sola, con un rasgo fino arriba a la izquierda.
+# v01: «que» está abreviado con una q de lazo grande y un punto. La marca sobre «30» es un rasgo con lazo. Al final hay dos palos junto al pliegue; puede faltar algo detrás.
+# v03: «lo» empieza con un trazo de entrada unido a media altura; podría ser «clo». Delante de «50» hay una rayita baja, como una coma. La última palabra queda cortada por el pliegue.
+#
+r01 30~ 26 20~ 55 S 230 gel? ?[dos trazos cruzados, como tt] 73 33 bo 28 54 32 20 fal yi R 15 S: 21 20
+r02 75 35. 68 57 30 28: 55 27 11 73 54 47 32 fol 33. 76 47 15~ {rasgo} S:?
+r03 30~ S 20 52 53 15 26 del 37 fel 15 17 75 ni mel/mei? cla 37
+r04 51 e~ 68 R 51 28 35 26 clo 57 33 fol 3 101 G R 21 15
+r05 53 57 37 fol 54 A G R clu 75 ni mel 35 R 54 38 mil
+r06 R 230 fel 21 15 hil? ?[raya y lazo, como p] 57 fel 55 37 xal gul 19 72 cla
+r07 fle. 37. pa 15 fal 33 34 73 G 51 ja 33 R bi 54 {rasgo}
+r08 1/l? fel 15 je xul 72 230 fal 29 76 cle 12: ni 55 28 54 ju
+r09 yi 37 54 fal 33 R 51 28 35 26 75 ni 68 mel 35 28 37 R
+r10 bo 32 gli 47 jo 68 205 R je 21 15 xal 20 230 bo 32
+r11 fol 33 pun 37 con 69 je 72 35 28 34 73 xal 57 35 26
+r12 68: 28 xul 69. 54 fol 33 R 43 68 55/35? 73 28? 57/53? 28? ju/ja? {rasgo}
+r13 51. 27 ba 68: 15 {rasgo}
+r14 20~ 35 26 56 l. 47 32 fol 33 76 47 37 fol 33 R 51 28
+r15 35 26 75 ni 68 mel 35 28 15~ 35_ 28~ 30~ 33_ clo_ G~ pan~ 69_ G_
+r16 35 26 238 R 35 33 clu 43 mel 35 28 30 28 35_ 33_ 40_? fol G 56
+r17 l. G. pan 69 G. bo 15 72 28 35 33 cla 32 je xul 76 33 35 26
+r18 37 fol G ju 37 p {rasgo}
+v01 [poderlo mejor hazer quiere q.] 30~ bu 35 33 11?
+v02 20 26 del R 35 33 gol cla 28 29 74 28 49 ba 26
+v03 S: 35 28 230 21 15 38 35 cla 28 cla lo/clo? 50~ [trat…]

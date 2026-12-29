@@ -1,0 +1,181 @@
+{
+ "semilla": 20290065,
+ "medidas": [
+  {
+   "clave": "publicada (anover1610)",
+   "copia": "A v1",
+   "regla_marcas": false,
+   "grupos": 324,
+   "cobertura": 0.895,
+   "nota": -2.207,
+   "mejor_barajada": -2.454,
+   "nota_palabras": -2.903,
+   "mejor_barajada_palabras": -2.922
+  },
+  {
+   "clave": "publicada (anover1610)",
+   "copia": "A v1",
+   "regla_marcas": true,
+   "grupos": 324,
+   "cobertura": 0.904,
+   "nota": -2.227,
+   "mejor_barajada": -2.448,
+   "nota_palabras": -2.933,
+   "mejor_barajada_palabras": -2.984
+  },
+  {
+   "clave": "publicada (anover1610)",
+   "copia": "A v2",
+   "regla_marcas": false,
+   "grupos": 325,
+   "cobertura": 0.892,
+   "nota": -2.172,
+   "mejor_barajada": -2.483,
+   "nota_palabras": -2.751,
+   "mejor_barajada_palabras": -2.919
+  },
+  {
+   "clave": "publicada (anover1610)",
+   "copia": "A v2",
+   "regla_marcas": true,
+   "grupos": 325,
+   "cobertura": 0.902,
+   "nota": -2.193,
+   "mejor_barajada": -2.506,
+   "nota_palabras": -2.782,
+   "mejor_barajada_palabras": -2.987
+  },
+  {
+   "clave": "publicada (anover1610)",
+   "copia": "B",
+   "regla_marcas": false,
+   "grupos": 324,
+   "cobertura": 0.92,
+   "nota": -2.143,
+   "mejor_barajada": -2.421,
+   "nota_palabras": -2.367,
+   "mejor_barajada_palabras": -3.142
+  },
+  {
+   "clave": "publicada (anover1610)",
+   "copia": "B",
+   "regla_marcas": true,
+   "grupos": 324,
+   "cobertura": 0.938,
+   "nota": -2.146,
+   "mejor_barajada": -2.44,
+   "nota_palabras": -2.393,
+   "mejor_barajada_palabras": -3.212
+  },
+  {
+   "clave": "publicada (anover1610)",
+   "copia": "consenso v3",
+   "regla_marcas": false,
+   "grupos": 320,
+   "cobertura": 0.925,
+   "nota": -2.169,
+   "mejor_barajada": -2.49,
+   "nota_palabras": -2.439,
+   "mejor_barajada_palabras": -2.949
+  },
+  {
+   "clave": "publicada (anover1610)",
+   "copia": "consenso v3",
+   "regla_marcas": true,
+   "grupos": 320,
+   "cobertura": 0.941,
+   "nota": -2.172,
+   "mejor_barajada": -2.533,
+   "nota_palabras": -2.434,
+   "mejor_barajada_palabras": -2.988
+  },
+  {
+   "clave": "v6b",
+   "copia": "A v1",
+   "regla_marcas": false,
+   "grupos": 324,
+   "cobertura": 0.981,
+   "nota": -2.198,
+   "mejor_barajada": -2.388,
+   "nota_palabras": -2.642,
+   "mejor_barajada_palabras": -2.865
+  },
+  {
+   "clave": "v6b",
+   "copia": "A v1",
+   "regla_marcas": true,
+   "grupos": 324,
+   "cobertura": 0.981,
+   "nota": -2.229,
+   "mejor_barajada": -2.417,
+   "nota_palabras": -2.708,
+   "mejor_barajada_palabras": -2.914
+  },
+  {
+   "clave": "v6b",
+   "copia": "A v2",
+   "regla_marcas": false,
+   "grupos": 325,
+   "cobertura": 0.982,
+   "nota": -2.185,
+   "mejor_barajada": -2.365,
+   "nota_palabras": -2.568,
+   "mejor_barajada_palabras": -2.717
+  },
+  {
+   "clave": "v6b",
+   "copia": "A v2",
+   "regla_marcas": true,
+   "grupos": 325,
+   "cobertura": 0.982,
+   "nota": -2.216,
+   "mejor_barajada": -2.387,
+   "nota_palabras": -2.634,
+   "mejor_barajada_palabras": -2.779
+  },
+  {
+   "clave": "v6b",
+   "copia": "B",
+   "regla_marcas": false,
+   "grupos": 324,
+   "cobertura": 0.981,
+   "nota": -2.186,
+   "mejor_barajada": -2.304,
+   "nota_palabras": -2.389,
+   "mejor_barajada_palabras": -2.725
+  },
+  {
+   "clave": "v6b",
+   "copia": "B",
+   "regla_marcas": true,
+   "grupos": 324,
+   "cobertura": 0.981,
+   "nota": -2.21,
+   "mejor_barajada": -2.309,
+   "nota_palabras": -2.443,
+   "mejor_barajada_palabras": -2.813
+  },
+  {
+   "clave": "v6b",
+   "copia": "consenso v3",
+   "regla_marcas": false,
+   "grupos": 320,
+   "cobertura": 0.984,
+   "nota": -2.206,
+   "mejor_barajada": -2.377,
+   "nota_palabras": -2.432,
+   "mejor_barajada_palabras": -2.692
+  },
+  {
+   "clave": "v6b",
+   "copia": "consenso v3",
+   "regla_marcas": true,
+   "grupos": 320,
+   "cobertura": 0.984,
+   "nota": -2.222,
+   "mejor_barajada": -2.41,
+   "nota_palabras": -2.451,
+   "mejor_barajada_palabras": -2.778
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+# Carta 1, BNE Mss/775, f. 294r-v (imágenes 297-298). Transcripción v3, de consenso (2026-12-29). Hecha con analisis/consenso_carta1.py; no se corrige a mano.
+# Copia A (v2), copia B (independiente) y dos lectores a ciegas para los desacuerdos y las marcas. Reglas: analisis/protocolo_segunda_lectura_carta1.md.
+# ~ rasgo encima; : dos puntos; . punto suelto; _ subrayado; ? dudoso; gel# = gel y dos trazos cruzados; hilp = hil y un signo como p; {1} = cifra al margen.
+# r12: desde «35?», medio tapado por un doblez del papel. v01: al final hay dos palos junto al pliegue y puede faltar algo (borde).
+# Decisiones (A / B -> consenso; a quién da la razón el tercer lector y con qué seguridad):
+# r01: A gelt? / B gel? -> gel# (B, media)
+# r01: A 60 / B bo -> bo (B, media)
+# r02: A fel / B fol -> fol (B, alta)
+# r02: A G: / B S:? -> None (B, media)
+# r03: A mi / B ni -> ni (B, alta)
+# r04: A l / B e~ -> e (B, alta)
+# r04: A fel / B fol -> fol (B, alta)
+# r05: A fel / B fol -> fol (B, alta)
+# r05: A mi / B ni -> ni (B, alta)
+# r06: A hil? / B hil? -> hilp (B, alta)
+# r07: A l / B ¶ -> None (B, media)
+# r08: A l / B 1/l? -> {1} (A, media)
+# r08: A xal / B xul -> xul (B, alta)
+# r08: A mi / B ni -> ni (B, alta)
+# r08: A G? / B ju -> ju (B, media)
+# r10: A 60 / B bo -> bo (B, alta)
+# r10: A 60 / B bo -> bo (B, alta)
+# r11: A fel / B fol -> fol (B, media)
+# r12: A fel / B fol -> fol (B, alta)
+# r13: A G / B ¶ -> None (B, baja)
+# r14: A i / B l. -> i (A, alta)
+# r14: A fel / B fol -> fol (B, alta)
+# r14: A fel / B fol -> fol (B, alta)
+# r15: A T? / B G~ -> G (B, alta)
+# r16: A fel / B fol -> fol (B, alta)
+# r17: A i / B l. -> i (A, alta)
+# r17: A 60 / B bo -> bo (B, alta)
+# r17: A xal / B xul -> xul (B, alta)
+# r18: A fel / B fol -> fol (B, alta)
+# v01: A G.? / B — -> None (B, alta)
+r01 30~ 26 20~ 55 S 230 gel# 73 33 bo 28 54 32 20 fal yi R 15 S: 21 20
+r02 75 35. 68 57 30 28: 55 27 11 73 54 47 32 fol 33. 76 47 15~
+r03 30~ S 20 52 53 15 26 del 37 fel 15 17 75 ni mel cla 37
+r04 51 e 68 R 51 28 35 26 clo 57 33 fol 3 101 G R 21 15
+r05 53 57 37 fol 54 A G R clu 75 ni mel 35 R 54 38 mil
+r06 R 230 fel 21 15 hilp 57 fel 55 37 xal gul 19 72 cla
+r07 fle 37 pa 15 fal 33 34 73 G 51 ja 33 R bi 54
+r08 {1} fel 15 je xul 72 230 fal 29 76 cle 12: ni 55 28 54 ju
+r09 yi 37 54 fal 33 R 51 28 35 26 75 ni 68 mel 35 28 37 R
+r10 bo 32 gli 47 jo 68 205 R je 21 15 xal 20 230 bo 32
+r11 fol 33 pun 37 con 69 je 72 35 28 34 73 xal 57 35 26
+r12 68: 28 xul 69. 54 fol 33 R 43 68 35? 73 28? 32? 28? ju?
+r13 51. 27 ba 68: 15
+r14 20~ 35 26 56 i 47 32 fol 33 76 47 37 fol 33 R 51 28
+r15 35 26 75 ni 68 mel 35 28 15~ 35_ 28~ 30~ 33_ clo_ G~ pan~ 69_ G_
+r16 35 26 238 R 35 33 clu 43 mel 35 28 30 28 35_ 33_ 40_ fol G 56
+r17 i G. pan 69 G. bo 15 72 28 35 33 cla 32 je xul 76 33 35 26
+r18 37 fol G ju 37 p
+v01 30~ bu 35 33 11?
+v02 20 26 del R 35 33 gol cla 28 29 74 28 49 ba 26
+v03 S: 35 28 230 21 15 38 35 cla 28 cla lo 50~

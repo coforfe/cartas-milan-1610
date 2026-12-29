@@ -1,0 +1,43 @@
+pregunta	renglon	x0	x1	clase	opcion_a	opcion_b	a_es
+q01	r18	220	410	d	fol	fel	B
+q02	r07	930	1120	c	fel	fal	B
+q03	r11	40	300	d	fol	fel	B
+q04	r12	1020	1200	d	fel	fol	A
+q05	r17	840	980	d	bo	60	B
+q06	r10	2766	2916	d	bo	60	B
+q07	r02	2997	3507	d	un rasgo largo y al final S: con dos puntos	un rasgo largo y al final G: con dos puntos	B
+q08	r10	50	180	d	bo	60	B
+q09	r04	280	410	d	e con un rasgo largo encima	l (trazo vertical suelto)	B
+q10	r14	1320	1540	d	fel	fol	A
+q11	r01	1890	2020	d	60	bo	A
+q12	r12	410	630	c	xal	xul	B
+q13	r08	2909	3259	d	G (signo bajo con lazo y cola, parecido a «fi»)	ju (la misma j de «je»)	A
+q14	r05	490	670	d	fel	fol	A
+q15	r11	2229	2449	c	xal	xul	A
+q16	r08	20	120	d	l (trazo vertical suelto)	1 (número)	A
+q17	r06	1110	1340	d	hil	hil y pegado otro signo como una p	A
+q18	r03	1529	1749	c	fel	fol	A
+q19	r14	840	900	d	l (trazo vertical suelto)	i	B
+q20	r05	1582	1692	d	mi	ni	A
+q21	v01	1785	1955	d	G (signo bajo con lazo y cola, parecido a «fi»)	q con lazo grande y un punto: la abreviatura de «que»	A
+q22	r07	2633	2733	d	un rasgo de adorno o de cierre, no un signo	l (trazo vertical suelto)	B
+q23	r13	940	1210	d	un rasgo de adorno o de cierre, no un signo	G (signo bajo con lazo y cola, parecido a «fi»)	B
+q24	r04	1345	1505	c	cle	clo	B
+q25	r17	2281	2531	d	xal	xul	A
+q26	r04	1779	1965	d	fel	fol	A
+q27	r08	1499	1739	c	fol	fal	B
+q28	r08	2359	2479	d	ni	mi	B
+q29	r03	2159	2259	d	ni	mi	B
+q30	r02	2131	2337	d	fel	fol	A
+q31	r15	2403	2533	d	G (signo bajo con lazo y cola, parecido a «fi»), con un rasgo encima	T	B
+q32	r07	2313	2423	c	bi	6i	A
+q33	r06	2048	2218	c	xal	xul	A
+q34	r17	50	140	d	i	l (trazo vertical suelto)	A
+q35	r09	1820	1960	c	mi	ni	B
+q36	r08	770	1000	d	xal	xul	A
+q37	r14	2214	2424	d	fel	fol	A
+q38	r10	2086	2266	c	xal	xul	A
+q39	r06	480	710	c	fol	fel	B
+q40	v01	2205	2335	c	bo	bu	B
+q41	r16	2619	2759	d	fol	fel	B
+q42	r01	1340	1560	d	gel y detrás otra cosa (raya, tachadura o signo)	gelt	B

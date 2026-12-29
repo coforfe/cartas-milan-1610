@@ -1,0 +1,21 @@
+# Copias comparadas: A = resultados/transcripcion_v1_carta1_lectorB.txt; B = resultados/transcripcion_v3_carta1.txt. analisis/comparar_lectores_carta1.py
+# grupos alineados: 329; iguales sin contar marcas: 314 = 0.954; distintos: 15; iguales con distinta marca: 3
+renglon	puesto	A	B	tipo
+r01	7	gel?	gel#	grupo
+r01	8	?[dos·trazos·cruzados,·como·tt]	—	grupo
+r02	19	¶	—	grupo
+r02	20	S:?	—	grupo
+r04	2	e~	e	marca
+r06	6	hil?	hilp	grupo
+r06	7	?[raya·y·lazo,·como·p]	—	grupo
+r07	1	fle.	fle	marca
+r07	2	37.	37	marca
+r07	16	¶	—	grupo
+r08	1	1/l?	¶	grupo
+r12	11	55/35?	35?	grupo
+r12	14	57/53?	32?	grupo
+r12	17	¶	—	grupo
+r13	6	¶	—	grupo
+r14	5	l.	i	grupo
+r17	1	l.	i	grupo
+r18	7	¶	—	grupo

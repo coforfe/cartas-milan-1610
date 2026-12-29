@@ -1,0 +1,45 @@
+r01	48/48	lectura: loquesumagestadmandaresponderalapersonaqueaquiha
+		literal: loquesumagestadmandaresponderalapersonaqueaquiha
+r02	26/26	lectura: uenidoennombredecarlosroca
+		literal: uenidoennombredecarlosroca
+r03	27/27	lectura: queacudaalcondeileaduiertai
+		literal: queacudaalcondeileaduiertai
+r04	33/33	lectura: comuniqueconeltodoslosauisosqueha
+		literal: comuniqueconeltodoslosauisosqueha
+r05	30/30	lectura: dadoilodemasquetuuierequedezir
+		literal: dadoilodemasquetuuierequedezir
+r06	39/39	lectura: quesumagestadlehaordenadoleoigamuigrata
+		literal: quesumagestadlehaordenadoleoigamuigrata
+r07	26/26	lectura: menteialastrescosasquepide
+		literal: menteialastrescosasquepide
+r08	35/35	lectura: leasegurasumagestadlaprotecciondesu
+		literal: leasegurasumagestadlaprotecciondesu
+r09	33/33	lectura: personaidelasqueconeluinierenique
+		literal: personaidelasqueconeluinierenique
+r10	47/47	lectura: porninguncasoniinstanciaquesehagaasumagestadpor
+		literal: porninguncasoniinstanciaquesehagaasumagestadpor
+r11	33/35	lectura: losreiesdefranciainoseraentregadoel
+		literal: losreidefranciainoseraentregadoel
+r12	27/29	lectura: niningunodelosqueuinierenensu
+		literal: niningunodelosquebinierenrnsu
+r13	7/8	lectura: compañia
+		literal: companinia
+r14	27/27	lectura: eldichocarlosrocailosquecon
+		literal: eldichocarlosrocailosquecon
+r15	10/10	lectura: eluinieren
+		literal: eluinieren
+r16	27/28	lectura: eltiempoqueestuuierenenlosdi
+		literal: eltiempoqueestubierenenlosdi
+r17	29/30	lectura: chosreinospodranestarsegurosel
+		literal: chosreinospoaranestarsegurosel
+r18	9/9	lectura: ilossuios
+		literal: ilossuios
+v01	4/4	lectura: pues
+		literal: puesb
+v02	32/32	lectura: alcondequeesministrotanprincipal
+		literal: alcondequeesministrotanprincipal
+v03	24/24	lectura: quiensumagestadhazetanta
+		literal: quiensumagestadhazetantapreuencion
+
+letras de la lectura que están en la salida literal: 573/580 = 0.988
+palabras en cifra: 149; leídas 142; dudosas 3; sin leer 4

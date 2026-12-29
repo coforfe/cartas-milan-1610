@@ -1,0 +1,57 @@
+# ∅ = signo anulado por el secretario (rasgo encima o subrayado); [x] = sin valor. analisis/edicion_1610_v7.py
+## Carta 1, Mss/775 f. 294r-v (consenso v3)
+r01  ∅ l ∅ o que sumagestad manda re s po n de r a la persona que a qui h a
+r02  u e ni do e nn o m b re de ca r lo s ro ca ∅
+r03  ∅ que a cu da a l conde i le a d u i er ta i
+r04  co mu ni que co n e l to do s lo s aviso s que h a
+r05  da do i lo de ma s que tu u i er e que de z ir
+r06  que sumagestad le h a ordena do le o i ga muy g ra ta
+r07  mente i [pa] a la s t re s co sa s que pi de
+r08  le a se gu ra sumagestad la p ro te cc i o n de su
+r09  persona i de la s que co n e l u i ni er e n i que
+r10  po r ningun ca so ni instancia que se h a ga a sumagestad po r
+r11  lo s Rey de Francia i [con] no se ra e n t re ga do e l
+r12  ni ni n gu no de lo s que bi ni e re n r n su
+r13  co m pa ni ni a
+r14  ∅ e l di cho ca r lo s ro ca i lo s que co n
+r15  e l u i ni er e n ∅ ∅ ∅ ∅ ∅ ∅ ∅ ∅ ∅ ∅
+r16  e l tiempo que e s tu bi er e n e n ∅ ∅ ∅ lo s di
+r17  cho s rei no s po a ra n e s ta r se gu ro s e l
+r18  i lo s su i os
+v01  ∅ pu e s b
+v02  a l conde que e s ministro ta n p ri n ci pa l
+v03  qui e n sumagestad h a z e ta n ta prevencion ∅
+
+## Carta 2, Mss/775 f. 298r-v (transcripción v3)
+e01  la co pi a de la carta de sumagestad pa ra ca r lo s ro ca
+e02  e l rei
+r01  ca r lo s ro ca h e re ce u i do uuestra pi
+r02  s e de e ne ro p ro x i [d] pa sa do e n
+r03  b re e n ci a m e h d re f e ri do la persona que
+r04  a qui e m bi a s te s to do lo que t ra i aa ca
+r05  r go i a g ra de s co os la e l z e lo que
+r06  [d] s t ra is a mi seruicio co rr e s po n di e n do e n
+r06b  e s to a l que de z is que vuestro s p re de ce so re
+r07  s h ∅ i z i er ro n a l ∅ ∅ ∅ emperador [C22]
+r08  que a i a g lo ri a i se re se r u i do que a cu
+r09  da is a l conde i le a d u i r ta is i co mu ni que
+r10  is co n e l to do lo que a qui se me h a re p re
+r11  se n ta do de uuestra pa r te i lo de ma s que tu
+r12  bi er e de s po r de z ir que i o le h e
+r13  orden a do que os o i ga muy g ra ta mente i os
+r14  h de n re como lo me re ce uuestra persona i h [lt] i a
+r15  si e n te co n nu os to do lo que se h uu i er
+r16  e de h a z er i lo que to ca a la re co m
+r17  pe n sa como ma s particular mente lo e n te n de re is de
+r18  l i po de is e s ta r muy ci er to de que [1]
+r19  te n d re co n u os la ∅ cu e n ta que e s
+r20  razon i que co n f er me a l seruicio que me h i z i
+r21  er e de s se ra la para que que os ma n da re h a z er
+p01  e l o ri gi na l de s ta carta f i r ma do de sumagestad
+v01  que da a ca i no le e n bi o agora a Vuestra Excelencia po
+v02  e l ri e s go de que la co x a n i e
+v03  s su ce di e se co re ri a ca r lo s ro ca
+v04  n do se agora e n [136] i po le po d ra Vuestra Excelencia
+v05  gu ra r que e s ta e s la ca u sa de
+v06  e m bi a r la agora h a s ta [holt] po os
+v07  pa que h a l e ga do a i
