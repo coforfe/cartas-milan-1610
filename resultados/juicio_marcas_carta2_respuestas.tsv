@@ -1,0 +1,38 @@
+pregunta	grupo	marca	seguridad	nota
+m01	5	dos puntos al lado	alta	Un solo signo, 5 (o S baja). Dos puntos negros a la derecha, uno arriba y otro abajo; el de abajo casi toca el pie del signo
+m02	28	ninguna	media	Una raya larga y gruesa empieza justo arriba a la derecha del 8 y sigue hacia la derecha sobre el hueco, fuera del grupo: parece raya de relleno o de cierre, no marca del 28. Más a la derecha, abajo, una coma
+m03	yi	rasgo encima	media	Trazo grueso en forma de gota o cuña, más alto que ancho, muy por encima y a la derecha de la segunda letra; mucho mayor que un punto de i normal. La segunda letra tiene forma de i o de 2 pequeño. La raya fina oblicua de la derecha no cuenta
+m04	40	rasgo encima	alta	Lazo grande suelto: raya desde la izquierda que sube, da la vuelta a la derecha y baja cruzándose; encima y algo a la derecha del grupo
+m05	hol	rasgo encima	baja	Lazo de la misma forma que el de m04 y m26, pero pegado al palo de la l, a su derecha y a media altura, no por encima. Si se toma por letra, el grupo sería «holp» sin marca
+m06	255	ninguna	alta	Nada encima ni debajo; solo una mota gris muy débil arriba a la izquierda, fuera del grupo
+m07	mil	rasgo encima	alta	Circulito ovalado, abierto por abajo, encima de la i, en el lugar del punto; tiene forma de o pequeña, no de punto
+m08	c	subrayado	alta	Raya corta de tinta, algo inclinada, debajo de la c y separada de ella
+m09	28	ninguna	alta	El trazo grueso de arriba es la cola de un signo del renglón superior
+m10	230	ninguna	media	Solo una coma o rayita inclinada a la derecha, al pie del renglón, separada del 0: parece puntuación
+m11	28	ninguna	alta	Lo gris de debajo y de alrededor es tinta del revés
+m12	255	ninguna	alta	El trazo grueso de arriba es la cola de un signo del renglón superior
+m13	gul	ninguna	alta	La curva larga de abajo a la izquierda es la cola de la g (podría leerse q)
+m14	30	rasgo encima	alta	Tilde ondulada pequeña encima del 0. La curva gris que cruza el grupo es del revés
+m15	35	rasgo encima	alta	Trazo negro en forma de coma o acento grueso, con cabeza redonda y rabillo hacia abajo a la izquierda, justo encima del 3
+m16	254	ninguna	alta	Nada encima ni debajo
+m17	15	dos puntos encima	alta	Dos puntos en horizontal encima del grupo; el izquierdo algo mayor
+m18	85	ninguna	alta	Las manchas grises de debajo son del revés
+m19	G	dos puntos encima	media	Signo con palo alto en gancho, lazo y cola, parecido a «fi». Dos puntos pequeños a la derecha del palo, sobre la parte baja del signo; el izquierdo queda junto al final del gancho, el derecho algo más bajo
+m20	49	ninguna	alta	Los trazos de abajo son el pie del 4 y el rabo del 9
+m21	220	subrayado + punto suelto	media	Raya de tinta debajo, desde el primer 2 hasta el 0, con el extremo derecho levantado (segura). Además, un punto pequeño y menos oscuro encima del segundo 2 (menos seguro: podría ser una mota)
+m22	48	ninguna	alta	La curva gris de debajo es del revés
+m23	26	ninguna	alta	El arco alto de la derecha es el propio palo del 6
+m24	20	ninguna	alta	Las manchas grises de arriba son del revés; el punto cercano está dentro del signo de la izquierda
+m25	75	dos puntos encima	alta	Dos puntos en horizontal encima; el izquierdo alargado como una rayita. El 5 tiene el pie emborronado. El punto de más a la derecha queda sobre la m siguiente
+m26	pan	rasgo encima	alta	Lazo grande como el de m04: raya a la izquierda, vuelta a la derecha y bajada que cruza; encima de «an». La raya de debajo de la c vecina no es de este grupo
+m27	30	rasgo encima	alta	Raya horizontal atravesada por un óvalo, encima del grupo. Por la derecha la raya se junta con la cola de un signo del renglón superior, pero el óvalo y la parte izquierda parecen propios de la marca
+m28	pan	punto suelto	media	Punto a la derecha de la n, al pie del renglón y separado; puede ser simple puntuación. Las dos rayas largas de arriba y abajo cruzan todo el recorte y parecen un recuadro o pauta, no un subrayado. Bajo la p hay una mota mínima
+m29	32	dos puntos encima	alta	Dos puntos en horizontal encima del 2 y del hueco entre cifras. El trazo que casi los toca es la cola de un signo del renglón superior
+m30	e	rasgo encima	media	Gancho grueso en forma de 9 o coma alta, arriba a la derecha, unido a la e por un trazo fino; podría ser un remate de la propia letra
+m31	5	dos puntos al lado	alta	Un solo signo, 5 (o S baja). Dos puntos a la derecha, uno sobre otro; el de abajo alargado
+m32	yi	rasgo encima	alta	Acento en ángulo (como ^ o un 1 pequeño), encima y a la derecha de la segunda letra, que podría ser i o 1. Los dos puntos de abajo son del renglón siguiente
+m33	18	ninguna	alta	Nada encima ni debajo
+m34	37	ninguna	alta	La mancha negra es el pie cargado de tinta del 3; la curva de abajo es la cola del signo siguiente
+m35	73	dos puntos encima	alta	Dos puntos en horizontal encima del grupo; el izquierdo algo alargado. La raya gris que pasa entre ellos y las cifras es del revés
+m36	76	ninguna	alta	Las manchas grises alrededor del 6 son del revés
+m37	cle	punto suelto	media	Punto pequeño a la izquierda de la c, al pie del renglón y muy cerca de ella; podría pertenecer al final del grupo anterior o ser puntuación

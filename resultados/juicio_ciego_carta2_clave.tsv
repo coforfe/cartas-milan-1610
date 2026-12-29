@@ -1,0 +1,40 @@
+pregunta	renglon	sitio	x0	x1	clase	opcion_a	opcion_b	a_es
+q01	r14	-	2445	2645	c	fla	fle	B
+q02	v06	v06:12	2390	2555	d	bo	ho	A
+q03	p01	p01:12	2455	2555	d	mi	ni	A
+q04	r22	r21:7	1465	1705	d	fun	hin	B
+q05	r21	r20:6	1145	1375	d	mol	mel	B
+q06	r15	r14:1	250	385	d	54	59	A
+q07	r12	-	2800	2975	c	cla	clu	B
+q08	r01	r01:11	1955	2055	d	ni	mi	B
+q09	r08	r07:5	895	990	d	ni	mi	B
+q10	v02	v02:15	2680	2725	d	nada: una mancha o el pliegue	el principio de otro grupo cortado, quizá un 2	A
+q11	v04	v04:10	2008	2140	d	60	bo	A
+q12	r16	-	500	640	c	cle	clo	A
+q13	r16	r15:15	2668	2770	d	mi	ni	A
+q14	r21	-	2645	2740	c	ni	mi	A
+q15	r08	r07:15	2885	3065	d	C y detrás 220, cortado por el borde	C y detrás 22, cortado por el borde	B
+q16	r03	r03:6	885	1040	d	27	21	A
+q17	r18	r17:3	635	800	d	bu	bru (la r, pequeña y cruzada)	A
+q18	v01	v01:15	2710	2755	d	nada: una mancha o el pliegue	el principio de otro grupo cortado, quizá un 3	A
+q19	v04	v04:6	1135	1310	d	136	156	A
+q20	r03	r03:9	1335	1400	d	17	15	A
+q21	v01	v01:8	1520	1640	d	28	27	A
+q22	r18	-	1665	1835	c	fol	fel	A
+q23	v03	v03:0	170	345	d	G (signo bajo con lazo y cola, parecido a «fi»)	ji (la misma j de «je»)	A
+q24	r15	r14:13	2455	2600	d	lt (letras)	14 (cifras)	A
+q25	r07	-	2740	2845	c	ja	jo	B
+q26	r13	-	965	1080	c	bo	60	A
+q27	v02	-	915	1110	c	xal	xol	B
+q28	r10	-	1035	1240	c	fel	fol	A
+q29	v06	v06:11	2005	2310	d	hol, con un rasgo en forma de T con lazo encima o detrás	holt (cuatro letras)	B
+q30	r19	r18:15	2975	3070	d	el principio de un 5 cortado por el borde	un 1	B
+q31	r02	-	1865	1985	c	ba	bo	A
+q32	r09	r08:14	2270	2375	d	mi	ni	A
+q33	r09	r08:5	795	980	d	fel	fol	A
+q34	r04	-	1535	1675	c	cle	clo	B
+q35	v06	v06:13	2610	2690	d	po	p	B
+q36	r15	r14:4	768	928	d	bu	bru (la r, pequeña y cruzada)	A
+q37	r10	r09:10	1680	1790	d	mi	ni	A
+q38	r19	-	2110	2320	c	mel	mol	A
+q39	r16	r15:6	1050	1140	d	75	71	B

@@ -1,0 +1,67 @@
+# Carta 2, BNE Mss/775, f. 298r-v. Copia del lector B (sesión nueva de Claude), 2026-12-29, sin ver la copia anterior, la clave ni el texto. Reglas: analisis/protocolo_segunda_lectura_carta2.md. No se corrige.
+# (El protocolo citado no se ha abierto: se han seguido las reglas dadas en el encargo.)
+#
+# Notas sobre signos dudosos
+# general: los grupos cla, cle, clo, clu se copian con c + l porque la c queda abierta y la l va aparte con su lazo (como en fla, fle). La d suelta de r02 y r06 es distinta: panza cerrada y palo inclinado. Si se prefiere leerlos como da, de, do, du, el cambio es sistemático.
+# general: la r de car, par y bru es pequeña y cruzada, casi una x baja; no se parece a la x de xol, xal, xil, xul, que baja con cola larga.
+# general: G es una f de cola larga con un trazo en forma de 2 al lado; solo en r08 lleva puntos.
+# e01: 15? la primera cifra está repasada con mucha tinta, con remate arriba y pie abajo; podría haber un 2 debajo. El 47 que va antes de 32 tiene el 4 repasado. El {rasgo} es el lazo largo con trazo grueso a la derecha del renglón.
+# e02: va entre dos líneas largas de adorno; la de abajo termina en lazo.
+# r01: detrás de fol hay un solo 3, con hueco después; no se ve un segundo 3. bi? del final: la i es pálida, pegada al borde de un remiendo del papel, sin punto visible.
+# r02: el 30 lleva encima un círculo atravesado por una raya que se une a la cola de la f de r01. Tras el último 28, una coma baja (copiada como punto) y una raya horizontal arriba.
+# r03: 27/21? la segunda cifra es gruesa y tiene remate arriba a la izquierda, como un 7, pero corto. El 3 del 35 siguiente está repasado. yi lleva un acento en ángulo en lugar de punto.
+# r04: 27, con la segunda cifra gruesa y remate claro de 7.
+# r06: 35~ lleva encima una marca gruesa en forma de coma. Tras el último 28 hay un punto justo en el borde o ya en la hoja de debajo; no se copia.
+# r08: G: tiene un punto junto al palo y otro a la derecha. pan~ y 40~ (r20) llevan encima la misma marca, una T con lazo. 220_. tiene punto sobre el segundo 2 y raya debajo. La última cifra de 220? está cortada por el borde.
+# r09: 10? la segunda cifra es un borrón macizo.
+# r10: 17? la segunda cifra está muy repasada; podría haber otra debajo (¿15?). e~ es una e cuyo final sube en gancho hacia la derecha. S/5? del final es algo mayor que los 5 del renglón y tiene el pie plano como la S de r04 y r11, pero sin los dos puntos. del se escribe con una d de lazo alto, distinta de la d suelta.
+# r12: después de clu asoman trazos que parecen de la hoja de debajo; no se copian.
+# r13: mil~ lleva un circulito encima de la i.
+# r14: la c de cla está emborronada.
+# r15: 59/54? la segunda cifra no tiene el pie ni el brazo derecho de los 4 de esta mano. yi~? lleva un punto grueso y alargado, mucho mayor que el punto normal de la i. Una línea finísima en diagonal pasa entre yi y 37; no se copia. 14? es un 1 grueso con pie, seguido de un aspa abierta con travesaño largo, distinta de los otros 4 (podría ser un signo tachado o corregido).
+# r16: tras mel hay un trazo corto en el borde, parece de la hoja de debajo; no se copia.
+# r19: el último signo es un trazo inclinado con cabeza hacia la derecha, cortado por el borde; quizá un 5.
+# r20: el punto de cle. está delante del grupo, abajo a la izquierda.
+# r21: mol, con o cerrada (en los demás casos es mel). El lazo que toca la l es la cola de la f de r20. El 8 de 28 y el 0 de 50 están emborronados.
+# r22: fun/fan? la letra del centro está abierta por arriba y parece u.
+# p01: tras 230 hay una coma, copiada como punto.
+# v01: 27? la segunda cifra está muy repasada, con remate de 7; podría haber un 8 o un 1 debajo. Tras bo quedan restos de una cifra metida en el pliegue, quizá un 3.
+# v02: 2? al final, solo se ve el lado izquierdo de la cifra. Entre R y fal hay una rayita alta, más pálida; no se copia.
+# v03: tras el último 47 hay una mota en el pliegue; no se copia.
+# v04: 17, con el 7 curvado y gancho abajo, como el 7 de 57 en v07.
+# v05: 54? el 4 está cortado por el pliegue.
+# v06: hol~ lleva pegada a la l la misma marca de T con lazo de r08 y r20. Tras po empieza el pliegue y podría faltar algo.
+# v07: hay un punto alto entre R y 21; no se sabe a cuál pertenece y no se copia. El {rasgo} final lleva un punto a la derecha.
+#
+e01 fal 51 bi 15? 54 fal bus 54 230 ba 72 47 32 fol 33 76 47 {rasgo}
+e02 35 26 pan. {rasgo}
+r01 47 32 fol 3 76 47 21 35 73 48 75 ni 57 255 bi?
+r02 33 30~ 54 35 67 76 29 76 36 ni d ba ja 57 35 28. {rasgo}
+r03 14 73 35 28 49 15 27/21? 35 21 15 73 18 35 74 57 fal yi~ R
+r04 20 S: 35 27 43 15 33 cle G clo 57 fol R 34 72 37 15: 47
+r05 32 xol 37 20 19 72 54 33 51 p fla 35 26 38 35 fol R
+r06 d 33 34 72 O 20 C 221 51 32: 35 33 bo 28 56 35 28 57 35~ 28
+r07 30 33 clo 20 26 R 54 38 O R 254 G 29 73 54 48 jo 73
+r08 G: 21 30~ 45 38 ni mel 76 28 20 26 pan~ C_ 220_. car C 220?
+r09 R 15 37 20 19 fol 74 10? 37 je 73 je 32 75 ni 57 R 15 52
+r10 53 O 10 26 del 37 fel 15 17? 75 ni 32 cla O 37 51 e~ 68 S/5?
+r11 O 51 28 35 26 clo 57 fol R 20 S: je B 21 20 73 29 73
+r12 je 28 cla 57 54 255 ba 32 cle 37 fol 54 A 33 R clu
+r13 43 mel 35 54 33 bo 32 54 38 mil~ R 37 55 fel 21 35
+r14 hil 15 57 R p 55 37 xal gul 19 72 cla fle 37 p
+r15 21 59/54? 28 73 bru fol B 73 48 255 yi~? 37 24 14? 37 20
+r16 ji 35 28 cle 51 28 75 p clo 57 fol R je 21 75: ni mel
+r17 35 54 21 15 38 mel 37 fol R clo 47 20 fal 73 51 27
+r18 be 28 ja bru A 33 ya fle fol 35 28 cle 28 54 73 O 54
+r19 26 37 bo 54 O 35 33 cla 32 gul 49 mel clo 54 R ?[trazo inclinado cortado por el borde, quizá un 5]
+r20 cle. 28 17 73 51 28 75 p fal 40~ 52 35 28 cla R 35 33
+r21 par 37 R 51 28 18 mol B 20 26 221 R B 21 ni 38 50
+r22 mel 35 54 33 je 72 fal fun/fan? R p A 28 53 73 21 20 38 mel
+p01 35 26 55 74 xil 66 26 54 33 cla bus 18 ni 32 A 57 54 230.
+v01 R 53 15 47 37 69 fel 35 27? 43 55 85 15 259 bo ?[resto de una cifra cortada por el pliegue, quizá 3]
+v02 35 26 74 35 33 xol 54 R fal 51 36 15 28 37 35 2?
+v03 ji ju 48 56 35 je 51 73: 74 15 47 32 fol 33 76 47
+v04 28 57 je 85 35 28 156 37 99 fel bo 17 72 259
+v05 xul 72 32 R 35 33 cla 35 33 fal 47 75 ja 54?
+v06 35 27 43 15 32 fal 85 21 15 33 cla hol~ ho po?
+v07 ba R 21 15 26 35 xal 57 15 37 {rasgo}
